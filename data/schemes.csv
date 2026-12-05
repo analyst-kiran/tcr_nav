@@ -3,7 +3,7 @@ code,name,amc,category,plan,option,last_seen
 100038,Aditya Birla Sun Life Medium to Long Term Fund - Growth - Regular Plan,Aditya Birla Sun Life Mutual Fund,Income/Debt Oriented Schemes - Medium to Long Term Fund,Regular Plan,GROWTH,2026-12-04
 100047,Aditya Birla Sun Life Liquid Fund - Growth,Aditya Birla Sun Life Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,Regular Plan,GROWTH,2026-12-04
 100058,Aditya Birla Sun Life Gilt Fund  - Growth - Regular Plan,Aditya Birla Sun Life Mutual Fund,Income/Debt Oriented Schemes - Gilt Fund,Regular Plan,GROWTH,2026-12-04
-100064,Aditya Birla Sun Life MNC Fund - Growth - Regular Plan,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,GROWTH,2026-12-03
+100064,Aditya Birla Sun Life MNC Fund - Growth - Regular Plan,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,GROWTH,2026-12-04
 100078,DSP Medium Term Fund - Growth,DSP Mutual Fund,Income/Debt Oriented Schemes - Medium Term Fund,Regular Plan,Growth,2026-12-04
 100081,DSP Aggressive Hybrid Fund- Regular Plan - Growth,DSP Mutual Fund,Hybrid Scheme - Aggressive Hybrid Fund,Regular Plan,Growth,2026-12-04
 100084,DSP Gilt Fund - Regular Plan - Growth,DSP Mutual Fund,Debt Scheme - Gilt Fund,Regular Plan,Growth,2026-12-04
@@ -15,7 +15,7 @@ code,name,amc,category,plan,option,last_seen
 100219,JM Large Cap Fund (Regular) - Growth Option,JM Financial Mutual Fund,Equity Schemes - Large Cap Fund,Regular Plan,Growth Option,2026-12-04
 100221,JM Aggressive Hybrid Fund (Regular) -Growth Option,JM Financial Mutual Fund,Hybrid Schemes - Aggressive Hybrid Fund,Regular Plan,Growth Option,2026-12-04
 100223,JM Medium to Long Term Fund (Regular) - Growth Option,JM Financial Mutual Fund,Income/Debt Oriented Schemes - Medium to Long Term Fund,Regular Plan,Growth Option,2026-12-04
-100234,JM Liquid Fund - Growth Option,JM Financial Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,Regular Plan,Growth Option,2026-12-04
+100234,JM Liquid Fund - Growth Option,JM Financial Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,Regular Plan,Growth Option,2026-12-06
 100254,JM Value Fund (Regular) - Growth Option,JM Financial Mutual Fund,Equity Schemes - Value Fund,Regular Plan,Growth Option,2026-12-04
 100265,Kotak Gilt Fund -Investment Regular-Growth,Kotak Mahindra Mutual Fund,Debt Scheme - Gilt Fund,Regular Plan,Growth,2026-12-04
 100281,Kotak Gilt Fund -Investment  Provident Fund and Trust-Growth,Kotak Mahindra Mutual Fund,Debt Scheme - Gilt Fund,Regular Plan,Investment Provident Fund and Trust-Growth,2026-12-04
@@ -29,7 +29,7 @@ code,name,amc,category,plan,option,last_seen
 100352,ICICI Prudential FMCG Fund - Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-04
 100354,ICICI Prudential ELSS - Tax Saver Fund - Growth,ICICI Prudential Mutual Fund,Equity Schemes - ELSS- Tax Saver Fund,Regular Plan,Growth,2026-12-04
 100356,ICICI Prudential Aggressive Hybrid Fund - Growth,ICICI Prudential Mutual Fund,Hybrid Schemes - Aggressive Hybrid Fund,Regular Plan,Growth,2026-12-04
-100363,ICICI Prudential Technology Fund - Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-03
+100363,ICICI Prudential Technology Fund - Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-04
 100365,ICICI Prudential Long Term Fund - Growth,ICICI Prudential Mutual Fund,Income/Debt Oriented Schemes - Long Term Fund,Regular Plan,Growth,2026-12-04
 100369,ICICI Prudential Gilt Fund - Growth,ICICI Prudential Mutual Fund,Debt Scheme - Gilt Fund,Regular Plan,Growth,2026-12-04
 100377,Nippon India Growth Mid Cap Fund-Growth Plan-Growth Option,Nippon India Mutual Fund,Equity Scheme - Mid Cap Fund,Regular Plan,Growth Option,2026-12-04
@@ -47,7 +47,7 @@ code,name,amc,category,plan,option,last_seen
 100493,Franklin India Government Securities Fund - Growth,Franklin Templeton Mutual Fund,Income/Debt Oriented Schemes - Gilt Fund,Regular Plan,Growth,2026-12-04
 100496,Templeton India Value Fund - Growth Plan,Franklin Templeton Mutual Fund,Equity Scheme - Value Fund,Regular Plan,Growth,2026-12-04
 100520,Franklin India Flexi Cap Fund - Growth,Franklin Templeton Mutual Fund,Equity Scheme - Flexi Cap Fund,Regular Plan,Growth,2026-12-04
-100522,Franklin India Technology Fund-Growth,Franklin Templeton Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-03
+100522,Franklin India Technology Fund-Growth,Franklin Templeton Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-04
 100526,Franklin India ELSS Tax Saver Fund-Growth,Franklin Templeton Mutual Fund,Equity Scheme - ELSS,Regular Plan,Growth,2026-12-04
 100528,Franklin India Corporate Debt Fund - Growth,Franklin Templeton Mutual Fund,Income/Debt Oriented Schemes - Corporate Bond Fund,Regular Plan,Growth,2026-12-04
 100536,Franklin India Retirement Fund - Growth,Franklin Templeton Mutual Fund,Solution Oriented Scheme - Retirement Fund,Regular Plan,Growth,2026-12-04
@@ -71,7 +71,7 @@ code,name,amc,category,plan,option,last_seen
 100789,Sundaram Corporate Bond Fund Regular Plan- Growth,Sundaram Mutual Fund,Debt Scheme - Corporate Bond Fund,Regular Plan,GROWTH,2026-12-04
 100795,Sundaram Small Cap Fund Regular Plan - Growth,Sundaram Mutual Fund,Equity Scheme - Small Cap Fund,Regular Plan,GROWTH,2026-12-04
 100807,UTI Healthcare Fund - Regular Plan - Growth Option,UTI Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-04
-100814,UTI - Overnight  Fund - Regular Plan - Growth Option,UTI Mutual Fund,Debt Scheme - Overnight Fund,Regular Plan,Growth,2026-12-04
+100814,UTI - Overnight  Fund - Regular Plan - Growth Option,UTI Mutual Fund,Debt Scheme - Overnight Fund,Regular Plan,Growth,2026-12-06
 100821,UTI ELSS Tax Saver Fund - Regular Plan - Growth Option,UTI Mutual Fund,Equity Scheme - ELSS,Regular Plan,Growth,2026-12-04
 100822,UTI Nifty 50 Index Fund - Regular Plan - Growth Option,UTI Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
 100835,Kotak Liquid Fund - Regular Plan - Growth,Kotak Mahindra Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,Regular Plan,Growth,2026-12-04
@@ -88,13 +88,13 @@ code,name,amc,category,plan,option,last_seen
 101048,Franklin India Floating Rate Fund - Growth Plan,Franklin Templeton Mutual Fund,Income/Debt Oriented Schemes - Floating Interest Rates Fund,Regular Plan,Growth,2026-12-04
 101065,quant Mid Cap Fund - Growth Option - Regular Plan,quant Mutual Fund,Equity Scheme - Mid Cap Fund,Regular Plan,Growth Option,2026-12-04
 101070,quant Aggressive Hybrid Fund - Growth Option - Regular Plan,quant Mutual Fund,Hybrid Scheme - Aggressive Hybrid Fund,Regular Plan,Growth Option,2026-12-04
-101072,quant Multi Asset Allocation Fund-GROWTH OPTION - Regular Plan,quant Mutual Fund,Hybrid Scheme - Multi Asset Allocation,Regular Plan,Growth Option,2026-12-03
+101072,quant Multi Asset Allocation Fund-GROWTH OPTION - Regular Plan,quant Mutual Fund,Hybrid Scheme - Multi Asset Allocation,Regular Plan,Growth Option,2026-12-04
 101083,HDFC Gilt Fund - Growth Plan,HDFC Mutual Fund,Debt Scheme - Gilt Fund,Regular Plan,Growth Option,2026-12-04
 101127,ICICI Prudential Children's Fund - Regular Plan,ICICI Prudential Mutual Fund,Solution Oriented Scheme - Children’s Fund,Regular Plan,Growth,2026-12-04
-101144,ICICI Prudential Multi Asset Allocation Fund - Growth,ICICI Prudential Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,Regular Plan,Growth,2026-12-03
+101144,ICICI Prudential Multi Asset Allocation Fund - Growth,ICICI Prudential Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,Regular Plan,Growth,2026-12-04
 101161,Nippon India Multi Cap Fund-Growth Plan-Growth Option,Nippon India Mutual Fund,Equity Schemes - Multi Cap Fund,Regular Plan,Growth Option,2026-12-04
 101169,SBI Children's Fund - Savings Plan - REGULAR PLAN - GROWTH,SBI Mutual Fund,Solution Oriented Scheme - Children’s Fund,Regular Plan,Growth,2026-12-04
-101185,LIC MF Liquid Fund-Regular Plan-Growth,LIC Mutual Fund,Debt Scheme - Liquid Fund,Regular Plan,Growth,2026-12-04
+101185,LIC MF Liquid Fund-Regular Plan-Growth,LIC Mutual Fund,Debt Scheme - Liquid Fund,Regular Plan,Growth,2026-12-06
 101187,Baroda BNP Paribas GILT FUND - Regular Plan - Growth Option,Baroda BNP Paribas Mutual Fund,Income/Debt Oriented Schemes - Gilt Fund,Regular Plan,Growth Option,2026-12-04
 101199,LIC MF BSE Sensex Index Fund-Regular Plan-Growth,LIC Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
 101201,LIC MF Nifty 50 Index Fund-Regular Plan-Growth,LIC Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
@@ -110,7 +110,7 @@ code,name,amc,category,plan,option,last_seen
 101349,ICICI Prudential Nifty 50 Index Fund - Cumulative Option,ICICI Prudential Mutual Fund,Other Scheme - Index Funds,Regular Plan,Cumulative,2026-12-04
 101357,Franklin India Money Market Fund - Growth Option,Franklin Templeton Mutual Fund,Debt Scheme - Money Market Fund,Regular Plan,Growth,2026-12-04
 101373,Kotak Short Term Fund - Regular Plan- Growth,Kotak Mahindra Mutual Fund,Income/Debt Oriented Schemes - Short Term Fund,Regular Plan,(Growth),2026-12-04
-101408,Baroda BNP Paribas LIQUID FUND- Defunct Plan -Growth Option,Baroda BNP Paribas Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,,Growth Option,2026-12-04
+101408,Baroda BNP Paribas LIQUID FUND- Defunct Plan -Growth Option,Baroda BNP Paribas Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,,Growth Option,2026-12-06
 101491,Tata Childrens Fund -Regular Plan-Growth Option,Tata Mutual Fund,Solution Oriented Scheme - Children’s Fund,Regular Plan,Growth Option,2026-12-04
 101525,HDFC Nifty 50 Index Fund - Growth Plan,HDFC Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth Option,2026-12-04
 101539,Sundaram Mid Cap Fund Regular Plan - Growth,Sundaram Mutual Fund,Equity Scheme - Mid Cap Fund,Regular Plan,GROWTH,2026-12-04
@@ -121,12 +121,12 @@ code,name,amc,category,plan,option,last_seen
 101594,HSBC Large Cap Fund - Regular Growth,HSBC Mutual Fund,Equity Schemes - Large Cap Fund,Regular Plan,Growth,2026-12-04
 101619,ICICI Prudential Ultra Short to Short Term Fund - Growth,ICICI Prudential Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,Regular Plan,Growth,2026-12-04
 101635,DSP Large Cap Fund - Regular Plan - Growth,DSP Mutual Fund,Equity Scheme - Large Cap Fund,Regular Plan,Growth,2026-12-04
-101656,Franklin India Dynamic Asset Allocation Active Fund of Funds-Growth,Franklin Templeton Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-03
+101656,Franklin India Dynamic Asset Allocation Active Fund of Funds-Growth,Franklin Templeton Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-04
 101659,Tata Nifty 50 Index Fund -Regular Plan,Tata Mutual Fund,Other Scheme - Index Funds,Regular Plan,,2026-12-04
 101665,Nippon India Short Term Fund-Growth Plan,Nippon India Mutual Fund,Income/Debt Oriented Schemes - Short Term Fund,Regular Plan,Growth Option,2026-12-04
 101672,Tata Value Fund - Regular Plan -Growth Option,Tata Mutual Fund,Equity Scheme - Value Fund,Regular Plan,Growth Option,2026-12-04
 101685,HSBC Medium to Long Term Fund - Regular Growth,HSBC Mutual Fund,Income/Debt Oriented Schemes - Medium to Long Term Fund,Regular Plan,Growth,2026-12-04
-101738,Aditya Birla Sun Life Dividend Yield Fund - Growth - Regular Plan,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Dividend Yield Fund,Regular Plan,GROWTH,2026-12-03
+101738,Aditya Birla Sun Life Dividend Yield Fund - Growth - Regular Plan,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Dividend Yield Fund,Regular Plan,GROWTH,2026-12-04
 101746,Tata S&P BSE Sensex Index Fund -Regular Plan,Tata Mutual Fund,Other Scheme - Index Funds,Regular Plan,,2026-12-04
 101758,ICICI Prudential Short Term Fund - Growth Option,ICICI Prudential Mutual Fund,Debt Scheme - Short Duration Fund,Regular Plan,Growth,2026-12-04
 101762,HDFC Flexi Cap Fund - Growth Plan,HDFC Mutual Fund,Equity Scheme - Flexi Cap Fund,Regular Plan,Growth Option,2026-12-04
@@ -154,12 +154,12 @@ code,name,amc,category,plan,option,last_seen
 101993,HDFC Money Market Fund - Growth Option,HDFC Mutual Fund,Debt Scheme - Money Market Fund,Regular Plan,Growth Option,2026-12-04
 101996,HDFC Overnight Fund - Growth Option,HDFC Mutual Fund,Debt Scheme - Overnight Fund,Regular Plan,Growth Option,2026-12-04
 102000,HDFC Large Cap Fund - Growth Option - Regular Plan,HDFC Mutual Fund,Equity Scheme - Large Cap Fund,Regular Plan,Growth Option,2026-12-04
-102012,UTI Liquid Fund - Regular Plan - Growth Option,UTI Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,Regular Plan,Growth,2026-12-04
+102012,UTI Liquid Fund - Regular Plan - Growth Option,UTI Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,Regular Plan,Growth,2026-12-06
 102020,Baroda BNP Paribas MULTI CAP FUND - Regular Plan - Growth Option,Baroda BNP Paribas Mutual Fund,Equity Scheme - Multi Cap Fund,Regular Plan,Growth Option,2026-12-04
 102053,SBI MEDIUM TERM FUND - REGULAR PLAN - GROWTH,SBI Mutual Fund,Income/Debt Oriented Schemes - Medium Term Fund,Regular Plan,Growth,2026-12-04
 102133,ICICI Prudential Multi Sector Passive FOF - Growth,ICICI Prudential Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-04
-102135,ICICI Prudential Aggressive Hybrid Active FOF - Growth,ICICI Prudential Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-03
-102137,ICICI Prudential Dynamic Asset Allocation Active FOF - Growth,ICICI Prudential Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-03
+102135,ICICI Prudential Aggressive Hybrid Active FOF - Growth,ICICI Prudential Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-04
+102137,ICICI Prudential Dynamic Asset Allocation Active FOF - Growth,ICICI Prudential Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-04
 102139,ICICI Prudential Income Plus Arbitrage Omni FOF - Growth,ICICI Prudential Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-04
 102141,ICICI Prudential Diversified Debt Strategy Active FOF - Growth,ICICI Prudential Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-04
 102142,Sundaram Consumption Fund(Formerly Known as Sundaram Rural and Consumption Fund Regular Plan - Growth),Sundaram Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,GROWTH,2026-12-04
@@ -176,7 +176,7 @@ code,name,amc,category,plan,option,last_seen
 102395,UTI Infrastructure Fund-Growth Option,UTI Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-04
 102398,UTI-Transportation and Logistics  Fund-Growth Option,UTI Mutual Fund,Equity Schemes - Thematic Fund,Regular Plan,Growth,2026-12-04
 102401,UTI Banking and Financial Services Fund - Regular Plan - Growth Option,UTI Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-04
-102414,SBI CONTRA FUND - REGULAR PLAN -GROWTH,SBI Mutual Fund,Equity Scheme - Contra Fund,Regular Plan,Growth,2026-12-03
+102414,SBI CONTRA FUND - REGULAR PLAN -GROWTH,SBI Mutual Fund,Equity Scheme - Contra Fund,Regular Plan,Growth,2026-12-04
 102431,Nippon India Pharma Fund-Growth Plan-Growth Option,Nippon India Mutual Fund,Equity Schemes - Sectoral Fund,Regular Plan,Growth Option,2026-12-04
 102434,DSP India T.I.G.E.R. Fund - Regular Plan - Growth,DSP Mutual Fund,Equity Schemes - Thematic Fund,Regular Plan,Growth,2026-12-04
 102448,DSP Conservative Hybrid Fund- Regular Plan - Growth,DSP Mutual Fund,Hybrid Schemes - Conservative Hybrid Fund,Regular Plan,Growth,2026-12-04
@@ -189,14 +189,14 @@ code,name,amc,category,plan,option,last_seen
 102533,UTI Conservative Hybrd Fund - Regular Plan - Monthly Payment Option,UTI Mutual Fund,Hybrid Schemes - Conservative Hybrid Fund,Regular Plan,Monthly Payment Plan,2026-12-04
 102535,UTI Conservative Hybrid Fund - Regular Plan - Growth Option,UTI Mutual Fund,Hybrid Schemes - Conservative Hybrid Fund,Regular Plan,Growth,2026-12-04
 102544,UTI Ultra Short to Short Term Fund - Regular Plan - Growth Option,UTI Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,Regular Plan,Growth,2026-12-04
-102574,Kotak Multi Asset Omni FOF - Growth- Regular,Kotak Mahindra Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-03
+102574,Kotak Multi Asset Omni FOF - Growth- Regular,Kotak Mahindra Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-04
 102591,Kotak Ultra Short Term Fund -Growth,Kotak Mahindra Mutual Fund,Income/Debt Oriented Schemes - Ultra Short Term Fund,Regular Plan,Growth,2026-12-04
 102594,ICICI Prudential Value Fund (erstwhile Value Discovery Fund) - Growth,ICICI Prudential Mutual Fund,Equity Scheme - Value Fund,Regular Plan,Growth,2026-12-04
-102672,Tata Liquid Fund -Regular Plan - Growth Option,Tata Mutual Fund,Debt Scheme - Liquid Fund,Regular Plan,Growth Option,2026-12-04
+102672,Tata Liquid Fund -Regular Plan - Growth Option,Tata Mutual Fund,Debt Scheme - Liquid Fund,Regular Plan,Growth Option,2026-12-06
 102673,Nippon India Floating Interest Rates  Fund - Growth Plan-Growth Option,Nippon India Mutual Fund,Income/Debt Oriented Schemes - Floating Interest Rates Fund,Regular Plan,Growth Option,2026-12-04
 102741,ICICI Prudential Medium Term Fund - Growth,ICICI Prudential Mutual Fund,Income/Debt Oriented Schemes - Medium Term Fund,Regular Plan,Growth,2026-12-04
 102751,Nippon India Consumption Fund-Growth Plan-Growth Option,Nippon India Mutual Fund,Equity Schemes - Thematic Fund,Regular Plan,Growth Option,2026-12-04
-102756,SBI FOCUSED FUND - REGULAR PLAN -GROWTH,SBI Mutual Fund,Equity Scheme - Focused Fund,Regular Plan,Growth,2026-12-03
+102756,SBI FOCUSED FUND - REGULAR PLAN -GROWTH,SBI Mutual Fund,Equity Scheme - Focused Fund,Regular Plan,Growth,2026-12-04
 102760,HDFC Focused Fund - GROWTH PLAN,HDFC Mutual Fund,Equity Scheme - Focused Fund,Regular Plan,Growth Option,2026-12-04
 102767,Aditya Birla Sun Life Dynamic Term Fund - Growth - Regular Plan,Aditya Birla Sun Life Mutual Fund,Income/Debt Oriented Schemes - Dynamic Term Fund,Regular Plan,Growth,2026-12-04
 102823,SBI HEALTHCARE OPPORTUNITIES FUND - REGULAR PLAN -GROWTH,SBI Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-04
@@ -209,7 +209,7 @@ code,name,amc,category,plan,option,last_seen
 102920,CANARA ROBECO LARGE AND MID CAP FUND - REGULAR PLAN - GROWTH OPTION,Canara Robeco Mutual Fund,Equity Schemes - Large & Mid Cap Fund,Regular Plan,GROWTH OPTION,2026-12-04
 102941,SBI MIDCAP FUND - REGULAR PLAN - GROWTH,SBI Mutual Fund,Equity Scheme - Mid Cap Fund,Regular Plan,Growth,2026-12-04
 102948,HDFC Aggressive Hybrid Fund - Growth Plan,HDFC Mutual Fund,Hybrid Schemes - Aggressive Hybrid Fund,Regular Plan,Growth Option,2026-12-04
-103024,SBI LARGE & MIDCAP FUND- REGULAR PLAN -Growth,SBI Mutual Fund,Equity Scheme - Large & Mid Cap Fund,Regular Plan,Growth,2026-12-03
+103024,SBI LARGE & MIDCAP FUND- REGULAR PLAN -Growth,SBI Mutual Fund,Equity Scheme - Large & Mid Cap Fund,Regular Plan,Growth,2026-12-04
 103026,UTI-Dividend Yield Fund.-Growth,UTI Mutual Fund,Equity Schemes - Dividend Yield Fund,Regular Plan,Growth,2026-12-04
 103034,SBI MNC FUND - REGULAR PLAN -GROWTH,SBI Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-04
 103040,Kotak Contra Fund - Regular Plan - Growth,Kotak Mahindra Mutual Fund,Equity Scheme - Contra Fund,Regular Plan,Growth,2026-12-04
@@ -220,11 +220,11 @@ code,name,amc,category,plan,option,last_seen
 103131,HDFC Multi Asset Allocation Fund - Growth Option,HDFC Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,Regular Plan,Growth Option,2026-12-04
 103145,SBI COMMA Fund - REGULAR PLAN - Growth,SBI Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-04
 103149,ICICI Prudential Infrastructure Fund - Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-04
-103151,Franklin India Opportunities Fund - Growth,Franklin Templeton Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-03
+103151,Franklin India Opportunities Fund - Growth,Franklin Templeton Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-04
 103155,Aditya Birla Sun Life Aggressive Hybrid Fund - Regular Plan-Growth,Aditya Birla Sun Life Mutual Fund,Hybrid Schemes - Aggressive Hybrid Fund,Regular Plan,GROWTH,2026-12-04
 103159,Tata Treasury Advantage Fund - Regular Plan - Growth Option,Tata Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,Regular Plan,Growth Option,2026-12-04
 103166,Aditya Birla Sun Life Flexi Cap Fund - Growth - Regular Plan,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Flexi Cap Fund,Regular Plan,GROWTH,2026-12-04
-103168,Aditya Birla Sun Life Digital India Fund - Growth - Regular Plan,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,GROWTH,2026-12-03
+103168,Aditya Birla Sun Life Digital India Fund - Growth - Regular Plan,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,GROWTH,2026-12-04
 103174,Aditya Birla Sun Life Large Cap Fund-Growth,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Large Cap Fund,Regular Plan,GROWTH,2026-12-04
 103178,Aditya Birla Sun Life Corporate Bond Fund - Growth - Regular Plan,Aditya Birla Sun Life Mutual Fund,Debt Scheme - Corporate Bond Fund,Regular Plan,GROWTH,2026-12-04
 103192,Aditya Birla Sun Life Ultra Short to Short Term Fund -Regular- Growth Plan,Aditya Birla Sun Life Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,Regular Plan,GROWTH,2026-12-04
@@ -243,7 +243,7 @@ code,name,amc,category,plan,option,last_seen
 103476,Aditya Birla Sun Life Infrastructure Fund-Growth,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,GROWTH,2026-12-04
 103504,SBI Large Cap FUND-REGULAR PLAN GROWTH,SBI Mutual Fund,Equity Scheme - Large Cap Fund,Regular Plan,Growth,2026-12-04
 103633,ICICI Prudential Money Market Fund Option - Growth,ICICI Prudential Mutual Fund,Debt Scheme - Money Market Fund,Regular Plan,Growth,2026-12-04
-103678,Franklin India Dividend Yield Fund-Growth Plan,Franklin Templeton Mutual Fund,Equity Scheme - Dividend Yield Fund,Regular Plan,Growth,2026-12-03
+103678,Franklin India Dividend Yield Fund-Growth Plan,Franklin Templeton Mutual Fund,Equity Scheme - Dividend Yield Fund,Regular Plan,Growth,2026-12-04
 103780,JM Arbitrage Fund (Regular) - Growth Option,JM Financial Mutual Fund,Hybrid Schemes - Arbitrage Fund,Regular Plan,Growth Option,2026-12-04
 103819,DSP Large & Mid Cap Fund - Regular Plan - Growth,DSP Mutual Fund,Equity Scheme - Large & Mid Cap Fund,Regular Plan,Growth,2026-12-04
 104075,UTI Arbitrage Fund - Regular Plan - Growth Option,UTI Mutual Fund,Hybrid Schemes - Arbitrage Fund,Regular Plan,Growth,2026-12-04
@@ -290,16 +290,16 @@ code,name,amc,category,plan,option,last_seen
 106317,Invesco India Balanced Advantage Fund - Regular Plan - Growth,Invesco Mutual Fund,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation,Regular Plan,Growth,2026-12-04
 106370,Sundaram Global Brand Theme-Equity Active FOF - Regular Growth,Sundaram Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,GROWTH,2026-12-03
 106425,UTI India Consumer Fund - Regular Plan - Growth Option,UTI Mutual Fund,Equity Schemes - Thematic Fund,Regular Plan,Growth,2026-12-04
-106441,Kotak Global Emerging Market Overseas Equity Active FOF- Growth,Kotak Mahindra Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,Regular Plan,Growth,2026-12-03
-106597,DSP World Gold Mining Overseas Equity Omni FoF - Regular Plan - Growth,DSP Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-03
+106441,Kotak Global Emerging Market Overseas Equity Active FOF- Growth,Kotak Mahindra Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,Regular Plan,Growth,2026-12-04
+106597,DSP World Gold Mining Overseas Equity Omni FoF - Regular Plan - Growth,DSP Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-04
 106624,UTI Short Term Fund - Regular Plan - Growth Option,UTI Mutual Fund,Income/Debt Oriented Schemes - Short Term Fund,Regular Plan,Growth,2026-12-04
 106654,Invesco India Infrastructure Fund - Regular Plan - Growth Option,Invesco Mutual Fund,Equity Schemes - Thematic Fund,Regular Plan,Growth,2026-12-04
 106793,HDFC ARBITRAGE FUND - Regular Plan -Growth Option,HDFC Mutual Fund,Hybrid Scheme - Arbitrage Fund,Regular Plan,Growth Option,2026-12-04
 106823,ICICI Prudential Small Cap Fund - Growth,ICICI Prudential Mutual Fund,Equity Schemes - Small Cap Fund,Regular Plan,Growth,2026-12-04
 106841,HDFC Floating Interest Rates Fund - Growth Option,HDFC Mutual Fund,Income/Debt Oriented Schemes - Floating Interest Rates Fund,Regular Plan,Growth Option,2026-12-04
 106871,LIC MF Large Cap Fund-Regular Plan-Growth,LIC Mutual Fund,Equity Scheme - Large Cap Fund,Regular Plan,Growth,2026-12-04
-106873,Aditya Birla Sun Life International Equity Fund - Growth - Regular Plan,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,GROWTH,2026-12-03
-106979,Franklin Asian Equity Fund - Growth Plan,Franklin Templeton Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-03
+106873,Aditya Birla Sun Life International Equity Fund - Growth - Regular Plan,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,GROWTH,2026-12-04
+106979,Franklin Asian Equity Fund - Growth Plan,Franklin Templeton Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-04
 107288,JM ELSS - Tax Saver Fund (Regular) - Growth option,JM Financial Mutual Fund,Equity Schemes - ELSS- Tax Saver Fund,Regular Plan,Growth Option,2026-12-04
 107353,Invesco India Multi Cap Fund - Regular Plan - Growth Option,Invesco Mutual Fund,Equity Schemes - Multi Cap Fund,Regular Plan,Growth,2026-12-04
 107410,JM Focused Fund (Regular) - Growth Option,JM Financial Mutual Fund,Equity Schemes - Focused Fund,Regular Plan,Growth Option,2026-12-04
@@ -309,9 +309,9 @@ code,name,amc,category,plan,option,last_seen
 107705,Mirae Asset Ultra Short to Short Term Fund - Regular Plan - Growth,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,Regular Plan,Growth,2026-12-04
 107745,Aditya Birla Sun Life ELSS Tax Saver Fund - Growth Option,Aditya Birla Sun Life Mutual Fund,Equity Scheme - ELSS,Regular Plan,GROWTH,2026-12-04
 107763,LIC MF Infrastructure Fund-Regular Plan-Growth,LIC Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-04
-107988,HSBC Global Emerging Markets Fund - Growth,HSBC Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,Regular Plan,Growth,2026-12-03
+107988,HSBC Global Emerging Markets Fund - Growth,HSBC Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,Regular Plan,Growth,2026-12-04
 108167,Aditya Birla Sun Life Value Fund - Growth Option,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Value Fund,Regular Plan,GROWTH,2026-12-04
-108202,DSP Natural Resources And New Energy Fund - Regular - Growth,DSP Mutual Fund,Equity Schemes - Thematic Fund,Regular Plan,Growth,2026-12-03
+108202,DSP Natural Resources And New Energy Fund - Regular - Growth,DSP Mutual Fund,Equity Schemes - Thematic Fund,Regular Plan,Growth,2026-12-04
 108249,Nippon India Quant Fund -Growth Plan - Growth Option,Nippon India Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth Option,2026-12-04
 108273,Aditya Birla Sun Life Banking & PSU Debt Fund - Regular Plan-Growth,Aditya Birla Sun Life Mutual Fund,Income/Debt Oriented Schemes - Banking and PSU Debt Fund,Regular Plan,GROWTH,2026-12-04
 108378,Invesco India Financial Services Fund - Regular Plan - Growth,Invesco Mutual Fund,Equity Schemes - Sectoral Fund,Regular Plan,Growth,2026-12-04
@@ -351,7 +351,7 @@ code,name,amc,category,plan,option,last_seen
 111599,UTI Multi Asset Allocation Fund - Regular Plan - Growth Option,UTI Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,Regular Plan,Growth,2026-12-04
 111638,Edelweiss ELSS Tax Saver Fund - Regular Plan - Growth Option,Edelweiss Mutual Fund,Equity Schemes - ELSS- Tax Saver Fund,Regular Plan,Growth,2026-12-04
 111646,Mirae Asset Liquid Fund - Regular Plan - Growth,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,Regular Plan,Growth,2026-12-04
-111704,Baroda BNP Paribas LIQUID FUND - Regular Plan - GROWTH OPTION,Baroda BNP Paribas Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,Regular Plan,Growth Option,2026-12-04
+111704,Baroda BNP Paribas LIQUID FUND - Regular Plan - GROWTH OPTION,Baroda BNP Paribas Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,Regular Plan,Growth Option,2026-12-06
 111710,BANK OF INDIA ELSS Tax Saver FUND  -Regular Plan- Growth,Bank of India Mutual Fund,Equity Schemes - ELSS- Tax Saver Fund,Regular Plan,Growth,2026-12-04
 111712,BANK OF INDIA Conservative Hybrid Fund-Regular Plan-Growth,Bank of India Mutual Fund,Hybrid Schemes - Conservative Hybrid Fund,Regular Plan,Growth,2026-12-04
 111722,CANARA ROBECO ELSS - TAX SAVER FUND - REGULAR PLAN - GROWTH OPTION,Canara Robeco Mutual Fund,Equity Schemes - ELSS- Tax Saver Fund,Regular Plan,GROWTH OPTION,2026-12-04
@@ -375,13 +375,13 @@ code,name,amc,category,plan,option,last_seen
 112117,Edelweiss Balanced Advantage Fund - Regular Plan - Growth Option,Edelweiss Mutual Fund,Hybrid Scheme - Dynamic Asset Allocation or Balanced Advantage,Regular Plan,Growth,2026-12-04
 112120,Invesco India Money Market Fund - Regular - Growth,Invesco Mutual Fund,Income/Debt Oriented Schemes - Money Market Fund,Regular Plan,Growth,2026-12-04
 112123,Invesco India Money Market Fund - Growth,Invesco Mutual Fund,Income/Debt Oriented Schemes - Money Market Fund,Regular Plan,Growth,2026-12-04
-112126,DSP Global Clean Energy Overseas Equity Omni FoF - Regular Plan - Growth,DSP Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-03
+112126,DSP Global Clean Energy Overseas Equity Omni FoF - Regular Plan - Growth,DSP Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-04
 112152,CANARA ROBECO CONSUMPTION FUND - REGULAR PLAN - GROWTH OPTION,Canara Robeco Mutual Fund,Equity Schemes - Thematic Fund,Regular Plan,GROWTH OPTION,2026-12-04
 112171,Invesco India PSU Equity Fund - Regular Plan - Growth,Invesco Mutual Fund,Equity Schemes - Thematic Fund,Regular Plan,Growth,2026-12-04
 112210,Axis Liquid Fund - Regular Plan - Growth Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,Regular Plan,Growth Option,2026-12-04
 112214,Axis Treasury Advantage Fund - Regular Plan - Growth Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,Regular Plan,Growth Option,2026-12-04
 112277,Axis Large Cap Fund - Regular Plan - Growth,Axis Mutual Fund,Equity Schemes - Large Cap Fund,Regular Plan,Growth Option,2026-12-04
-112293,DSP World Mining Overseas Equity Omni FoF - Regular Plan - Growth,DSP Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-03
+112293,DSP World Mining Overseas Equity Omni FoF - Regular Plan - Growth,DSP Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-04
 112323,Axis ELSS Tax Saver Fund - Regular Plan - Growth,Axis Mutual Fund,Equity Schemes - ELSS- Tax Saver Fund,Regular Plan,Growth Option,2026-12-04
 112327,Bandhan Conservative Hybrid Passive FOF - Regular Plan - Growth,Bandhan Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-04
 112329,Bandhan Multi-Asset Passive FOF - Regular Plan - Growth,Bandhan Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-04
@@ -423,9 +423,9 @@ code,name,amc,category,plan,option,last_seen
 115068,Axis Dynamic Bond Fund - Regular Plan - Growth Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Dynamic Term Fund,Regular Plan,Growth Option,2026-12-04
 115077,CANARA ROBECO SHORT TERM FUND - REGULAR PLAN - GROWTH OPTION,Canara Robeco Mutual Fund,Income/Debt Oriented Schemes - Short Term Fund,Regular Plan,GROWTH OPTION,2026-12-04
 115092,ICICI Prudential Ultra Short Term Fund - Growth,ICICI Prudential Mutual Fund,Debt Scheme - Ultra Short Duration Fund,Regular Plan,Growth,2026-12-04
-115116,HSBC Brazil Fund-Growth,HSBC Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,Regular Plan,Growth,2026-12-03
+115116,HSBC Brazil Fund-Growth,HSBC Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,Regular Plan,Growth,2026-12-04
 115270,Union Flexi Cap Fund - Growth Option,Union Mutual Fund,Equity Scheme - Flexi Cap Fund,Regular Plan,Growth Option,2026-12-04
-115398,Union Liquid Fund - Growth Option,Union Mutual Fund,Debt Scheme - Liquid Fund,Regular Plan,Growth Option,2026-12-04
+115398,Union Liquid Fund - Growth Option,Union Mutual Fund,Debt Scheme - Liquid Fund,Regular Plan,Growth Option,2026-12-05
 115676,SBI GOLD FUND REGULAR PLAN - GROWTH,SBI Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-04
 115833,ICICI Prudential Gold ETF FOF - Growth,ICICI Prudential Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-04
 115897,Axis Gold Fund - Regular Plan - Growth Option,Axis Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth Option,2026-12-04
@@ -440,28 +440,28 @@ code,name,amc,category,plan,option,last_seen
 116485,PGIM India Dynamic Term Fund - Growth Option,PGIM India Mutual Fund,Income/Debt Oriented Schemes - Dynamic Term Fund,Regular Plan,Regular Growth,2026-12-04
 116547,Groww Largecap Fund (formerly known as Indiabulls Blue Chip Fund) - Regular Plan- Growth Option,Groww Mutual Fund,Equity Schemes - Large Cap Fund,Regular Plan,Growth,2026-12-04
 116555,Union Dynamic Term Fund - Growth Option,Union Mutual Fund,Income/Debt Oriented Schemes - Dynamic Term Fund,Regular Plan,Growth Option,2026-12-04
-116633,Franklin U.S. Opportunities Equity Active Fund of Funds - Growth,Franklin Templeton Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-03
+116633,Franklin U.S. Opportunities Equity Active Fund of Funds - Growth,Franklin Templeton Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-04
 116796,Aditya Birla Sun Life Gold Fund-Growth,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,GROWTH,2026-12-04
 116894,Axis Strategic Bond Fund - Regular Plan - Growth Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Medium Term Fund,Regular Plan,Growth Option,2026-12-04
 117312,Taurus Banking & Financial Services Fund - Regular Plan - Growth,Taurus Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-04
 117446,Axis Banking & PSU Debt Fund - Regular Plan - Growth option,Axis Mutual Fund,Income/Debt Oriented Schemes - Banking and PSU Debt Fund,Regular Plan,Growth option,2026-12-04
 117549,Baroda BNP Paribas Banking and Financial Services Fund - Regular - Growth Option,Baroda BNP Paribas Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth Option,2026-12-04
 117560,Axis Focused Fund - Regular Plan - Growth Option,Axis Mutual Fund,Equity Schemes - Focused Fund,Regular Plan,Growth Option,2026-12-04
-117620,ICICI Prudential US Bluechip Equity Fund - Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-03
-117691,DSP US Specific Equity Omni FoF - Regular Plan - Growth Option,DSP Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-03
+117620,ICICI Prudential US Bluechip Equity Fund - Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-04
+117691,DSP US Specific Equity Omni FoF - Regular Plan - Growth Option,DSP Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-04
 117716,Kotak Credit Risk Fund - Growth,Kotak Mahindra Mutual Fund,Debt Scheme - Credit Risk Fund,Regular Plan,Growth,2026-12-04
 117981,UTI Credit Risk Fund  - Regular Plan - Growth Option,UTI Mutual Fund,Income/Debt Oriented Schemes - Credit Risk Fund,Regular Plan,Growth,2026-12-04
 118232,Invesco India Banking and PSU Debt Fund - Regular Plan - Growth Option,Invesco Mutual Fund,Income/Debt Oriented Schemes - Banking and PSU Debt Fund,Regular Plan,Growth,2026-12-04
 118902,HSBC Liquid Fund - Regular Growth,HSBC Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,Regular Plan,Growth,2026-12-04
 118907,HSBC Liquid Fund - Growth,HSBC Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,Regular Plan,Growth,2026-12-04
 120576,SBI CONSUMPTION OPPORTUNITIES FUND - REGULAR - GROWTH,SBI Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-04
-120577,SBI TECHNOLOGY OPPORTUNITIES FUND - REGULAR PLAN - GROWTH,SBI Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-03
+120577,SBI TECHNOLOGY OPPORTUNITIES FUND - REGULAR PLAN - GROWTH,SBI Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-04
 121280,Bandhan Banking and PSU Debt Fund - Regular Growth,Bandhan Mutual Fund,Income/Debt Oriented Schemes - Banking and PSU Debt Fund,Regular Plan,Growth,2026-12-04
 122387,Motilal Oswal Focused Fund - Regular Plan Growth Option,Motilal Oswal Mutual Fund,Equity Scheme - Focused Fund,Regular Plan,Growth,2026-12-04
 122612,360 ONE Dynamic Term Fund - Regular Plan - Growth Option,360 ONE Mutual Fund,Income/Debt Oriented Schemes - Dynamic Term Fund,Regular Plan,GROWTH Option,2026-12-04
-122640,Parag Parikh Flexi Cap Fund - Regular Plan - Growth,PPFAS Mutual Fund,Equity Scheme - Flexi Cap Fund,Regular Plan,Growth,2026-12-03
+122640,Parag Parikh Flexi Cap Fund - Regular Plan - Growth,PPFAS Mutual Fund,Equity Scheme - Flexi Cap Fund,Regular Plan,Growth,2026-12-04
 122644,Aditya Birla Sun Life Floating Interest Rate Fund-Regular Plan-Growth,Aditya Birla Sun Life Mutual Fund,Income/Debt Oriented Schemes - Floating Interest Rates Fund,Regular Plan,GROWTH,2026-12-04
-123651,ICICI Prudential Global Stable Equity Fund (FOF) - Growth,ICICI Prudential Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-03
+123651,ICICI Prudential Global Stable Equity Fund (FOF) - Growth,ICICI Prudential Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-04
 123690,Kotak Banking and PSU Debt - Growth,Kotak Mahindra Mutual Fund,Debt Scheme - Banking and PSU Fund,Regular Plan,Growth,2026-12-04
 123708,Groww Short Term Fund (formerly known as Indiabulls Short Term Fund )- Regular Plan - Growth Option,Groww Mutual Fund,Income/Debt Oriented Schemes - Short Term Fund,Regular Plan,Growth,2026-12-04
 124172,DSP Banking and PSU Debt Fund - Regular Plan - Growth,DSP Mutual Fund,Income/Debt Oriented Schemes - Banking and PSU Debt Fund,Regular Plan,Growth,2026-12-04
@@ -478,24 +478,24 @@ code,name,amc,category,plan,option,last_seen
 126687,CANARA ROBECO CORPORATE BOND FUND - REGULAR PLAN - GROWTH OPTION,Canara Robeco Mutual Fund,Income/Debt Oriented Schemes - Corporate Bond Fund,Regular Plan,GROWTH OPTION,2026-12-04
 126939,UTI Banking & PSU Debt Fund- Regular Plan - Growth Option,UTI Mutual Fund,Income/Debt Oriented Schemes - Banking and PSU Debt Fund,Regular Plan,Growth,2026-12-04
 127039,Motilal Oswal Midcap Fund-Regular Plan-Growth Option,Motilal Oswal Mutual Fund,Equity Scheme - Mid Cap Fund,,,2026-12-04
-127073,HSBC Asia Pacific (Ex Japan) Dividend Yield Fund - Growth,HSBC Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,Regular Plan,Growth,2026-12-03
+127073,HSBC Asia Pacific (Ex Japan) Dividend Yield Fund - Growth,HSBC Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,Regular Plan,Growth,2026-12-04
 127849,BANK OF INDIA BALANCED ADVANTAGE FUND REGULAR PLAN  GROWTH,Bank of India Mutual Fund,Hybrid Scheme - Dynamic Asset Allocation or Balanced Advantage,Regular Plan,Growth,2026-12-04
 128009,Kotak Medium Term Fund - Growth,Kotak Mahindra Mutual Fund,Debt Scheme - Medium Duration Fund,Regular Plan,Growth,2026-12-04
 128053,HDFC Credit Risk Fund - Growth Option,HDFC Mutual Fund,Income/Debt Oriented Schemes - Credit Risk Fund,Regular Plan,Growth Option,2026-12-04
 128628,HDFC Banking and PSU Debt Fund - Growth Option,HDFC Mutual Fund,Debt Scheme - Banking and PSU Fund,Regular Plan,Growth Option,2026-12-04
 129006,Franklin India Banking & PSU Debt Fund - Growth,Franklin Templeton Mutual Fund,Debt Scheme - Banking and PSU Fund,Regular Plan,Growth,2026-12-04
 129048,Motilal Oswal Flexi Cap Fund Regular Plan-Growth Option,Motilal Oswal Mutual Fund,Equity Scheme - Flexi Cap Fund,Regular Plan,Growth,2026-12-04
-129065,HSBC Aggressive Hybrid Active FOF - Growth,HSBC Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-03
+129065,HSBC Aggressive Hybrid Active FOF - Growth,HSBC Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-04
 129187,Invesco India - Invesco Global Equity Income Fund of Fund - Regular Plan - Growth,Invesco Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,Regular Plan,Growth,2026-12-04
-129191,HSBC Multi Asset Active FOF - Growth,HSBC Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-03
-129195,HSBC Income Plus Arbitrage Active FOF - Growth,HSBC Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-03
+129191,HSBC Multi Asset Active FOF - Growth,HSBC Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-04
+129195,HSBC Income Plus Arbitrage Active FOF - Growth,HSBC Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-04
 129213,Sundaram Infrastructure Advantage Fund Regular Plan - Growth,Sundaram Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,GROWTH,2026-12-04
 129310,ICICI Prudential Dividend Yield Fund Growth Option,ICICI Prudential Mutual Fund,Equity Schemes - Dividend Yield Fund,Regular Plan,Growth,2026-12-04
 129647,Union Small Cap Fund - Regular Plan - Growth Option,Union Mutual Fund,Equity Scheme - Small Cap Fund,Regular Plan,Growth Option,2026-12-04
 130037,Nippon India Medium Term Fund - Growth Option,Nippon India Mutual Fund,Income/Debt Oriented Schemes - Medium Term Fund,Regular Plan,Growth Option,2026-12-04
 130205,Edelweiss Arbitrage Fund- Regular Plan- Growth Option,Edelweiss Mutual Fund,Hybrid Scheme - Arbitrage Fund,Regular Plan,Growth,2026-12-04
 130309,Axis Credit Risk Fund - Regular Plan - Growth,Axis Mutual Fund,Income/Debt Oriented Schemes - Credit Risk Fund,Regular Plan,Growth Option,2026-12-04
-130492,DSP Income Plus Arbitrage Omni FoF - Regular Plan - Growth,DSP Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-03
+130492,DSP Income Plus Arbitrage Omni FoF - Regular Plan - Growth,DSP Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-04
 130496,HDFC Large & Mid Cap Fund - Growth Option,HDFC Mutual Fund,Equity Schemes - Large & Mid Cap Fund,Regular Plan,Growth Option,2026-12-04
 130502,HDFC Small Cap Fund - Growth Option,HDFC Mutual Fund,Equity Scheme - Small Cap Fund,Regular Plan,Growth Option,2026-12-04
 130533,HDFC Income Plus Arbitrage Active FOF - Growth Option,HDFC Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth Option,2026-12-04
@@ -508,14 +508,14 @@ code,name,amc,category,plan,option,last_seen
 131372,Kotak Equity Savings Fund - Regular - Growth,Kotak Mahindra Mutual Fund,Hybrid Scheme - Equity Savings,Regular Plan,Growth,2026-12-04
 131578,360 ONE Focused Fund -Regular Plan - Growth,360 ONE Mutual Fund,Equity Schemes - Focused Fund,Regular Plan,GROWTH Option,2026-12-04
 131666,Aditya Birla Sun Life Balanced Advantage Fund - Regular Plan - Growth Option,Aditya Birla Sun Life Mutual Fund,Hybrid Scheme - Dynamic Asset Allocation or Balanced Advantage,Regular Plan,GROWTH,2026-12-04
-131864,Aditya Birla Sun Life Multi Asset Omni FoF- Regular Plan - Growth Option,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,GROWTH,2026-12-03
-131896,Aditya Birla Sun Life Income Plus Arbitrage Active FOF- Regular Plan - Growth Option,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,GROWTH,2026-12-03
+131864,Aditya Birla Sun Life Multi Asset Omni FoF- Regular Plan - Growth Option,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,GROWTH,2026-12-04
+131896,Aditya Birla Sun Life Income Plus Arbitrage Active FOF- Regular Plan - Growth Option,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,GROWTH,2026-12-04
 132138,Aditya Birla SUn Life Global Emerging Opportunities Fund - Regular Plan - Growth Option,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,GROWTH,2026-12-03
-132174,Aditya Birla Sun Life Aggressive Hybrid Omni FOF- Regular Plan - Growth Option,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,GROWTH,2026-12-03
-132178,Aditya Birla Sun Life Conservative Hybrid Active FOF- Regular Plan - Growth Option,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,GROWTH,2026-12-03
-132180,Aditya Birla Sun Life Dynamic Asset Allocation Omni FOF- Regular Plan - Growth Option,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,GROWTH,2026-12-03
+132174,Aditya Birla Sun Life Aggressive Hybrid Omni FOF- Regular Plan - Growth Option,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,GROWTH,2026-12-04
+132178,Aditya Birla Sun Life Conservative Hybrid Active FOF- Regular Plan - Growth Option,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,GROWTH,2026-12-04
+132180,Aditya Birla Sun Life Dynamic Asset Allocation Omni FOF- Regular Plan - Growth Option,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,GROWTH,2026-12-04
 132757,Tata ELSS Fund-Growth-Regular Plan,Tata Mutual Fund,Equity Schemes - ELSS- Tax Saver Fund,Regular Plan,Growth Option,2026-12-04
-132987,Franklin India Income Plus Arbitrage Active Fund of Funds- Growth Plan,Franklin Templeton Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-03
+132987,Franklin India Income Plus Arbitrage Active Fund of Funds- Growth Plan,Franklin Templeton Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-04
 132998,Aditya Birla Sun Life Equity Savings Fund - Regular Plan - Growth,Aditya Birla Sun Life Mutual Fund,Hybrid Scheme - Equity Savings,Regular Plan,GROWTH,2026-12-04
 133036,Kotak Aggressive Hybrid Fund - Regular Plan -Growth,Kotak Mahindra Mutual Fund,Hybrid Scheme - Aggressive Hybrid Fund,Regular Plan,Growth,2026-12-04
 133051,ICICI Prudential Equity Savings Fund - Cumulative option,ICICI Prudential Mutual Fund,Hybrid Scheme - Equity Savings,Regular Plan,Cumulative,2026-12-04
@@ -538,7 +538,7 @@ code,name,amc,category,plan,option,last_seen
 134593,Nippon India Equity Savings Fund- Growth Plan- Growth Option,Nippon India Mutual Fund,Hybrid Scheme - Equity Savings,Regular Plan,Growth Option,2026-12-04
 134644,SBI Equity Savings Fund - Regular Plan - Growth,SBI Mutual Fund,Hybrid Scheme - Equity Savings,Regular Plan,Growth,2026-12-04
 134815,Mirae Asset Aggressive Hybrid Fund - Regular Plan - Growth,Mirae Asset Mutual Fund,Hybrid Schemes - Aggressive Hybrid Fund,Regular Plan,Growth,2026-12-04
-134922,Nippon India US Equity Opportunities Fund- Growth Plan- Growth Option,Nippon India Mutual Fund,Equity Schemes - Thematic Fund,Regular Plan,Growth Option,2026-12-03
+134922,Nippon India US Equity Opportunities Fund- Growth Plan- Growth Option,Nippon India Mutual Fund,Equity Schemes - Thematic Fund,Regular Plan,Growth Option,2026-12-04
 135122,Axis Equity Savings Fund - Regular Plan - Growth,Axis Mutual Fund,Hybrid Schemes - Equity Savings Fund,Regular Plan,Growth Option,2026-12-04
 135343,Groww Value Fund (formerly known as Indiabulls Value Fund) - Regular Plan - Growth Option,Groww Mutual Fund,Equity Schemes - Value Fund,Regular Plan,Growth,2026-12-04
 135598,PGIM India ELSS Tax Saver Fund - Regular Plan - Growth Option,PGIM India Mutual Fund,Equity Scheme - ELSS,Regular Plan,Regular Growth,2026-12-04
@@ -556,7 +556,7 @@ code,name,amc,category,plan,option,last_seen
 136463,HDFC Retirement Fund - Hybrid-Equity Plan - Growth Option,HDFC Mutual Fund,Solution Oriented Schemes ** - Retirement Fund,Regular Plan,Growth Option,2026-12-04
 136466,HDFC Retirement Fund - Hybrid-Debt Plan - Growth Option,HDFC Mutual Fund,Solution Oriented Schemes ** - Retirement Fund,Regular Plan,Growth Option,2026-12-04
 136563,DSP Equity Savings Fund - Regular Plan - Growth,DSP Mutual Fund,Hybrid Scheme - Equity Savings,Regular Plan,Growth,2026-12-04
-138288,PGIM India Liquid Fund - Growth,PGIM India Mutual Fund,Debt Scheme - Liquid Fund,Regular Plan,Regular Growth,2026-12-04
+138288,PGIM India Liquid Fund - Growth,PGIM India Mutual Fund,Debt Scheme - Liquid Fund,Regular Plan,Regular Growth,2026-12-05
 138308,PGIM India Large Cap Fund - Growth,PGIM India Mutual Fund,Equity Scheme - Large Cap Fund,Regular Plan,Regular Growth,2026-12-04
 138318,PGIM India Corporate Bond Fund - Growth,PGIM India Mutual Fund,Debt Scheme - Corporate Bond Fund,Regular Plan,Regular Growth,2026-12-04
 138343,PGIM India Ultra Short Term Fund - Growth,PGIM India Mutual Fund,Income/Debt Oriented Schemes - Ultra Short Term Fund,Regular Plan,Regular Growth,2026-12-04
@@ -571,16 +571,16 @@ code,name,amc,category,plan,option,last_seen
 139783,Mahindra Manulife ELSS Tax Saver Fund- Regular Plan - Growth,Mahindra Manulife Mutual Fund,Equity Schemes - ELSS- Tax Saver Fund,Regular Plan,Growth,2026-12-04
 139870,Motilal Oswal Balanced Advantage Fund (MOFDYNAMIC) - Regular Plan - Growth Option,Motilal Oswal Mutual Fund,Hybrid Scheme - Dynamic Asset Allocation or Balanced Advantage,Regular Plan,Growth,2026-12-04
 140172,Edelweiss Large & Mid Cap Fund - Regular Plan - Growth Option,Edelweiss Mutual Fund,Equity Scheme - Large & Mid Cap Fund,Regular Plan,Growth,2026-12-04
-140182,Edelweiss Liquid Fund - Regular Plan - Growth Option,Edelweiss Mutual Fund,Debt Scheme - Liquid Fund,Regular Plan,Growth,2026-12-04
+140182,Edelweiss Liquid Fund - Regular Plan - Growth Option,Edelweiss Mutual Fund,Debt Scheme - Liquid Fund,Regular Plan,Growth,2026-12-05
 140225,Edelweiss Mid Cap Fund - Regular Plan - Growth Option,Edelweiss Mutual Fund,Equity Scheme - Mid Cap Fund,Regular Plan,Growth,2026-12-04
 140229,Edelweiss Money Market Fund - Regular Plan - Growth Option,Edelweiss Mutual Fund,Income/Debt Oriented Schemes - Money Market Fund,Regular Plan,Growth,2026-12-04
-140242,Edelweiss Greater China Equity Off-shore Fund - Regular Plan - Growth Option,Edelweiss Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-03
-140255,Edelweiss ASEAN Equity Off-shore Fund - Regular Plan - Growth Option,Edelweiss Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-03
-140273,Edelweiss US Value Equity Offshore Fund - Regular Plan - Growth Option,Edelweiss Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-03
+140242,Edelweiss Greater China Equity Off-shore Fund - Regular Plan - Growth Option,Edelweiss Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-04
+140255,Edelweiss ASEAN Equity Off-shore Fund - Regular Plan - Growth Option,Edelweiss Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-04
+140273,Edelweiss US Value Equity Offshore Fund - Regular Plan - Growth Option,Edelweiss Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-04
 140283,Edelweiss Banking and PSU Debt Fund - Regular Plan - Growth Option,Edelweiss Mutual Fund,Income/Debt Oriented Schemes - Banking and PSU Debt Fund,Regular Plan,Growth,2026-12-04
-140295,Edelweiss Europe Dynamic Equity Offshore Fund - Growth Option - Regular Plan,Edelweiss Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-03
+140295,Edelweiss Europe Dynamic Equity Offshore Fund - Growth Option - Regular Plan,Edelweiss Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-04
 140297,Edelweiss Gilt Fund - Regular Plan - Growth Option,Edelweiss Mutual Fund,Income/Debt Oriented Schemes - Gilt Fund,Regular Plan,Growth,2026-12-04
-140328,Edelweiss Emerging Markets Opportunities Equity Offshore Fund - Regular Plan - Growth Option,Edelweiss Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-03
+140328,Edelweiss Emerging Markets Opportunities Equity Offshore Fund - Regular Plan - Growth Option,Edelweiss Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-04
 140351,Edelweiss Equity Savings Fund - Regular Plan - Growth Option,Edelweiss Mutual Fund,Hybrid Scheme - Equity Savings,Regular Plan,Growth,2026-12-04
 140355,Edelweiss Flexi Cap Fund - Regular Plan - Growth Option,Edelweiss Mutual Fund,Equity Scheme - Flexi Cap Fund,Regular Plan,Growth,2026-12-04
 140381,Bandhan Aggressive Hybrid Fund-Regular Plan Growth,Bandhan Mutual Fund,Hybrid Scheme - Aggressive Hybrid Fund,Regular Plan,Growth,2026-12-04
@@ -589,12 +589,12 @@ code,name,amc,category,plan,option,last_seen
 140620,Mahindra Manulife Ultra Short to Short Term Fund - Regular Plan - Growth,Mahindra Manulife Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,Regular Plan,Growth,2026-12-04
 140771,Mirae Asset Dynamic Term Fund - Regular Plan - Growth,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Dynamic Term Fund,Regular Plan,Growth,2026-12-04
 141061,Quantum Dynamic Term Fund - Regular Plan Growth Option,Quantum Mutual Fund,Debt Scheme - Dynamic Bond,Regular Plan,Growth Option,2026-12-04
-141063,Quantum Diversified Equity All Cap Active FOF - Regular Plan Growth Option,Quantum Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth Option,2026-12-03
+141063,Quantum Diversified Equity All Cap Active FOF - Regular Plan Growth Option,Quantum Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth Option,2026-12-04
 141064,Quantum Gold ETF FOF - Regular Plan Growth Option,Quantum Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth Option,2026-12-04
 141066,Quantum Liquid Fund - Regular Plan Growth Option,Quantum Mutual Fund,Debt Scheme - Liquid Fund,Regular Plan,Growth Option,2026-12-06
 141068,Quantum Value Fund - Regular Plan Growth Option,Quantum Mutual Fund,Equity Scheme - Value Fund,Regular Plan,Growth Option,2026-12-04
 141070,Quantum ELSS Tax Saver Fund - Regular Plan Growth Option,Quantum Mutual Fund,Equity Scheme - ELSS,Regular Plan,Growth Option,2026-12-04
-141072,Quantum Multi Asset Active FOF - Regular Plan Growth Option,Quantum Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth Option,2026-12-03
+141072,Quantum Multi Asset Active FOF - Regular Plan Growth Option,Quantum Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth Option,2026-12-04
 141224,Mahindra Manulife Multi Cap Fund - Regular Plan - Growth,Mahindra Manulife Mutual Fund,Equity Schemes - Multi Cap Fund,Regular Plan,Growth,2026-12-04
 141247,Union Largecap Fund - Regular Plan - Growth Option,Union Mutual Fund,Equity Scheme - Large Cap Fund,Regular Plan,Growth Option,2026-12-04
 141593,Axis Corporate Bond Fund - Regular Plan Growth,Axis Mutual Fund,Income/Debt Oriented Schemes - Corporate Bond Fund,Regular Plan,Growth Option,2026-12-04
@@ -611,7 +611,7 @@ code,name,amc,category,plan,option,last_seen
 142642,Mirae Asset Short Term Fund - Regular Plan - Growth,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Short Term Fund,Regular Plan,Growth,2026-12-04
 143162,Navi Aggressive Hybrid Fund - Regular Plan - Growth,Navi Mutual Fund,Hybrid Scheme - Aggressive Hybrid Fund,Regular Plan,Growth,2026-12-04
 143239,Union Corporate Bond Fund - Regular Plan - Growth Option,Union Mutual Fund,Debt Scheme - Corporate Bond Fund,Regular Plan,Growth Option,2026-12-04
-143260,Parag Parikh Liquid Fund- Regular Plan- Growth,PPFAS Mutual Fund,Debt Scheme - Liquid Fund,Regular Plan,Growth,2026-12-05
+143260,Parag Parikh Liquid Fund- Regular Plan- Growth,PPFAS Mutual Fund,Debt Scheme - Liquid Fund,Regular Plan,Growth,2026-12-06
 143340,UTI Nifty Next 50 Index Fund - Regular Plan - Growth Option,UTI Mutual Fund,Index Funds - Equity Funds,Regular Plan,Growth,2026-12-04
 143464,Baroda BNP Paribas Ultra Short Term Fund - Regular Plan - Growth,Baroda BNP Paribas Mutual Fund,Income/Debt Oriented Schemes - Ultra Short Term Fund,Regular Plan,Growth Option,2026-12-04
 143493,Nippon India Ultra Short Term Fund- Growth Option,Nippon India Mutual Fund,Income/Debt Oriented Schemes - Ultra Short Term Fund,Regular Plan,Growth Option,2026-12-04
@@ -639,13 +639,13 @@ code,name,amc,category,plan,option,last_seen
 145040,HDFC Ultra Short Term Fund - Growth Option,HDFC Mutual Fund,Debt Scheme - Ultra Short Duration Fund,Regular Plan,Growth Option,2026-12-04
 145042,Sundaram Money Market Fund Regular Plan - Growth,Sundaram Mutual Fund,Debt Scheme - Money Market Fund,Regular Plan,GROWTH,2026-12-04
 145077,ICICI Prudential Manufacturing Fund - Cumulative Option,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Cumulative,2026-12-04
-145112,Axis Large & Mid Cap Fund - Regular Plan - Growth,Axis Mutual Fund,Equity Schemes - Large & Mid Cap Fund,Regular Plan,Growth Option,2026-12-03
+145112,Axis Large & Mid Cap Fund - Regular Plan - Growth,Axis Mutual Fund,Equity Schemes - Large & Mid Cap Fund,Regular Plan,Growth Option,2026-12-04
 145139,Invesco India Small Cap Fund - Regular Plan - Growth,Invesco Mutual Fund,Equity Schemes - Small Cap Fund,Regular Plan,Growth,2026-12-04
 145208,Tata Small Cap Fund-Regular Plan-Growth,Tata Mutual Fund,Equity Scheme - Small Cap Fund,Regular Plan,Growth Option,2026-12-04
 145287,UTI Floating Interest Rates Fund - Regular Plan  - Growth Option,UTI Mutual Fund,Income/Debt Oriented Schemes - Floating Interest Rates Fund,Regular Plan,Growth,2026-12-04
 145355,Mahindra Manulife Consumption Fund- Regular Plan - Growth,Mahindra Manulife Mutual Fund,Equity Schemes - Thematic Fund,Regular Plan,Growth,2026-12-04
 145387,Baroda BNP Paribas Balanced Advantage Fund-Regular Plan -Growth Option,Baroda BNP Paribas Mutual Fund,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation,Regular Plan,Growth Option,2026-12-04
-145456,DSP Healthcare Fund - Regular Plan - Growth,DSP Mutual Fund,Equity Schemes - Sectoral Fund,Regular Plan,Growth,2026-12-03
+145456,DSP Healthcare Fund - Regular Plan - Growth,DSP Mutual Fund,Equity Schemes - Sectoral Fund,Regular Plan,Growth,2026-12-04
 145471,Union Value Fund - Regular Plan - Growth Option,Union Mutual Fund,Equity Scheme - Value Fund,Regular Plan,Growth Option,2026-12-04
 145481,ADITYA BIRLA SUNLIFE OVERNIGHT FUND-REGULAR PLAN-GROWTH,Aditya Birla Sun Life Mutual Fund,Debt Scheme - Overnight Fund,Regular Plan,GROWTH,2026-12-04
 145535,ICICI Prudential Overnight Fund - Growth,ICICI Prudential Mutual Fund,Debt Scheme - Overnight Fund,Regular Plan,Growth,2026-12-04
@@ -690,18 +690,18 @@ code,name,amc,category,plan,option,last_seen
 146941,Aditya Birla Sun Life Retirement Fund-The 50s Plus-Debt Plan-Regular Plan-Growth,Aditya Birla Sun Life Mutual Fund,Solution Oriented Scheme - Retirement Fund,Regular Plan,GROWTH,2026-12-04
 146950,ICICI Prudential Bharat Consumption Fund - Growth Option,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-04
 146959,Sundaram Overnight Fund Regular Plan - Growth,Sundaram Mutual Fund,Debt Scheme - Overnight Fund,Regular Plan,GROWTH,2026-12-04
-146977,Tata Overnight Fund-Regular Plan-Growth,Tata Mutual Fund,Debt Scheme - Overnight Fund,Regular Plan,Growth Option,2026-12-04
-146997,Union Overnight Fund - Regular Plan - Growth Option,Union Mutual Fund,Debt Scheme - Overnight Fund,Regular Plan,Growth Option,2026-12-04
+146977,Tata Overnight Fund-Regular Plan-Growth,Tata Mutual Fund,Debt Scheme - Overnight Fund,Regular Plan,Growth Option,2026-12-06
+146997,Union Overnight Fund - Regular Plan - Growth Option,Union Mutual Fund,Debt Scheme - Overnight Fund,Regular Plan,Growth Option,2026-12-05
 147153,ITI Liquid Fund - Regular Plan - Growth Option,ITI Mutual Fund,Debt Scheme - Liquid Fund,Regular Plan,Growth Option,2026-12-04
 147184,ITI Multi Cap Fund - Regular Plan - Growth Option,ITI Mutual Fund,Equity Scheme - Multi Cap Fund,Regular Plan,Growth Option,2026-12-04
-147193,Baroda BNP Paribas Overnight Fund - Regular Plan - Growth,Baroda BNP Paribas Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,Regular Plan,Growth Option,2026-12-04
+147193,Baroda BNP Paribas Overnight Fund - Regular Plan - Growth,Baroda BNP Paribas Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,Regular Plan,Growth Option,2026-12-06
 147203,Mirae Asset Focused Fund - Regular Plan - Growth,Mirae Asset Mutual Fund,Equity Schemes - Focused Fund,Regular Plan,Growth,2026-12-04
 147213,Franklin India Overnight fund- Growth,Franklin Templeton Mutual Fund,Debt Scheme - Overnight Fund,Regular Plan,Growth,2026-12-04
 147266,Kotak Floating Interest Rates Fund -REGULAR PLAN-GROWTH OPTION,Kotak Mahindra Mutual Fund,Income/Debt Oriented Schemes - Floating Interest Rates Fund,Regular Plan,GROWTH OPTION,2026-12-04
 147290,HSBC Overnight Fund - Regular Growth,HSBC Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,Regular Plan,Growth,2026-12-04
 147303,DSP Quant Fund - Regular Plan - Growth,DSP Mutual Fund,Equity Schemes - Thematic Fund,Regular Plan,Growth,2026-12-04
 147307,WhiteOak Capital Ultra Short Term Fund- Regular plan-Growth Option,WhiteOak Capital Mutual Fund,Income/Debt Oriented Schemes - Ultra Short Term Fund,Regular Plan,Growth Option,2026-12-04
-147345,ICICI Prudential MNC Fund - Growth Option,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-03
+147345,ICICI Prudential MNC Fund - Growth Option,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-04
 147371,QUANTUM ESG BEST IN CLASS STRATEGY FUND - REGULAR PLAN - GROWTH OPTION,Quantum Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth Option,2026-12-04
 147382,Baroda BNP Paribas Money Market Fund-Regular Plan - Growth,Baroda BNP Paribas Mutual Fund,Income/Debt Oriented Schemes - Money Market Fund,Regular Plan,Growth Option,2026-12-04
 147405,Shriram Balanced Advantage Fund - Regular Growth,Shriram Mutual Fund,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation,Regular Plan,Growth,2026-12-04
@@ -713,20 +713,20 @@ code,name,amc,category,plan,option,last_seen
 147482,Parag Parikh ELSS Tax Saver Fund- Regular Growth,PPFAS Mutual Fund,Equity Scheme - ELSS,Regular Plan,Growth,2026-12-04
 147490,Union Focused Fund - Regular Plan - Growth Option,Union Mutual Fund,Equity Scheme - Focused Fund,Regular Plan,Growth Option,2026-12-04
 147494,Baroda BNP Paribas Equity Savings Fund - Regular Plan - Growth,Baroda BNP Paribas Mutual Fund,Hybrid Schemes - Equity Savings Fund,Regular Plan,Growth Option,2026-12-04
-147519,LIC MF Overnight Fund-Regular Plan-Growth,LIC Mutual Fund,Debt Scheme - Overnight Fund,Regular Plan,Growth,2026-12-04
+147519,LIC MF Overnight Fund-Regular Plan-Growth,LIC Mutual Fund,Debt Scheme - Overnight Fund,Regular Plan,Growth,2026-12-06
 147534,CANARA ROBECO OVERNIGHT FUND - REGULAR PLAN - GROWTH OPTION,Canara Robeco Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,Regular Plan,GROWTH OPTION,2026-12-04
 147544,ITI ELSS Tax Saver Fund - Regular Plan - Growth Option,ITI Mutual Fund,Equity Scheme - ELSS,Regular Plan,Growth Option,2026-12-04
 147565,Mahindra Manulife Overnight Fund - Regular Plan - Growth,Mahindra Manulife Mutual Fund,Debt Scheme - Overnight Fund,Regular Plan,Growth,2026-12-06
 147568,Axis Money Market Fund - Regular Plan - Growth Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Money Market Fund,Regular Plan,Growth Option,2026-12-04
-147569,Edelweiss Overnight Fund - Regular Plan - Growth,Edelweiss Mutual Fund,Debt Scheme - Overnight Fund,Regular Plan,Growth,2026-12-04
-147600,PGIM India Overnight Fund - Regular Plan- Growth Option,PGIM India Mutual Fund,Debt Scheme - Overnight Fund,Regular Plan,Regular Growth,2026-12-04
+147569,Edelweiss Overnight Fund - Regular Plan - Growth,Edelweiss Mutual Fund,Debt Scheme - Overnight Fund,Regular Plan,Growth,2026-12-05
+147600,PGIM India Overnight Fund - Regular Plan- Growth Option,PGIM India Mutual Fund,Debt Scheme - Overnight Fund,Regular Plan,Regular Growth,2026-12-05
 147618,ITI Arbitrage Fund - Regular Plan - Growth Option,ITI Mutual Fund,Hybrid Scheme - Arbitrage Fund,Regular Plan,Growth Option,2026-12-04
 147619,Motilal Oswal Nifty Bank Index - Regular Plan,Motilal Oswal Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
 147621,Motilal Oswal Nifty Midcap 150 Index Fund - Regular Plan,Motilal Oswal Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
 147624,Motilal Oswal Nifty Smallcap 250 Index - Regular Plan,Motilal Oswal Mutual Fund,Other Scheme - Index Funds,Regular Plan,GROWTH,2026-12-04
 147626,Motilal Oswal Nifty 500 Index Fund - Regular Plan,Motilal Oswal Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
-147647,ICICI Prudential Global Advantage Fund (FOF) - Growth Option,ICICI Prudential Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-03
-147661,ICICI Prudential Commodities Fund - Growth Option,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-03
+147647,ICICI Prudential Global Advantage Fund (FOF) - Growth Option,ICICI Prudential Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-04
+147661,ICICI Prudential Commodities Fund - Growth Option,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-04
 147665,Axis Nifty 100 Index Fund - Regular Plan - Growth Option,Axis Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth Option,2026-12-04
 147701,Motilal Oswal Large and Midcap Fund - Regular Plan Growth,Motilal Oswal Mutual Fund,Equity Scheme - Large & Mid Cap Fund,Regular Plan,Growth,2026-12-04
 147714,ITI Overnight Fund - Regular Plan - Growth Option,ITI Mutual Fund,Debt Scheme - Overnight Fund,Regular Plan,Growth Option,2026-12-04
@@ -742,35 +742,35 @@ code,name,amc,category,plan,option,last_seen
 147823,Axis Retirement Fund - Aggressive Plan - Regular Growth,Axis Mutual Fund,Solution Oriented Schemes ** - Retirement Fund,Regular Plan,Growth Option,2026-12-04
 147828,Axis Retirement Fund - Dynamic Plan - Regular Growth,Axis Mutual Fund,Solution Oriented Schemes ** - Retirement Fund,Regular Plan,Growth Option,2026-12-04
 147832,Axis Retirement Fund - Conservative Plan - Regular Growth,Axis Mutual Fund,Solution Oriented Schemes ** - Retirement Fund,Regular Plan,Growth Option,2026-12-04
-147836,JM Overnight Fund (Regular) - Growth,JM Financial Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,Regular Plan,Growth Option,2026-12-04
+147836,JM Overnight Fund (Regular) - Growth,JM Financial Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,Regular Plan,Growth Option,2026-12-06
 147843,Mahindra Manulife Large & Mid Cap Fund - Regular Plan - Growth,Mahindra Manulife Mutual Fund,Equity Schemes - Large & Mid Cap Fund,Regular Plan,Growth,2026-12-04
 147846,Aditya Birla Sun Life PSU Equity Fund-Regular Plan-Growth,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,GROWTH,2026-12-04
-147854,Bharat Bond FOF - April 2030 - Regular Plan - Growth Option,Edelweiss Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-03
+147854,Bharat Bond FOF - April 2030 - Regular Plan - Growth Option,Edelweiss Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-04
 147878,Invesco India Overnight Fund - Regular Plan - Growth,Invesco Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,Regular Plan,Growth,2026-12-04
-147890,Axis Income Plus Arbitrage Omni FOF - Regular Plan - Growth Option,Axis Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth Option,2026-12-03
+147890,Axis Income Plus Arbitrage Omni FOF - Regular Plan - Growth Option,Axis Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth Option,2026-12-04
 147907,HSBC Ultra Short Term Fund - Regular Growth,HSBC Mutual Fund,Income/Debt Oriented Schemes - Ultra Short Term Fund,,,2026-12-04
 147920,ITI Small Cap Fund - Regular Plan - Growth Option,ITI Mutual Fund,Equity Scheme - Small Cap Fund,Regular Plan,Growth Option,2026-12-04
 147929,Axis ESG Integration Strategy Fund - Regular Plan - Growth Option,Axis Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth Option,2026-12-04
 147936,BANK OF INDIA Overnight Fund Regular Plan Growth,Bank of India Mutual Fund,Debt Scheme - Overnight Fund,Regular Plan,Growth,2026-12-06
 147944,BANDHAN SMALL CAP FUND - REGULAR PLAN GROWTH,Bandhan Mutual Fund,Equity Scheme - Small Cap Fund,Regular Plan,Growth,2026-12-04
-148033,ICICI Prudential Diversified Equity All Cap Omni FOF - Growth,ICICI Prudential Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-03
-148050,Tata Multi Asset Allocation Fund-Regular Plan-Growth,Tata Mutual Fund,Hybrid Scheme - Multi Asset Allocation,Regular Plan,Growth Option,2026-12-03
-148064,Edelweiss US Technology Equity Fund of Fund- Regular Plan- Growth,Edelweiss Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-03
+148033,ICICI Prudential Diversified Equity All Cap Omni FOF - Growth,ICICI Prudential Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-04
+148050,Tata Multi Asset Allocation Fund-Regular Plan-Growth,Tata Mutual Fund,Hybrid Scheme - Multi Asset Allocation,Regular Plan,Growth Option,2026-12-04
+148064,Edelweiss US Technology Equity Fund of Fund- Regular Plan- Growth,Edelweiss Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-04
 148071,Union Midcap Fund - Regular Plan - Growth Option,Union Mutual Fund,Equity Scheme - Mid Cap Fund,Regular Plan,Growth Option,2026-12-04
 148159,PGIM India Money Market Fund - Regular Plan - Growth Option,PGIM India Mutual Fund,Debt Scheme - Money Market Fund,Regular Plan,Regular Growth,2026-12-04
 148351,ITI Large Cap Fund - Regular Plan - Growth Option,ITI Mutual Fund,Equity Scheme - Large Cap Fund,Regular Plan,Growth Option,2026-12-04
-148382,Motilal Oswal S&P 500 Index Fund - Regular Plan Growth,Motilal Oswal Mutual Fund,Other Scheme - Index Funds,Regular Plan,GROWTH,2026-12-03
+148382,Motilal Oswal S&P 500 Index Fund - Regular Plan Growth,Motilal Oswal Mutual Fund,Other Scheme - Index Funds,Regular Plan,GROWTH,2026-12-04
 148400,Mirae Asset Arbitrage Fund - Regular Plan - Growth,Mirae Asset Mutual Fund,Hybrid Schemes - Arbitrage Fund,Regular Plan,Growth,2026-12-04
 148405,BANK OF INDIA Flexi Cap Fund Regular Plan -Growth,Bank of India Mutual Fund,Equity Scheme - Flexi Cap Fund,Regular Plan,Growth,2026-12-04
 148409,HSBC Focused Fund - Regular Growth,HSBC Mutual Fund,Equity Schemes - Focused Fund,Regular Plan,Growth,2026-12-04
 148416,Mirae Asset Banking and PSU Debt Fund - Regular Plan - Growth,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Banking and PSU Debt Fund,Regular Plan,Growth,2026-12-04
-148452,BHARAT Bond FOF- April 2031- Regular Plan- Growth Option,Edelweiss Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-03
-148459,Nippon India Multi Asset Allocation Fund - Regular Plan - Growth Option,Nippon India Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,Regular Plan,Growth Option,2026-12-03
+148452,BHARAT Bond FOF- April 2031- Regular Plan- Growth Option,Edelweiss Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-04
+148459,Nippon India Multi Asset Allocation Fund - Regular Plan - Growth Option,Nippon India Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,Regular Plan,Growth Option,2026-12-04
 148467,Mahindra Manulife Arbitrage Fund - Regular Plan - Growth,Mahindra Manulife Mutual Fund,Hybrid Schemes - Arbitrage Fund,Regular Plan,Growth,2026-12-04
 148471,Baroda BNP Paribas Large and Mid Cap Fund-Regular Plan-Growth Option,Baroda BNP Paribas Mutual Fund,Equity Scheme - Large & Mid Cap Fund,Regular Plan,Growth Option,2026-12-04
 148483,Invesco India Focused Fund - Regular Plan - Growth,Invesco Mutual Fund,Equity Schemes - Focused Fund,Regular Plan,Growth,2026-12-04
-148486,Axis Global Equity Alpha Fund of Fund - Regular Plan - Growth Option,Axis Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,Regular Plan,Growth Option,2026-12-03
-148489,SBI Children's Fund - Investment Plan - Regular Plan - Growth,SBI Mutual Fund,Solution Oriented Scheme - Children’s Fund,Regular Plan,Growth,2026-12-03
+148486,Axis Global Equity Alpha Fund of Fund - Regular Plan - Growth Option,Axis Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,Regular Plan,Growth Option,2026-12-04
+148489,SBI Children's Fund - Investment Plan - Regular Plan - Growth,SBI Mutual Fund,Solution Oriented Scheme - Children’s Fund,Regular Plan,Growth,2026-12-04
 148502,Mirae Asset Diversified Equity Allocator Passive FOF - Regular Plan - Growth,Mirae Asset Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-04
 148504,Sundaram Large Cap Fund(Formerly Known as Sundaram Blue Chip Fund) Regular Plan - Growth,Sundaram Mutual Fund,Equity Scheme - Large Cap Fund,Regular Plan,GROWTH,2026-12-04
 148517,ICICI Prudential ESG Exclusionary Strategy Fund - Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-04
@@ -779,7 +779,7 @@ code,name,amc,category,plan,option,last_seen
 148535,ITI Banking & PSU Debt Fund - Regular Plan - Growth Option,ITI Mutual Fund,Debt Scheme - Banking and PSU Fund,Regular Plan,Growth Option,2026-12-04
 148537,Aditya Birla Sun Life Special Opportunities Fund-Regular Plan-Growth,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,GROWTH,2026-12-04
 148543,SBI Floating Interest Rates Fund - Regular Plan - Growth,SBI Mutual Fund,Income/Debt Oriented Schemes - Floating Interest Rates Fund,Regular Plan,Growth,2026-12-04
-148557,Edelweiss MSCI India Domestic & World Healthcare 45 index Fund Regular Plan - Growth,Edelweiss Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-03
+148557,Edelweiss MSCI India Domestic & World Healthcare 45 index Fund Regular Plan - Growth,Edelweiss Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
 148560,quant ESG Integration Strategy Fund - Growth Option - Regular Plan,quant Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth Option,2026-12-04
 148571,Mahindra Manulife Focused Fund - Regular Plan - Growth,Mahindra Manulife Mutual Fund,Equity Schemes - Focused Fund,Regular Plan,Growth,2026-12-04
 148576,Mirae Asset Nifty 100 ESG Sector Leaders Fund of Fund - Regular Plan - Growth,Mirae Asset Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-04
@@ -791,19 +791,19 @@ code,name,amc,category,plan,option,last_seen
 148613,Invesco India - Invesco Global Consumer Trends Fund of Fund - Regular Plan - Growth,Invesco Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,Regular Plan,Growth,2026-12-04
 148617,UTI Small Cap Fund - Regular Plan - Growth Option,UTI Mutual Fund,Equity Schemes - Small Cap Fund,Regular Plan,Growth,2026-12-04
 148621,Mirae Asset Banking and Financial Services Fund - Regular Plan - Growth,Mirae Asset Mutual Fund,Equity Schemes - Thematic Fund,Regular Plan,Growth,2026-12-04
-148631,Axis Innovation Fund - Regular Plan - Growth Option,Axis Mutual Fund,Equity Schemes - Thematic Fund,Regular Plan,Growth Option,2026-12-03
+148631,Axis Innovation Fund - Regular Plan - Growth Option,Axis Mutual Fund,Equity Schemes - Thematic Fund,Regular Plan,Growth Option,2026-12-04
 148635,Aditya Birla Sun Life ESG Integration Strategy Fund-Regular Plan-Growth,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,GROWTH,2026-12-04
 148641,Nippon India Diversified Equity Flexicap Passive FoF - Regular Plan - Growth Option,Nippon India Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth Option,2026-12-04
-148645,Kotak International REIT Overseas Equity Active FOF - Regular Plan - Growth,Kotak Mahindra Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,Regular Plan,Growth,2026-12-03
-148653,ICICI Prudential Business Cycle Fund Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-03
+148645,Kotak International REIT Overseas Equity Active FOF - Regular Plan - Growth,Kotak Mahindra Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,Regular Plan,Growth,2026-12-04
+148653,ICICI Prudential Business Cycle Fund Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-04
 148657,PGIM India Balanced Advantage Fund - Regular Plan - Growth Option,PGIM India Mutual Fund,Hybrid Scheme - Dynamic Asset Allocation or Balanced Advantage,Regular Plan,Regular Growth,2026-12-04
-148661,Kotak US Specific Equity Passive FOF - Regular Plan - Growth,Kotak Mahindra Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-03
+148661,Kotak US Specific Equity Passive FOF - Regular Plan - Growth,Kotak Mahindra Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-04
 148663,Nippon India Multi - Asset Omni FoF - Regular Plan - Growth Option,Nippon India Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth Option,2026-12-04
 148692,SBI Retirement Benefit Fund - Conservative Hybrid Plan - Regular Plan - Growth,SBI Mutual Fund,Solution Oriented Scheme - Retirement Fund,Regular Plan,Growth,2026-12-04
 148695,SBI Retirement Benefit Fund - Aggressive Hybrid Plan - Regular Plan - Growth,SBI Mutual Fund,Solution Oriented Scheme - Retirement Fund,Regular Plan,Growth,2026-12-04
 148696,SBI Retirement Benefit Fund - Conservative Plan - Regular Plan - Growth,SBI Mutual Fund,Solution Oriented Scheme - Retirement Fund,Regular Plan,Growth,2026-12-04
 148698,SBI Retirement Benefit Fund - Aggressive Plan - Regular Plan - Growth,SBI Mutual Fund,Solution Oriented Scheme - Retirement Fund,Regular Plan,Growth,2026-12-04
-148701,Axis Greater China Equity Fund of Fund - Regular Plan - Growth Option,Axis Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,Regular Plan,Growth Option,2026-12-03
+148701,Axis Greater China Equity Fund of Fund - Regular Plan - Growth Option,Axis Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,Regular Plan,Growth Option,2026-12-04
 148704,UTI Nifty 200 Momentum 30 Index Fund - Regular Plan - Growth Option,UTI Mutual Fund,Index Funds - Equity Funds,Regular Plan,Growth,2026-12-04
 148705,BANDHAN FLOATING INTEREST RATES FUND  - REGULAR PLAN GROWTH,Bandhan Mutual Fund,Income/Debt Oriented Schemes - Floating Interest Rates Fund,Regular Plan,Growth,2026-12-04
 148719,Nippon India Nifty 50 Value 20 Index Fund - Regular Plan - Growth Option,Nippon India Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth Option,2026-12-04
@@ -811,18 +811,18 @@ code,name,amc,category,plan,option,last_seen
 148727,Mahindra Manulife Short Term Fund - Regular Plan - Growth,Mahindra Manulife Mutual Fund,Income/Debt Oriented Schemes - Short Term Fund,Regular Plan,Growth,2026-12-04
 148732,ITI Mid Cap Fund - Regular Plan - Growth Option,ITI Mutual Fund,Equity Scheme - Mid Cap Fund,Regular Plan,Growth Option,2026-12-04
 148743,Kotak Nifty Next 50 Index Fund - Regular Plan - Growth Option,Kotak Mahindra Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
-148748,Motilal Oswal Multi Asset Passive Fund of Fund - Regular Growth,Motilal Oswal Mutual Fund,Other Scheme - FoF Domestic,,,2026-12-03
+148748,Motilal Oswal Multi Asset Passive Fund of Fund - Regular Growth,Motilal Oswal Mutual Fund,Other Scheme - FoF Domestic,,,2026-12-04
 148749,Motilal Oswal Asset Allocation FOF- C- Regular Growth,Motilal Oswal Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-11-13
 148753,Invesco India ESG Integration Strategy Fund - Regular Plan - Growth,Invesco Mutual Fund,Equity Schemes - Thematic Fund,Regular Plan,Growth,2026-12-04
 148757,Mirae Asset Corporate Bond Fund - Regular Plan - Growth,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Corporate Bond Fund,Regular Plan,Growth,2026-12-04
-148762,SBI US Specific Equity Active FoF- Regular Plan - Growth,SBI Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-03
+148762,SBI US Specific Equity Active FoF- Regular Plan - Growth,SBI Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-04
 148768,DSP Floating Interest Rates Fund - Regular Plan - Growth,DSP Mutual Fund,Income/Debt Oriented Schemes - Floating Interest Rates Fund,Regular Plan,Growth,2026-12-04
 148786,BANDHAN CRISIL IBX Gilt June 2027 Index Fund Regular Plan-Growth,Bandhan Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
 148790,BANDHAN CRISIL IBX Gilt April 2028 Index Fund Regular Plan-Growth,Bandhan Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
 148805,Aditya Birla Sun Life Nifty Midcap 150 Index Fund-Regular Growth,Aditya Birla Sun Life Mutual Fund,Index Funds - Equity Funds,Regular Plan,GROWTH,2026-12-04
 148811,Aditya Birla Sun Life Nifty Smallcap 50 Index Fund-Regular Growth,Aditya Birla Sun Life Mutual Fund,Index Funds - Equity Funds,Regular Plan,GROWTH,2026-12-04
 148821,ICICI Prudential Nifty 100 Low Volatility 30 ETF FOF - Growth,ICICI Prudential Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-04
-148833,TRUSTMF Liquid Fund-Regular Plan-Growth,Trust Mutual Fund,Debt Scheme - Liquid Fund,Regular Plan,Growth,2026-12-04
+148833,TRUSTMF Liquid Fund-Regular Plan-Growth,Trust Mutual Fund,Debt Scheme - Liquid Fund,Regular Plan,Growth,2026-12-06
 148884,Canara Robeco Focused Fund - Regular Plan - Growth Option,Canara Robeco Mutual Fund,Equity Schemes - Focused Fund,Regular Plan,Growth Option,2026-12-04
 148901,HDFC Multi-Asset Active FOF - Growth Option,HDFC Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth Option,2026-12-04
 148906,ITI Ultra Short Term Fund - Regular Plan - Growth Option,ITI Mutual Fund,Income/Debt Oriented Schemes - Ultra Short Term Fund,Regular Plan,Growth Option,2026-12-04
@@ -831,7 +831,7 @@ code,name,amc,category,plan,option,last_seen
 148929,Mirae Asset NYSE FANG + ETF Fund of Fund - Regular Plan - Growth,Mirae Asset Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-04
 148943,SBI Nifty Next 50 Index Fund - Regular Plan - Growth,SBI Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
 148948,Tata Dividend Yield Fund-Regular Plan-Growth,Tata Mutual Fund,Equity Scheme - Dividend Yield Fund,Regular Plan,Growth Option,2026-12-04
-148953,Axis Global Innovation Fund of Fund - Regular Plan - Growth,Axis Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,Regular Plan,Growth Option,2026-12-03
+148953,Axis Global Innovation Fund of Fund - Regular Plan - Growth,Axis Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,Regular Plan,Growth Option,2026-12-04
 148959,Parag Parikh Conservative Hybrid Fund - Regular Plan - Growth,PPFAS Mutual Fund,Hybrid Scheme - Conservative Hybrid Fund,Regular Plan,Growth,2026-12-04
 148965,Aditya Birla Sun Life Nifty 50 Equal Weight Index Fund-Regular Growth,Aditya Birla Sun Life Mutual Fund,Index Funds - Equity Funds,Regular Plan,GROWTH,2026-12-04
 148973,ITI Value Fund - Regular Plan - Growth Option,ITI Mutual Fund,Equity Scheme - Value Fund,Regular Plan,Growth Option,2026-12-04
@@ -852,7 +852,7 @@ code,name,amc,category,plan,option,last_seen
 149088,Canara Robeco Value Fund - Regular Plan - Growth Option,Canara Robeco Mutual Fund,Equity Schemes - Value Fund,Regular Plan,Growth Option,2026-12-04
 149089,Nippon India Flexi Cap Fund - Regular Plan - Growth Plan - Growth Option,Nippon India Mutual Fund,Equity Scheme - Flexi Cap Fund,Regular Plan,Growth Option,2026-12-04
 149090,UTI Focused Fund (30 stocks) - Regular Plan - Growth Option,UTI Mutual Fund,Equity Schemes - Focused Fund,Regular Plan,Growth,2026-12-04
-149100,Bandhan US specific Equity Active FOF - GROWTH - REGULAR PLAN,Bandhan Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-03
+149100,Bandhan US specific Equity Active FOF - GROWTH - REGULAR PLAN,Bandhan Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-04
 149101,Mahindra Manulife Flexi Cap Fund - Regular Plan -Growth,Mahindra Manulife Mutual Fund,Equity Schemes - Flexi Cap Fund,Regular Plan,Growth,2026-12-04
 149106,HDFC NIFTY50 Equal weight Index Fund - Growth Option,HDFC Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth Option,2026-12-04
 149115,Mirae Asset Money Market Fund - Regular Plan - Growth,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Money Market Fund,Regular Plan,Growth,2026-12-04
@@ -865,7 +865,7 @@ code,name,amc,category,plan,option,last_seen
 149181,HDFC Developed World Overseas Equity Passive FOF - Growth Option,HDFC Mutual Fund,Other Scheme - FoF Overseas,,,2026-12-03
 149182,Kotak Multi Cap Fund-Regular Plan-Growth,Kotak Mahindra Mutual Fund,Equity Schemes - Multi Cap Fund,Regular Plan,Growth,2026-12-04
 149208,ICICI Prudential Nifty PSU Bond Plus SDL Sep 2027 40:60 Index Fund - Growth,ICICI Prudential Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
-149218,ICICI Prudential NASDAQ 100 Index Fund - Growth,ICICI Prudential Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-03
+149218,ICICI Prudential NASDAQ 100 Index Fund - Growth,ICICI Prudential Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
 149228,Mahindra Manulife Asia Pacific REITs FOF - Regular Plan - Growth,Mahindra Manulife Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-04
 149241,Motilal Oswal 5 Year G-Sec Fund Of Fund Regular -Growth,Motilal Oswal Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-04
 149249,Edelweiss NIFTY PSU Bond Plus SDL Apr 2027 50:50 Index Fund - Regular Plan - Growth,Edelweiss Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
@@ -876,8 +876,8 @@ code,name,amc,category,plan,option,last_seen
 149270,ITI Pharma and Healthcare Fund - Regular Plan - Growth Option,ITI Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth Option,2026-12-04
 149281,ICICI Prudential Nifty Smallcap 250 Index Fund - Growth,ICICI Prudential Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
 149287,HDFC NIFTY Next 50 Index Fund - Growth Option,HDFC Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth Option,2026-12-04
-149290,Aditya Birla Sun Life US Equity Passive FOF-Regular Growth,Aditya Birla Sun Life Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,Regular Plan,GROWTH,2026-12-03
-149296,Aditya Birla Sun Life Business Cycle Fund-Regular-Growth,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,GROWTH,2026-12-03
+149290,Aditya Birla Sun Life US Equity Passive FOF-Regular Growth,Aditya Birla Sun Life Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,Regular Plan,GROWTH,2026-12-04
+149296,Aditya Birla Sun Life Business Cycle Fund-Regular-Growth,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,GROWTH,2026-12-04
 149299,PGIM India Global Select Real Estate Securities Fund of Fund - Regular Plan - Growth Option,PGIM India Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Regular Growth,2026-12-04
 149305,BANDHAN MULTI CAP FUND - GROWTH - REGULAR PLAN,Bandhan Mutual Fund,Equity Scheme - Multi Cap Fund,Regular Plan,Growth,2026-12-04
 149317,360 ONE QUANT FUND REGULAR GROWTH,360 ONE Mutual Fund,Equity Schemes - Thematic Fund,Regular Plan,GROWTH Option,2026-12-04
@@ -892,12 +892,12 @@ code,name,amc,category,plan,option,last_seen
 149380,Mirae Asset Hang Seng TECH ETF Fund of Fund - Regular Plan - Growth,Mirae Asset Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-04
 149382,Axis Multicap Fund - Regular Plan - Growth,Axis Mutual Fund,Equity Schemes - Multi Cap Fund,Regular Plan,Growth Option,2026-12-04
 149390,ICICI Prudential Nifty Midcap 150 Index Fund - Growth,ICICI Prudential Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
-149399,BHARAT Bond ETF FOF - April 2032 Regular Plan Growth,Edelweiss Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-03
+149399,BHARAT Bond ETF FOF - April 2032 Regular Plan Growth,Edelweiss Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-04
 149404,Mahindra Manulife Balanced Advantage Fund - Regular Plan - Growth,Mahindra Manulife Mutual Fund,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation,Regular Plan,Growth,2026-12-04
-149439,ICICI Prudential Passive Multi-Asset Fund of Funds - Growth,ICICI Prudential Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-03
+149439,ICICI Prudential Passive Multi-Asset Fund of Funds - Growth,ICICI Prudential Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-04
 149448,Navi Nifty Next 50 Index Fund- Regular Plan- Growth,Navi Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
 149449,Samco Flexi Cap Fund - Regular Plan - Growth Option,Samco Mutual Fund,Equity Schemes - Thematic Fund,Regular Plan,Growth,2026-12-04
-149456,ICICI Prudential Strategic Metal and Energy Equity Fund of Fund - Growth,ICICI Prudential Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-03
+149456,ICICI Prudential Strategic Metal and Energy Equity Fund of Fund - Growth,ICICI Prudential Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-04
 149467,Axis Nifty Next 50 Index Fund - Regular Plan - Growth,Axis Mutual Fund,Index Funds - Equity Funds,Regular Plan,Growth Option,2026-12-04
 149481,Sundaram Nifty 100 Equal Weight Fund (Formerly Known as Principal Nifty 100 Equal Weight Fund)-Growth,Sundaram Mutual Fund,Other Scheme - Index Funds,Regular Plan,GROWTH,2026-12-04
 149519,Sundaram Ultra Short to Short Term Fund Regular Plan - Growth,Sundaram Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,Regular Plan,GROWTH,2026-12-04
@@ -918,12 +918,12 @@ code,name,amc,category,plan,option,last_seen
 149783,Aditya Birla Sun Life Silver ETF FOF-Regular Growth,Aditya Birla Sun Life Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,GROWTH,2026-12-04
 149788,Mirae Asset Nifty India Manufacturing ETF FOF - Regular Plan - Growth,Mirae Asset Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-04
 149792,Aditya Birla Sun Life Nifty SDL Apr 2027 Index Fund-Regular Growth,Aditya Birla Sun Life Mutual Fund,Other Scheme - Index Funds,Regular Plan,GROWTH,2026-12-04
-149795,TRUST MF OVERNIGHT FUND-REGULAR-GROWTH,Trust Mutual Fund,Debt Scheme - Overnight Fund,Regular Plan,Growth,2026-12-04
+149795,TRUST MF OVERNIGHT FUND-REGULAR-GROWTH,Trust Mutual Fund,Debt Scheme - Overnight Fund,Regular Plan,Growth,2026-12-06
 149799,Motilal Oswal Nifty 200 Momentum 30 Index Fund-Regular Plan,Motilal Oswal Mutual Fund,Other Scheme - Index Funds,,,2026-12-04
 149802,UTI BSE Sensex Index Fund - Regular Plan  -Growth Option,UTI Mutual Fund,Index Funds - Equity Funds,Regular Plan,Growth,2026-12-04
 149805,Navi Nifty Bank Index Fund- Regular Plan- Growth,Navi Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
 149817,DSP Global Innovation Overseas Equity Omni FoF - Regular - Growth,DSP Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-03
-149831,Navi Total Stock Market US Specific Equity Passive FoF- Regular Plan- Growth,Navi Mutual Fund,Other Scheme - FoF Overseas,,,2026-12-03
+149831,Navi Total Stock Market US Specific Equity Passive FoF- Regular Plan- Growth,Navi Mutual Fund,Other Scheme - FoF Overseas,,,2026-12-04
 149833,BANDHAN NIFTY 100 INDEX FUND - REGULAR PLAN - GROWTH,Bandhan Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
 149837,Aditya Birla Sun Life Nifty Next 50 Index Fund-Regular Growth,Aditya Birla Sun Life Mutual Fund,Index Funds - Equity Funds,Regular Plan,GROWTH,2026-12-04
 149840,Kotak Manufacture in India Fund - Regular Plan Growth,Kotak Mahindra Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-04
@@ -938,7 +938,7 @@ code,name,amc,category,plan,option,last_seen
 149886,SBI Multicap Fund- Regular Plan- Growth Option,SBI Mutual Fund,Equity Scheme - Multi Cap Fund,Regular Plan,Growth,2026-12-04
 149893,Navi Nifty Midcap 150 Index Fund Regular Plan- Growth,Navi Mutual Fund,Other Scheme - Index Funds,,,2026-12-04
 149896,Axis Nifty Smallcap 50 Index Fund - Regular Plan - Growth Option,Axis Mutual Fund,Index Funds - Equity Funds,Regular Plan,Growth Option,2026-12-04
-149911,Navi NASDAQ100 US Specific Equity Passive FOF- Regular- Growth,Navi Mutual Fund,Other Scheme - FoF Overseas,,,2026-12-03
+149911,Navi NASDAQ100 US Specific Equity Passive FOF- Regular- Growth,Navi Mutual Fund,Other Scheme - FoF Overseas,,,2026-12-04
 149920,Motilal Oswal BSE Low Volatility Index Fund-Regular plan,Motilal Oswal Mutual Fund,Other Scheme - Index Funds,,,2026-12-04
 149938,Axis Nifty Midcap 50 Index Fund - Regular Plan - Growth Option,Axis Mutual Fund,Index Funds - Equity Funds,Regular Plan,Growth Option,2026-12-04
 149960,Invesco India - Invesco EQQQ Nasdaq-100 ETF Fund of Fund - Regular Plan - Growth,Invesco Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,Regular Plan,Growth,2026-12-04
@@ -972,7 +972,7 @@ code,name,amc,category,plan,option,last_seen
 150368,NJ Overnight Fund - Regular Plan - Growth Option,NJ Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,Regular Plan,Growth Option,2026-12-04
 150382,Edelweiss Focused Fund - Regular Plan - Growth,Edelweiss Mutual Fund,Equity Scheme - Focused Fund,Regular Plan,Growth,2026-12-04
 150385,Baroda BNP Paribas Flexi Cap Fund - Regular Plan - Growth Option,Baroda BNP Paribas Mutual Fund,Equity Scheme - Flexi Cap Fund,Regular Plan,Growth Option,2026-12-04
-150389,Quantum Nifty 50 ETF FOF - Regular Plan - Growth,Quantum Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth Option,2026-12-03
+150389,Quantum Nifty 50 ETF FOF - Regular Plan - Growth,Quantum Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth Option,2026-12-04
 150393,LIC MF Money Market Fund-Regular Plan-Growth,LIC Mutual Fund,Debt Scheme - Money Market Fund,Regular Plan,Growth,2026-12-04
 150402,BANDHAN MID CAP FUND - GROWTH - REGULAR PLAN,Bandhan Mutual Fund,Equity Schemes - Mid Cap Fund,Regular Plan,Growth,2026-12-04
 150405,Union Gilt Fund - Regular Plan - Growth Option,Union Mutual Fund,Debt Scheme - Gilt Fund,Regular Plan,Growth Option,2026-12-04
@@ -1014,7 +1014,7 @@ code,name,amc,category,plan,option,last_seen
 150676,SBI Nifty Smallcap 250 Index Fund - Regular Plan - Growth,SBI Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
 150683,SBI CRISIL IBX Gilt Index - June 2036 Fund - Regular Plan - Growth,SBI Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
 150684,ICICI PRUDENTIAL TRANSPORTATION AND LOGISTICS FUND - Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-04
-150690,Aditya Birla Sun Life Multi-Asset Passive FOF-Regular Growth,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,GROWTH,2026-12-03
+150690,Aditya Birla Sun Life Multi-Asset Passive FOF-Regular Growth,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,GROWTH,2026-12-04
 150703,Aditya Birla Sun Life Crisil IBX 50:50 Gilt Plus SDL Apr 2028 Index Fund-Regular Growth,Aditya Birla Sun Life Mutual Fund,Other Scheme - Index Funds,Regular Plan,GROWTH,2026-12-04
 150707,SBI CRISIL IBX Gilt Index - April 2029 Fund - Regular Plan - Growth,SBI Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
 150712,SBI CRISIL IBX SDL Index - September 2027 Fund - Regular Plan - Growth,SBI Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
@@ -1026,7 +1026,7 @@ code,name,amc,category,plan,option,last_seen
 150732,ICICI Prudential Nifty G-Sec Dec 2030 Index Fund - Growth,ICICI Prudential Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
 150736,HDFC Silver ETF Fund of Fund - Growth Option,HDFC Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth Option,2026-12-04
 150741,Tata Nifty Midcap 150 Momentum 50 Index Fund - Growth - Regular Plan,Tata Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth Option,2026-12-04
-150750,Axis NASDAQ 100 US Specific Equity Passive FOF - Regular Plan - Growth,Axis Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,Regular Plan,Growth Option,2026-12-03
+150750,Axis NASDAQ 100 US Specific Equity Passive FOF - Regular Plan - Growth,Axis Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,Regular Plan,Growth Option,2026-12-04
 150771,Edelweiss CRISIL IBX 50:50 Gilt Plus SDL June 2027 Index Fund - Regular Plan - Growth,Edelweiss Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
 150777,Aditya Birla Sun Life Crisil IBX Gilt-Apr 2029 Index Fund-Regular Growth,Aditya Birla Sun Life Mutual Fund,Other Scheme - Index Funds,Regular Plan,GROWTH,2026-12-04
 150790,Mirae Asset CRISIL IBX Gilt Index - April 2033 Index Fund - Regular Plan - Growth,Mirae Asset Mutual Fund,Index Funds - Debt Funds,Regular Plan,Growth,2026-12-04
@@ -1052,7 +1052,7 @@ code,name,amc,category,plan,option,last_seen
 150912,Mahindra Manulife Small Cap Fund - Regular Plan - Growth,Mahindra Manulife Mutual Fund,Equity Schemes - Small Cap Fund,Regular Plan,Growth,2026-12-04
 150923,Nippon India Nifty G-Sec Jun 2036 Maturity Index Fund-Regular Plan-Growth Option,Nippon India Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth Option,2026-12-04
 150929,ICICI Prudential Nifty Pharma Index Fund - Growth,ICICI Prudential Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
-150991,BHARAT Bond ETF FOF - April 2033 - Regular Plan - Growth,Edelweiss Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-03
+150991,BHARAT Bond ETF FOF - April 2033 - Regular Plan - Growth,Edelweiss Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-04
 150992,HSBC Corporate Bond Fund - Regular Growth,HSBC Mutual Fund,Income/Debt Oriented Schemes - Corporate Bond Fund,Regular Plan,Growth,2026-12-04
 151013,HSBC Gilt Fund - Regular Growth,HSBC Mutual Fund,Income/Debt Oriented Schemes - Gilt Fund,Regular Plan,Growth,2026-12-04
 151034,HSBC Midcap Fund - Regular Growth,HSBC Mutual Fund,Equity Schemes - Mid Cap Fund,Regular Plan,Growth,2026-12-04
@@ -1115,7 +1115,7 @@ code,name,amc,category,plan,option,last_seen
 151490,HDFC Nifty G-Sec Jun 2036 Index Fund - Growth Option,HDFC Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth Option,2026-12-04
 151496,HDFC Nifty G-Sec Apr 2029 Index Fund - Growth Option,HDFC Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth Option,2026-12-04
 151527,UTI Long Term Fund - Regular Plan - Growth Option,UTI Mutual Fund,Income/Debt Oriented Schemes - Long Term Fund,Regular Plan,Growth,2026-12-04
-151546,Bandhan US Treasury Bond 0-1 year specific Debt Passive FOF - REGULAR PLAN - GROWTH,Bandhan Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-03
+151546,Bandhan US Treasury Bond 0-1 year specific Debt Passive FOF - REGULAR PLAN - GROWTH,Bandhan Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-04
 151560,Aditya Birla Sun Life Nifty SDL SEP 2027 Index Fund-Regular Growth,Aditya Birla Sun Life Mutual Fund,Other Scheme - Index Funds,Regular Plan,GROWTH,2026-12-04
 151571,HDFC NIFTY SDL Plus G-Sec Jun 2027 40:60 Index Fund - Growth Option,HDFC Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth Option,2026-12-04
 151576,Baroda BNP Paribas NIFTY SDL December 2028 Index Fund - Regular Plan - Growth Option,Baroda BNP Paribas Mutual Fund,Index Funds - Debt Funds,Regular Plan,Growth Option,2026-12-04
@@ -1133,7 +1133,7 @@ code,name,amc,category,plan,option,last_seen
 151729,HDFC BSE 500 Index Fund - Regular Plan - Growth Option,HDFC Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth Option,2026-12-04
 151732,UTI Silver ETF Fund of Fund - Regular Plan - Growth Option,UTI Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-04
 151738,UTI Nifty 500 Value 50 Index Fund - Regular Plan - Growth Option,UTI Mutual Fund,Index Funds - Equity Funds,Regular Plan,Growth,2026-12-04
-151746,WhiteOak Capital Multi Asset Allocation Fund Regular Plan Growth,WhiteOak Capital Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,Regular Plan,Growth Option,2026-12-03
+151746,WhiteOak Capital Multi Asset Allocation Fund Regular Plan Growth,WhiteOak Capital Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,Regular Plan,Growth Option,2026-12-04
 151747,Baroda BNP Paribas Value Fund - Regular Plan - Growth option,Baroda BNP Paribas Mutual Fund,Equity Scheme - Value Fund,Regular Plan,Growth Option,2026-12-04
 151751,HDFC Defence Fund - Growth Option,HDFC Mutual Fund,Equity Schemes - Thematic Fund,Regular Plan,Growth Option,2026-12-04
 151752,Samco Active Momentum Fund - Regular Plan - Growth Option,Samco Mutual Fund,Equity Schemes - Thematic Fund,Regular Plan,Growth,2026-12-04
@@ -1145,7 +1145,7 @@ code,name,amc,category,plan,option,last_seen
 151783,Kotak Nifty 200 Momentum 30 Index Fund - Regular Plan - Growth Option,Kotak Mahindra Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
 151787,Axis Nifty IT Index Fund - Regular Plan - Growth,Axis Mutual Fund,Index Funds - Equity Funds,Regular Plan,Growth Option,2026-12-04
 151788,quant BFSI Fund - Growth Option - Regular Plan,quant Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth Option,2026-12-04
-151795,Edelweiss Multi Asset Allocation Fund - Regular Plan - Growth,Edelweiss Mutual Fund,Hybrid Scheme - Multi Asset Allocation,Regular Plan,Growth,2026-12-03
+151795,Edelweiss Multi Asset Allocation Fund - Regular Plan - Growth,Edelweiss Mutual Fund,Hybrid Scheme - Multi Asset Allocation,Regular Plan,Growth,2026-12-04
 151799,360 ONE FLEXICAP FUND-REGULAR PLAN- GROWTH,360 ONE Mutual Fund,Equity Schemes - Flexi Cap Fund,Regular Plan,GROWTH Option,2026-12-04
 151803,HDFC Consumption Fund - Growth Option,HDFC Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth Option,2026-12-04
 151812,Mirae Asset Multicap Fund - Regular Plan - Growth,Mirae Asset Mutual Fund,Equity Schemes - Multi Cap Fund,Regular Plan,Growth,2026-12-04
@@ -1179,7 +1179,7 @@ code,name,amc,category,plan,option,last_seen
 152043,Bandhan Nifty IT Index Fund - Regular Plan - Growth,Bandhan Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
 152046,Mahindra Manulife Business Cycle Fund-  Regular Plan - Growth,Mahindra Manulife Mutual Fund,Equity Schemes - Thematic Fund,Regular Plan,Growth,2026-12-04
 152052,Shriram Multi Asset Allocation Fund - Regular Growth,Shriram Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,Regular Plan,Growth,2026-12-04
-152053,DSP Multi Asset Allocation Fund - Regular - Growth,DSP Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,Regular Plan,Growth,2026-12-03
+152053,DSP Multi Asset Allocation Fund - Regular - Growth,DSP Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,Regular Plan,Growth,2026-12-04
 152058,HDFC Technology Fund - Growth Option,HDFC Mutual Fund,Equity Schemes - Thematic Fund,Regular Plan,Growth Option,2026-12-04
 152061,NAVI BSE SENSEX INDEX FUND - REGULAR PLAN - GROWTH,Navi Mutual Fund,Other Scheme - Index Funds,Regular Plan,GROWTH,2026-12-04
 152065,Kotak Multi Asset Allocation Fund - Regular Plan - Growth Option,Kotak Mahindra Mutual Fund,Hybrid Scheme - Multi Asset Allocation,Regular Plan,Growth Option,2026-12-04
@@ -1189,7 +1189,7 @@ code,name,amc,category,plan,option,last_seen
 152078,Bajaj Finserv Arbitrage Fund- Regular Plan-Growth,Bajaj Finserv Mutual Fund,Hybrid Scheme - Arbitrage Fund,Regular Plan,Growth,2026-12-04
 152084,HDFC Pharma and Healthcare Fund - Growth Option,HDFC Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth Option,2026-12-04
 152086,UTI Innovation Fund - Regular Plan - Growth Option,UTI Mutual Fund,Equity Schemes - Thematic Fund,Regular Plan,Growth,2026-12-04
-152091,Motilal Oswal Developed Market Ex US ETFs Fund of Funds Regular Plan Growth,Motilal Oswal Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-03
+152091,Motilal Oswal Developed Market Ex US ETFs Fund of Funds Regular Plan Growth,Motilal Oswal Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-04
 152095,Edelweiss Multi Cap Fund - Regular Plan - Growth,Edelweiss Mutual Fund,Equity Scheme - Multi Cap Fund,Regular Plan,Growth,2026-12-04
 152100,Kotak Nifty G-Sec July 2033 Index Fund - Regular Plan - Growth,Kotak Mahindra Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
 152103,Bandhan Retirement Fund - Regular Plan - Growth,Bandhan Mutual Fund,Solution Oriented Scheme - Retirement Fund,Regular Plan,Growth,2026-12-04
@@ -1199,8 +1199,8 @@ code,name,amc,category,plan,option,last_seen
 152130,Baroda BNP Paribas Small Cap Fund - Regular Plan - Growth option,Baroda BNP Paribas Mutual Fund,Equity Scheme - Small Cap Fund,Regular Plan,Growth Option,2026-12-04
 152133,WhiteOak Capital Balanced Hybrid Fund Regular Plan Growth,WhiteOak Capital Mutual Fund,Hybrid Schemes - Balanced Hybrid Fund,Regular Plan,Growth Option,2026-12-04
 152136,Helios Flexi Cap Fund - Regular Plan - Growth Option,Helios Mutual Fund,Equity Schemes - Flexi Cap Fund,Regular Plan,Growth,2026-12-04
-152142,Aditya Birla Sun Life US Treasury 1-3 Year Bond ETFs Fund Of Funds-Regular Growth,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,GROWTH,2026-12-03
-152147,Aditya Birla Sun Life US Treasury 3-10 Year Bond ETFs Fund Of Funds-Regular Growth,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,GROWTH,2026-12-03
+152142,Aditya Birla Sun Life US Treasury 1-3 Year Bond ETFs Fund Of Funds-Regular Growth,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,GROWTH,2026-12-04
+152147,Aditya Birla Sun Life US Treasury 3-10 Year Bond ETFs Fund Of Funds-Regular Growth,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,GROWTH,2026-12-04
 152153,Helios Overnight Fund - Regular Plan - Growth Option,Helios Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,Regular Plan,Growth,2026-12-06
 152161,Aditya Birla Sun Life Transportation and Logistics Fund-Regular Growth,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,GROWTH,2026-12-04
 152165,Bajaj Finserv Banking and PSU Debt Fund- Regular Plan- Growth,Bajaj Finserv Mutual Fund,Income/Debt Oriented Schemes - Banking and PSU Debt Fund,Regular Plan,Growth,2026-12-04
@@ -1216,7 +1216,7 @@ code,name,amc,category,plan,option,last_seen
 152217,Union Children's Fund - Regular Plan - Growth Option,Union Mutual Fund,Solution Oriented Scheme - Children’s Fund,Regular Plan,Growth Option,2026-12-04
 152225,Whiteoak Capital Large & Mid Cap Fund Regular Plan Growth,WhiteOak Capital Mutual Fund,Equity Schemes - Large & Mid Cap Fund,Regular Plan,Growth Option,2026-12-04
 152232,Motilal Oswal Small Cap Fund - Regular - Growth,Motilal Oswal Mutual Fund,Equity Scheme - Small Cap Fund,Regular Plan,Growth,2026-12-04
-152239,Axis US Specific Treasury Dynamic Debt Passive FOF - Regular Plan - Growth Option,Axis Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,Regular Plan,Growth Option,2026-12-03
+152239,Axis US Specific Treasury Dynamic Debt Passive FOF - Regular Plan - Growth Option,Axis Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,Regular Plan,Growth Option,2026-12-04
 152245,DSP Nifty Smallcap250 Quality 50 Index Fund - Regular - Growth,DSP Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
 152256,quant Commodities Fund - Growth Option - Regular Plan,quant Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth Option,2026-12-04
 152266,BANDHAN Nifty Smallcap 250 Index Fund - Regular Plan - Growth,Bandhan Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
@@ -1227,7 +1227,7 @@ code,name,amc,category,plan,option,last_seen
 152307,DSP Multi Cap Fund - Regular - Growth,DSP Mutual Fund,Equity Schemes - Multi Cap Fund,Regular Plan,Growth,2026-12-04
 152311,Sundaram Multi Asset Allocation Fund Regular Plan Growth,Sundaram Mutual Fund,Hybrid Scheme - Multi Asset Allocation,Regular Plan,GROWTH,2026-12-04
 152322,WhiteOak Capital Banking & Financial Services Fund - Regular Growth,WhiteOak Capital Mutual Fund,Equity Schemes - Sectoral Fund,Regular Plan,Growth Option,2026-12-04
-152326,Bandhan Multi Asset Allocation Fund - Regular Plan - Growth,Bandhan Mutual Fund,Hybrid Scheme - Multi Asset Allocation,Regular Plan,Growth,2026-12-03
+152326,Bandhan Multi Asset Allocation Fund - Regular Plan - Growth,Bandhan Mutual Fund,Hybrid Scheme - Multi Asset Allocation,Regular Plan,Growth,2026-12-04
 152331,Baroda BNP Paribas Nifty 50 Index Fund - Regular Plan - Growth option,Baroda BNP Paribas Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth Option,2026-12-04
 152338,quant Consumption Fund - Growth Option - Regular Plan,quant Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth Option,2026-12-04
 152347,Mirae Asset Multi Asset Allocation Fund - Regular Plan - Growth,Mirae Asset Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,Regular Plan,Growth,2026-12-04
@@ -1248,12 +1248,12 @@ code,name,amc,category,plan,option,last_seen
 152421,Axis BSE Sensex Index Fund - Regular Plan - Growth,Axis Mutual Fund,Index Funds - Equity Funds,Regular Plan,Growth Option,2026-12-04
 152429,HDFC NIFTY200 Momentum 30 Index Fund - Regular Plan,HDFC Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth Option,2026-12-04
 152433,Groww Nifty Smallcap 250 Index Fund - Regular Plan - Growth,Groww Mutual Fund,Index Funds - Equity Funds,Regular Plan,Growth,2026-12-04
-152439,Edelweiss Technology Fund - Regular Plan - Growth,Edelweiss Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-03
+152439,Edelweiss Technology Fund - Regular Plan - Growth,Edelweiss Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-04
 152441,Mahindra Manulife Multi Asset Allocation Fund- Regular Plan - Growth,Mahindra Manulife Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,Regular Plan,Growth,2026-12-04
 152447,Canara Robeco Manufacturing Fund - Regular Plan - Growth Option,Canara Robeco Mutual Fund,Equity Schemes - Thematic Fund,Regular Plan,Growth Option,2026-12-04
 152448,Canara Robeco Manufacturing Fund -Regular Plan - IDWC Option,Canara Robeco Mutual Fund,Equity Schemes - Thematic Fund,Regular Plan,IDWC Option,2026-12-04
 152457,Mirae Asset Nifty Smallcap 250 Momentum Quality 100 ETF Fund of Fund - Regular Plan - Growth,Mirae Asset Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-04
-152460,Kotak Technology Fund - Regular Plan - Growth Option,Kotak Mahindra Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-03
+152460,Kotak Technology Fund - Regular Plan - Growth Option,Kotak Mahindra Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-04
 152464,Parag Parikh Dynamic Asset Allocation Fund - Regular Plan Growth,PPFAS Mutual Fund,Hybrid Scheme - Dynamic Asset Allocation or Balanced Advantage,Regular Plan,Growth,2026-12-04
 152472,Baroda BNP Paribas Innovation Fund Regular plan - Growth Option,Baroda BNP Paribas Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth Option,2026-12-04
 152475,Quantum Multi Asset Allocation Fund - Regular Plan Growth Option,Quantum Mutual Fund,Hybrid Scheme - Multi Asset Allocation,Regular Plan,Growth Option,2026-12-04
@@ -1262,7 +1262,7 @@ code,name,amc,category,plan,option,last_seen
 152512,Helios Balanced Advantage Fund- Regular Plan- Growth Option,Helios Mutual Fund,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation,Regular Plan,Growth,2026-12-04
 152518,Bandhan Long Term Fund - Regular Plan - Growth,Bandhan Mutual Fund,Income/Debt Oriented Schemes - Long Term Fund,Regular Plan,Growth,2026-12-04
 152522,HDFC NIFTY Reality Index Fund - Regular Plan,HDFC Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth Option,2026-12-04
-152527,DSP US Specific Debt Passive FoF - Regular - Growth,DSP Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-03
+152527,DSP US Specific Debt Passive FoF - Regular - Growth,DSP Mutual Fund,Other Scheme - FoF Overseas,Regular Plan,Growth,2026-12-04
 152536,Navi NiftyIT Index Fund - Regular Plan -Growth,Navi Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
 152538,PGIM India Retirement Fund - Regular Plan - Growth Option,PGIM India Mutual Fund,Solution Oriented Scheme - Retirement Fund,Regular Plan,Regular Growth,2026-12-04
 152560,Tata Nifty Auto Index Fund - Regular Plan - Growth,Tata Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth Option,2026-12-04
@@ -1312,7 +1312,7 @@ code,name,amc,category,plan,option,last_seen
 152763,Motilal Owsal Manufacturing Fund - Regular Plan - Growth,Motilal Oswal Mutual Fund,Equity Scheme - Sectoral/ Thematic,,,2026-12-04
 152765,KOTAK NIFTY MIDCAP 50 INDEX FUND-REGULAR PLAN-GROWTH,Kotak Mahindra Mutual Fund,Other Scheme - Index Funds,Regular Plan,GROWTH,2026-12-04
 152773,Groww Nifty EV & New Age Automotive ETF FOF - Regular Plan - Growth,Groww Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-04
-152774,SBI Innovative Opportunities Fund - Regular Plan - Growth,SBI Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-03
+152774,SBI Innovative Opportunities Fund - Regular Plan - Growth,SBI Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-04
 152779,HDFC NIFTY500 Multicap 50:25:25 index Fund - Regular Plan,HDFC Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth Option,2026-12-04
 152780,BAJAJ FINSERV LARGE CAP FUND - REGULAR PLAN - GROWTH,Bajaj Finserv Mutual Fund,Equity Scheme - Large Cap Fund,Regular Plan,Growth,2026-12-04
 152786,Union Multi Asset Allocation Fund- Regular Plan - Growth Option,Union Mutual Fund,Hybrid Scheme - Multi Asset Allocation,Regular Plan,Growth Option,2026-12-04
@@ -1375,7 +1375,7 @@ code,name,amc,category,plan,option,last_seen
 153026,Motilal Oswal Nifty MidSmall Financial Services Index Fund-Regular Plan-Growth,Motilal Oswal Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
 153028,Motilal Oswal Nifty MidSmall IT and Telecom Index Fund-Regular Plan-Growth,Motilal Oswal Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
 153033,Aditya Birla Sun Life Crisil-IBX AAA Financial Services Index-Sep 2027 Fund-Regular Growth,Aditya Birla Sun Life Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
-153036,Shriram Liquid Fund - Regular Plan Growth Option,Shriram Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,Regular Plan,Growth,2026-12-04
+153036,Shriram Liquid Fund - Regular Plan Growth Option,Shriram Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,Regular Plan,Growth,2026-12-05
 153040,PGIM India Healthcare Fund - Regular Plan - Growth Option,PGIM India Mutual Fund,Equity Schemes - Thematic Fund,Regular Plan,Regular Growth,2026-12-04
 153042,Franklin India Arbitrage Fund - Growth,Franklin Templeton Mutual Fund,Hybrid Scheme - Arbitrage Fund,Regular Plan,Growth,2026-12-04
 153046,Invesco India Multi Asset Allocation Fund - Regular Plan - Growth,Invesco Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,Regular Plan,Growth,2026-12-04
@@ -1390,7 +1390,7 @@ code,name,amc,category,plan,option,last_seen
 153087,UTI Nifty Alpha Low-Volatility 30 Index Fund - Regular Plan - Growth Option,UTI Mutual Fund,Index Funds - Equity Funds,Regular Plan,Growth,2026-12-04
 153088,UTI Nifty Midcap 150 Index Fund - Regular Plan - Growth Option,UTI Mutual Fund,Index Funds - Equity Funds,Regular Plan,Growth,2026-12-04
 153091,Samco Arbitrage Fund - Regular Plan - Growth,Samco Mutual Fund,Hybrid Schemes - Arbitrage Fund,Regular Plan,Growth,2026-12-04
-153093,Samco Multi Asset Allocation Fund - Regular Plan - Growth,Samco Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,Regular Plan,Growth,2026-12-03
+153093,Samco Multi Asset Allocation Fund - Regular Plan - Growth,Samco Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,Regular Plan,Growth,2026-12-04
 153095,Quantum Ethical Fund - Regular Plan Growth Option,Quantum Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth Option,2026-12-04
 153096,HDFC Nifty India Digital Index Fund - Growth Option - Regular,HDFC Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth Option,2026-12-04
 153100,Groww Multicap Fund - Regular - Growth,Groww Mutual Fund,Equity Schemes - Multi Cap Fund,Regular Plan,Growth,2026-12-04
@@ -1529,7 +1529,7 @@ code,name,amc,category,plan,option,last_seen
 153700,360 ONE Overnight Fund - Regular Plan - Growth,360 ONE Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,Regular Plan,GROWTH Option,2026-12-04
 153707,quant Equity Savings Fund - Growth Option - Regular Plan,quant Mutual Fund,Hybrid Scheme - Equity Savings,Regular Plan,Growth Option,2026-12-04
 153710,Groww Nifty 50 Index Fund Regular Growth,Groww Mutual Fund,Index Funds - Equity Funds,Regular Plan,Growth,2026-12-04
-153713,Edelweiss Income Plus Arbitrage Active Fund of Funds - Regular-Growth,Edelweiss Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-03
+153713,Edelweiss Income Plus Arbitrage Active Fund of Funds - Regular-Growth,Edelweiss Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-04
 153716,SBI Nifty100 Low Volatility 30 Index Fund- Regular Plan- Growth,SBI Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
 153721,Bandhan Multi-Factor Fund - Regular Plan - Growth,Bandhan Mutual Fund,Equity Schemes - Thematic Fund,Regular Plan,Growth,2026-12-04
 153726,Bank of India Mid Cap Fund - Regular Plan Growth,Bank of India Mutual Fund,Equity Schemes - Mid Cap Fund,Regular Plan,Growth,2026-12-04
@@ -1541,7 +1541,7 @@ code,name,amc,category,plan,option,last_seen
 153751,Motilal Oswal Special Opportunities Fund-Regular Plan-Growth,Motilal Oswal Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-04
 153769,BAJAJ FINSERV EQUITY SAVINGS FUND - REGULAR - GROWTH,Bajaj Finserv Mutual Fund,Hybrid Scheme - Equity Savings,Regular Plan,Growth,2026-12-04
 153772,360 ONE Multi Asset Allocation Fund - Regular Plan - Growth,360 ONE Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,Regular Plan,GROWTH Option,2026-12-04
-153779,Edelweiss Multi Asset Omni Fund of Fund- Regular Plan - Growth,Edelweiss Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-03
+153779,Edelweiss Multi Asset Omni Fund of Fund- Regular Plan - Growth,Edelweiss Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-04
 153784,Kotak Nifty Alpha 50 Index Fund - Regular Plan - Growth,Kotak Mahindra Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
 153794,Baroda BNP Paribas Gold ETF Fund of Funds Regular Growth,Baroda BNP Paribas Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth Option,2026-12-04
 153798,Groww Nifty Next 50 Index Fund Regular Growth,Groww Mutual Fund,Index Funds - Equity Funds,Regular Plan,Growth,2026-12-04
@@ -1553,7 +1553,7 @@ code,name,amc,category,plan,option,last_seen
 153822,Union Diversified Equity All Cap Active FOF - Regular Plan - Growth Option,Union Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth Option,2026-12-04
 153828,ANGEL ONE GOLD ETF FOF - REGULAR GROWTH,Angel One Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-04
 153830,Axis Nifty500 Quality 50 Index Fund - Regular Plan - Growth Option,Axis Mutual Fund,Index Funds - Equity Funds,Regular Plan,Growth Option,2026-12-04
-153831,SBI Dynamic Asset Allocation Active FoF - Regular Plan - Growth,SBI Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-03
+153831,SBI Dynamic Asset Allocation Active FoF - Regular Plan - Growth,SBI Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-04
 153839,Bandhan BSE India Sector Leaders Index Fund - Regular Plan - Growth,Bandhan Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
 153844,Baroda BNP Paribas Business Conglomerates Fund Regular Growth Option,Baroda BNP Paribas Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth Option,2026-12-04
 153851,Groww Multi Asset Allocation Fund Regular Growth,Groww Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,Regular Plan,Growth,2026-12-04
@@ -1564,7 +1564,7 @@ code,name,amc,category,plan,option,last_seen
 153870,THE WEALTH COMPANY FLEXI CAP FUND - REGULAR GROWTH,The Wealth Company Mutual Fund,Equity Scheme - Flexi Cap Fund,Regular Plan,Growth,2026-12-04
 153877,Kotak CRISIL-IBX Financial Services 9 to 12 Months Debt Index Fund - Regular - Growth,Kotak Mahindra Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
 153880,Axis CRISIL-IBX Financial Services 3-6 Months Debt Index Fund - Regular Plan - Growth option,Axis Mutual Fund,Index Funds - Debt Funds,Regular Plan,Growth option,2026-12-04
-153888,THE WEALTH COMPANY LIQUID FUND REGULAR GROWTH,The Wealth Company Mutual Fund,Debt Scheme - Liquid Fund,Regular Plan,Growth,2026-12-04
+153888,THE WEALTH COMPANY LIQUID FUND REGULAR GROWTH,The Wealth Company Mutual Fund,Debt Scheme - Liquid Fund,Regular Plan,Growth,2026-12-05
 153892,THE WEALTH COMPANY ARBITRAGE FUND REGULAR GROWTH,The Wealth Company Mutual Fund,Hybrid Schemes - Arbitrage Fund,Regular Plan,Growth,2026-12-04
 153897,THE WEALTH COMPANY ETHICAL FUND REGULAR GROWTH,The Wealth Company Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-04
 153902,Invesco India Consumption Fund - Regular Plan - Growth Plan,Invesco Mutual Fund,Equity Schemes - Thematic Fund,Regular Plan,Growth,2026-12-04
@@ -1572,7 +1572,7 @@ code,name,amc,category,plan,option,last_seen
 153916,Motilal Oswal Consumption Fund-Regular-Growth,Motilal Oswal Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-04
 153918,Groww Nifty Capital Markets ETF FOF Regular Growth,Groww Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-04
 153922,Kotak Gold Silver Passive FOF - Regular Plan - Growth,Kotak Mahindra Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-04
-153927,Axis Income Plus Arbitrage Passive FOF - Regular Plan - Growth Option,Axis Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth Option,2026-12-03
+153927,Axis Income Plus Arbitrage Passive FOF - Regular Plan - Growth Option,Axis Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth Option,2026-12-04
 153935,Bajaj Finserv Banking and Financial Services Fund - Regular - Growth,Bajaj Finserv Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-04
 153943,Franklin India Multi-Factor Fund- Growth,Franklin Templeton Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-04
 153950,LIC MF Consumption Fund-Regular Plan-Growth,LIC Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-04
@@ -1595,8 +1595,8 @@ code,name,amc,category,plan,option,last_seen
 154026,Navi Nifty Midsmall 400 Index Fund - Regular - Growth,Navi Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
 154030,Kotak Nifty500 Momentum 50 Index Fund - Regular Plan - Growth,Kotak Mahindra Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
 154041,Abakkus Flexi Cap Fund - Regular - Growth,Abakkus Mutual Fund,Equity Scheme - Flexi Cap Fund,Regular Plan,Growth,2026-12-04
-154047,Abakkus Liquid Fund - Regular Plan - Growth,Abakkus Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,Regular Plan,Growth,2026-12-04
-154057,Groww Multi Asset Omni FOF Regular Growth,Groww Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-03
+154047,Abakkus Liquid Fund - Regular Plan - Growth,Abakkus Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,Regular Plan,Growth,2026-12-06
+154057,Groww Multi Asset Omni FOF Regular Growth,Groww Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-04
 154064,Tata BSE Multicap Consumption 50:30:20 Index Fund - Regular Plan Growth Option,Tata Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth Option,2026-12-04
 154075,Edelweiss Silver ETF Fund of Fund - Regular Plan Growth Option,Edelweiss Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-04
 154077,Axis Gold and Silver Passive FOF - Regular Plan - Growth,Axis Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth Option,2026-12-04
@@ -1619,10 +1619,10 @@ code,name,amc,category,plan,option,last_seen
 154154,Parag Parikh Large Cap Fund - Regular Plan - Growth,PPFAS Mutual Fund,Equity Scheme - Large Cap Fund,Regular Plan,Growth,2026-12-04
 154159,ITI Business Cycle Fund- Regular Plan- Growth,ITI Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth Option,2026-12-04
 154162,WhiteOak Capital Consumption Opportunities Fund Regular Plan Growth,WhiteOak Capital Mutual Fund,Equity Schemes - Thematic Fund,Regular Plan,Growth Option,2026-12-04
-154165,DSP Multi Asset Omni Fund of Funds - Regular - Growth,DSP Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-03
+154165,DSP Multi Asset Omni Fund of Funds - Regular - Growth,DSP Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-04
 154170,Axis BSE India Sectors Leaders Index Fund- Regular Plan- Growth Option,Axis Mutual Fund,Index Funds - Equity Funds,Regular Plan,Growth Option,2026-12-04
 154173,Groww Nifty PSE ETF FOF Regular Growth,Groww Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-04
-154175,SBI Quality Fund - Regular Plan - Growth,SBI Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-03
+154175,SBI Quality Fund - Regular Plan - Growth,SBI Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-04
 154180,HDFC Nifty India Consumption Index  Fund - Regular Growth Plan,HDFC Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth Option,2026-12-04
 154183,The Wealth Company Balanced Advantage Fund - Regular Growth,The Wealth Company Mutual Fund,Hybrid Scheme - Dynamic Asset Allocation or Balanced Advantage,Regular Plan,Growth,2026-12-04
 154189,Mirae Asset BSE India Defence ETF FOF - Regular Plan - Growth,Mirae Asset Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-04
@@ -1636,7 +1636,7 @@ code,name,amc,category,plan,option,last_seen
 154218,Mirae Asset Nifty Metal ETF FOF - Regular Plan - Growth,Mirae Asset Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-04
 154223,Groww BSE Hospitals ETF FOF Regular Growth,Groww Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-04
 154226,Old Bridge Flexi Cap Fund Regular Growth,Old Bridge Mutual Fund,Equity Scheme - Flexi Cap Fund,Regular Plan,Regular Growth,2026-12-04
-154231,Capitalmind Multi Asset Allocation Fund-Regular-Growth,Capitalmind Mutual Fund,Hybrid Scheme - Multi Asset Allocation,Regular Plan,Growth,2026-12-03
+154231,Capitalmind Multi Asset Allocation Fund-Regular-Growth,Capitalmind Mutual Fund,Hybrid Scheme - Multi Asset Allocation,Regular Plan,Growth,2026-12-04
 154233,Capitalmind Arbitrage Fund-regular-Growth,Capitalmind Mutual Fund,Hybrid Scheme - Arbitrage Fund,Regular Plan,Growth,2026-12-04
 154238,Motilal Oswal Multi Factor Passive Fund of Funds - Regular,Motilal Oswal Mutual Fund,Other Scheme - FoF Domestic,,,2026-12-04
 154247,LIC MF Technology Fund-Regular Plan-Growth,LIC Mutual Fund,Equity Scheme - Sectoral/ Thematic,Regular Plan,Growth,2026-12-04
@@ -1644,19 +1644,19 @@ code,name,amc,category,plan,option,last_seen
 154255,Nippon India CRISIL-IBX Financial Services 9-12 Months Debt Index Fund -Regular Plan - Growth Option,Nippon India Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth Option,2026-12-04
 154258,Helios Arbitrage Fund - Regular Growth,Helios Mutual Fund,Hybrid Schemes - Arbitrage Fund,Regular Plan,Growth,2026-12-04
 154261,HDFC INCOME PLUS ARBITRAGE OMNI FOF - GROWTH OPTION -REGULAR PLAN,HDFC Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,GROWTH OPTION,2026-12-04
-154265,ICICI Prudential Diversified Equity All Cap Active FOF - Growth,ICICI Prudential Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-03
+154265,ICICI Prudential Diversified Equity All Cap Active FOF - Growth,ICICI Prudential Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-04
 154268,The Wealth Company Small Cap Fund- Regular-Growth,The Wealth Company Mutual Fund,Equity Scheme - Small Cap Fund,Regular Plan,Growth,2026-12-04
 154274,Nippon India CRISIL-IBX Financial Services 3-6 Months Debt Index Fund- Regular Plan- Growth Option,Nippon India Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth Option,2026-12-04
 154276,Kotak Multi Factor Passive FOF - Regular- Growth,Kotak Mahindra Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-04
 154281,Mirae Asset Silver ETF FOF - Regular Plan - Growth,Mirae Asset Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-04
 154284,Groww Nifty PSU Bank Index Fund Regular Growth,Groww Mutual Fund,Index Funds - Equity Funds,Regular Plan,Growth,2026-12-04
-154286,Kotak Quality Overseas Equity Active FOF - Regular Plan - Growth,Kotak Mahindra Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,Regular Plan,Growth,2026-12-03
-154298,HSBC Gold ETF Fund of fund - Regular Growth,HSBC Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-03
+154286,Kotak Quality Overseas Equity Active FOF - Regular Plan - Growth,Kotak Mahindra Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,Regular Plan,Growth,2026-12-04
+154298,HSBC Gold ETF Fund of fund - Regular Growth,HSBC Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-04
 154302,Choice Nifty 50 Index Fund - Regular Plan Growth,Choice Mutual Fund,Index Funds - Equity Funds,Regular Plan,Growth,2026-12-04
 154303,Choice Nifty Next 50 Index Fund - Regular Plan Growth,Choice Mutual Fund,Index Funds - Equity Funds,Regular Plan,Growth,2026-12-04
 154309,HDFC CRISIL-IBX Financial Services 9-12 Months Debt Index Fund - Regular Growth Plan,HDFC Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth Option,2026-12-04
 154312,Edelweiss Nifty LargeMidcap 250 Plus 8-13 yr G-Sec 70-30 Index Fund Regular Plan Growth,Edelweiss Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
-154319,Kotak Multi Asset Active FOF - Regular - Growth,Kotak Mahindra Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-03
+154319,Kotak Multi Asset Active FOF - Regular - Growth,Kotak Mahindra Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-04
 154325,Groww Arbitrage Fund Regular Growth,Groww Mutual Fund,Hybrid Schemes - Arbitrage Fund,Regular Plan,Growth,2026-12-04
 154327,Axis Nifty India Defence Index Fund - Regular Plan - Growth,Axis Mutual Fund,Index Funds - Equity Funds,Regular Plan,Growth Option,2026-12-04
 154328,SBI CRISIL - IBX Financial Services 9-12 Months Debt Index Fund - Regular Plan - Growth,SBI Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
@@ -1675,15 +1675,15 @@ code,name,amc,category,plan,option,last_seen
 154387,Groww Nifty Smallcap 250 Momentum Quality 100 Index Fund Regular Growth,Groww Mutual Fund,Index Funds - Equity Funds,Regular Plan,Growth,2026-12-04
 154389,Kotak Nifty Alpha Low Volatility 30 Index Fund - Regular - Growth,Kotak Mahindra Mutual Fund,Other Scheme - Index Funds,Regular Plan,Growth,2026-12-04
 154393,WhiteOak Capital Aggressive Hybrid Fund Regular Plan Growth,WhiteOak Capital Mutual Fund,Hybrid Schemes - Aggressive Hybrid Fund,Regular Plan,Growth Option,2026-12-04
-154399,Shriram Overnight Fund- Regular Growth,Shriram Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,Regular Plan,Growth,2026-12-04
+154399,Shriram Overnight Fund- Regular Growth,Shriram Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,Regular Plan,Growth,2026-12-05
 154405,Tata Multi Sector Passive FOF Regular Plan Growth Option,Tata Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth Option,2026-12-04
-154415,Choice Overnight Fund - Growth Option - Regular Plan,Choice Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,Regular Plan,Growth,2026-12-04
+154415,Choice Overnight Fund - Growth Option - Regular Plan,Choice Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,Regular Plan,Growth,2026-12-05
 154418,ICICI Prudential Balanced Hybrid Fund - Growth,ICICI Prudential Mutual Fund,Hybrid Scheme - Balanced Hybrid Fund,Regular Plan,Growth,2026-12-04
 154424,JM Multi Asset Allocation Fund (Regular) - Growth Option,JM Financial Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,Regular Plan,Growth Option,2026-12-04
 154428,HDFC Nifty Auto Index Fund- Growth Option,HDFC Mutual Fund,Index Funds - Equity Funds,Regular Plan,Growth Option,2026-12-04
 154434,TRUSTMF LARGE & MIDCAP FUND - REGULAR PLAN - GROWTH,Trust Mutual Fund,Equity Schemes - Large & Mid Cap Fund,Regular Plan,Growth,2026-12-04
 154440,ALPHAGREP MULTI ASSET ALLOCATION FUND-REGULAR-GROWTH,AlphaGrep Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,Regular Plan,Growth,2026-12-04
-154450,ICICI Prudential Multi-Asset Active FOF - Growth,ICICI Prudential Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-03
+154450,ICICI Prudential Multi-Asset Active FOF - Growth,ICICI Prudential Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-12-04
 154452,NJ Momentum Fund - Regular Growth,NJ Mutual Fund,Equity Schemes - Thematic Fund,Regular Plan,Growth Option,2026-12-04
 154458,NJ Value Fund - Regular Growth,NJ Mutual Fund,Equity Schemes - Value Fund,Regular Plan,Growth Option,2026-12-04
 154459,Axis Nifty50 Equal Weight Index Fund-Regular Plan- Growth Option,Axis Mutual Fund,Index Funds - Equity Funds,Regular Plan,Growth Option,2026-12-04
@@ -1705,7 +1705,7 @@ code,name,amc,category,plan,option,last_seen
 154563,ICICI Prudential Life Cycle Fund 2031 - Growth,ICICI Prudential Mutual Fund,Life Cycle Funds - Life Cycle Fund with Maturity of 5 Years,,,2026-12-04
 154567,AlphaGrep Liquid Omni FoF- Regular Growth,AlphaGrep Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-04
 154570,Kotak Nifty Bank Index Fund - Regular - Growth,Kotak Mahindra Mutual Fund,Index Funds - Equity Funds,Regular Plan,Growth,2026-12-04
-154576,Kotak Diversified Equity All Cap Omni FOF - Regular - Growth,Kotak Mahindra Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-03
+154576,Kotak Diversified Equity All Cap Omni FOF - Regular - Growth,Kotak Mahindra Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-04
 154577,ICICI Prudential Life Cycle Fund 2036 - Growth,ICICI Prudential Mutual Fund,Life Cycle Funds - Life Cycle Fund with Maturity of 10 Years,,,2026-12-04
 154579,ICICI Prudential Life Cycle Fund 2041 - Growth,ICICI Prudential Mutual Fund,Life Cycle Funds - Life Cycle Fund with Maturity of 15 Years,,,2026-12-04
 154581,ASK Liquid Fund Regular Growth,ASK MUTUAL FUND,Income/Debt Oriented Schemes - Liquid Fund,Regular Plan,Growth,2026-12-06
@@ -1743,20 +1743,20 @@ code,name,amc,category,plan,option,last_seen
 154713,Invesco India Nifty India Defence Index Fund - Regular Plan - Growth,Invesco Mutual Fund,Index Funds - Equity Funds,Regular Plan,Growth,2026-12-04
 154716,Invesco India Nifty Chemical Index Fund - Regular Plan - Growth,Invesco Mutual Fund,Index Funds - Equity Funds,Regular Plan,Growth,2026-12-04
 154722,Mirae Asset BSE Information Technology Index Fund - Regular Plan - Growth,Mirae Asset Mutual Fund,Index Funds - Equity Funds,Regular Plan,Growth,2026-12-04
-154724,Shriram Gold ETF Passive FOF-Regular-Growth,Shriram Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-03
-154731,Kotak Multi Sector Omni FOF - Regular Plan - Growth,Kotak Mahindra Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-03
+154724,Shriram Gold ETF Passive FOF-Regular-Growth,Shriram Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-04
+154731,Kotak Multi Sector Omni FOF - Regular Plan - Growth,Kotak Mahindra Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-04
 154737,LAKSHYA OVERNIGHT FUND-Regular,Lakshya Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,Regular Plan,GROWTH,2026-12-06
 154739,Axis Nifty500 Low Volatility 50 Index Fund - Regular Plan - Growth Option,Axis Mutual Fund,Index Funds - Equity Funds,Regular Plan,Growth,2026-12-04
-154741,ICICI Prudential Contra Fund - Growth,ICICI Prudential Mutual Fund,Equity Schemes - Contra Fund,Regular Plan,Growth,2026-12-03
+154741,ICICI Prudential Contra Fund - Growth,ICICI Prudential Mutual Fund,Equity Schemes - Contra Fund,Regular Plan,Growth,2026-12-04
 154744,Tata CRISIL-IBX Financial Services 3-6 Months Debt Index Fund-Regular Plan-Growth,Tata Mutual Fund,Index Funds - Debt Funds,Regular Plan,Growth Option,2026-12-04
 154752,HDFC BSE REITS and Commercial Real Estate Index Fund-Growth Option,HDFC Mutual Fund,Index Funds - Equity Funds,Regular Plan,Growth Option,2026-12-04
 154756,Kotak Nifty Capital Markets Index Fund - Regular Plan - Growth,Kotak Mahindra Mutual Fund,Index Funds - Equity Funds,Regular Plan,Growth,2026-12-04
 154758,SBI Nifty200 Value 30 ETF FOF - Regular Plan - Growth,SBI Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-04
 154763,Motilal Oswal Nifty REITs & Realty Index Fund - Regular,Motilal Oswal Mutual Fund,Index Funds - Equity Funds,Regular Plan,Growth,2026-12-04
-154769,WhiteOak Capital Diversified Equity Small Cap Active FOF Regular Plan Growth,WhiteOak Capital Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-03
+154769,WhiteOak Capital Diversified Equity Small Cap Active FOF Regular Plan Growth,WhiteOak Capital Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,Growth,2026-12-04
 154772,Aditya Birla Sun Life BSE Toatl Market Index Fund - Regular Plan - Growth Option,Aditya Birla Sun Life Mutual Fund,Index Funds - Equity Funds,Regular Plan,Growth Option,2026-12-04
 154777,Mirae Asset Life Cycle Fund 2056 - Regular Plan - Growth,Mirae Asset Mutual Fund,Life Cycle Funds - Life Cycle Fund with Maturity of 30 Years,Regular Plan,Growth,2026-12-04
-154780,Carnelian Liquid Fund - Regular Plan - Growth,Carnelian Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,Regular Plan,Growth,2026-12-05
+154780,Carnelian Liquid Fund - Regular Plan - Growth,Carnelian Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,Regular Plan,Growth,2026-12-06
 154785,Carnelian Small Cap Fund - Regular Plan - Growth,Carnelian Mutual Fund,Equity Schemes - Small Cap Fund,Regular Plan,Growth,2026-12-04
 154792,HDFC Nifty LargeMidcap250 Plus 8-13 yr G-Sec 70:30 Index Fund-Growth Option,HDFC Mutual Fund,Index Funds - Hybrid Fund,Regular Plan,Growth Option,2026-12-04
 154794,Motilal Oswal Nifty Midcap150 Plus 8-13 yr G-Sec 70:30 Index Fund - Regular Growth,Motilal Oswal Mutual Fund,Index Funds - Hybrid Fund,Regular Plan,GROWTH,2026-12-04
@@ -1770,7 +1770,7 @@ code,name,amc,category,plan,option,last_seen
 154830,Motilal Oswal Multi Asset - Omni Fund of Funds - Regular Growth,Motilal Oswal Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),Regular Plan,GROWTH,2026-12-04
 154839,Axis Nifty EV & New Automotive Index Fund,Axis Mutual Fund,Index Funds - Equity Funds,Regular Plan,Growth,2026-12-04
 154840,Choice Large & Mid Cap Fund - Growth - Regular Plan,Choice Mutual Fund,Equity Schemes - Large & Mid Cap Fund,Regular Plan,Growth,2026-12-04
-154854,Navi Multi Asset Omni Funf of Fund Regular Growth,Navi Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),,Growth,2026-12-03
+154854,Navi Multi Asset Omni Funf of Fund Regular Growth,Navi Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),,Growth,2026-12-04
 154856,UTI Nifty India New Age Consumption Index Fund - Regular Growth Option,UTI Mutual Fund,Index Funds - Equity Funds,Regular Plan,Growth Option,2026-12-04
 154864,Kotak Nifty Realty Index Fund - Regular Plan - Growth,Kotak Mahindra Mutual Fund,Index Funds - Equity Funds,Regular Plan,Growth,2026-12-04
 154867,UTI Financial Services Debt Fund - Regular Plan Growth Option,UTI Mutual Fund,Income/Debt Oriented Schemes - Sectoral Fund,Regular Plan,Growth Option,2026-12-04
