@@ -122,6 +122,16 @@ forward with ETF NAV ratios (AMFI data). The vendor's trailing and calendar retu
    Works in hybrids/Flexi/Large/Value/Banking; inverse in Mid/Small/Focused/Tech/Multi Cap.
    4-pillar proposal (R20 K40 S20 P20 = Calendar/Consistency/Vol/Down-month hit) awaiting owner.
 
+* AMFI FORMAT CHANGE (8 Dec 2026): history report header "NAV Name" → "Scheme Name", names are now short
+  (no "- Regular Growth"), and some AMCs (Motilal, Edelweiss, DSP, BOI…) leave Plan/Option BLANK in both
+  AMFI files and mfapi. The old parser shifted columns: names became "Growth", Direct plans slipped in
+  (3,652 schemes), TCR matched no funds and silently kept file-date returns (8–11 Dec). Fixed 11 Dec:
+  columns located by header name; known schemes keep their classification and full names; a NEW code is
+  added only if Plan=Regular and Option=Growth (unlabelled new codes are skipped, count in state.json).
+  Guards: update.py stops before writing/publishing (job fails → GitHub email) on bare names, Direct
+  plans, >60 new codes or >10% count change (override NAV_ALLOW_SCHEME_CHANGE=1). tcr/live_nav.js shows a
+  red banner when >20% of fund rows don't match the feed or the feed is >4 days old (needs re-patch).
+
 ## Repo housekeeping
 * `.github/workflows/monthly-squash.yml` (1st of each month, 09:20 IST, same concurrency group as the
   daily job): collapses the whole git history into one snapshot commit (same files). Daily runs

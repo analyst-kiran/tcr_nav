@@ -58,11 +58,13 @@ def parse_amfi(text: str) -> pd.DataFrame:
     """Parse either NAVAll.txt or the NAV history report into one table.
 
     NAVAll:  Code;ISIN1;ISIN2;Scheme Name;Plan;Option;NAV;Date
-    History: Code;NAV Name;Plan;Option;ISIN1;ISIN2;NAV;Date
+    History: Code;Scheme Name;Plan;Option;ISIN1;ISIN2;NAV;Date   (header said "NAV Name" before 8 Dec 2026)
+    Columns are located from each header row by name, so a reordered or renamed layout cannot
+    silently shift fields (on 8 Dec 2026 a header rename made "Option" land in the name column).
     Section lines ("Open Ended Schemes(Equity Scheme - Mid Cap Fund)") and AMC lines
     sit between data rows.
     """
-    rows, sect, amc, layout = [], "", "", None
+    rows, sect, amc, col = [], "", "", None
     for ln in io.StringIO(text):
         ln = ln.strip()
         if not ln:
@@ -75,21 +77,33 @@ def parse_amfi(text: str) -> pd.DataFrame:
                 amc = ln
             continue
         if p[0].lower() == "scheme code":
-            layout = "history" if p[1].lower().startswith("nav name") else "latest"
+            col = _header_cols(p)
             continue
-        if not p[0].isdigit():
+        if not p[0].isdigit() or col is None or len(p) <= max(col.values()):
             continue
-        if layout == "history":
-            name, plan, opt = p[1], p[2], p[3]
-        else:
-            name, plan, opt = p[3], p[4], p[5]
-        rows.append((int(p[0]), name, plan, opt, p[6], p[7], sect, amc))
+        name = p[col["name"]]
+        plan = p[col["plan"]] if "plan" in col else ""
+        opt = p[col["option"]] if "option" in col else ""
+        rows.append((int(p[0]), name, plan, opt, p[col["nav"]], p[col["date"]], sect, amc))
     df = pd.DataFrame(rows, columns=["code", "name", "plan", "option", "nav", "date", "section", "amc"])
     df["nav"] = pd.to_numeric(df["nav"].str.replace(",", ""), errors="coerce")
     df["date"] = pd.to_datetime(df["date"], format="%d-%b-%Y", errors="coerce").dt.date
     df = df.dropna(subset=["nav", "date"])
     df = df[df["nav"] > 0]
     return df
+
+
+def _header_cols(p: list[str]) -> dict[str, int]:
+    """Column positions from an AMFI header row; raises if a needed column is missing."""
+    h = [x.lower() for x in p]
+    find = lambda *keys: next((i for i, x in enumerate(h) if any(x.startswith(k) for k in keys)), None)
+    col = {"name": find("scheme name", "nav name"), "plan": find("plan"), "option": find("option"),
+           "nav": find("net asset value", "nav"), "date": find("date")}
+    if col["nav"] == col["name"]:  # "nav name" matched both
+        col["nav"] = find("net asset value")
+    if None in (col["name"], col["nav"], col["date"]):
+        raise ValueError(f"unrecognised AMFI header: {';'.join(p)}")
+    return {k: v for k, v in col.items() if v is not None}
 
 
 _INCOME = r"idcw|dividend(?! ?yield)|payout|reinvest|income distribution|bonus"
@@ -203,6 +217,37 @@ def merge_schemes(old: pd.DataFrame, fresh: pd.DataFrame) -> pd.DataFrame:
         known = old.set_index("code")["amc"].to_dict()
         out["amc"] = [a if isinstance(a, str) and a else known.get(c, "") for c, a in zip(out["code"], out["amc"])]
     return out.sort_values("code").reset_index(drop=True)
+
+
+_BARE = r"^(?:regular |direct )?(?:plan )?(?:growth|growth option|growth plan|cumulative|idcw.*|bonus|nan|)$"
+
+
+def check_schemes(old: pd.DataFrame, new: pd.DataFrame) -> list[str]:
+    """Sanity checks before anything is written. Returns problems (empty list = fine).
+
+    Catches an AMFI format change that shifts columns: scheme names turning into plan/option words,
+    or the Regular-Growth filter letting Direct/IDCW plans through (scheme count jumps).
+    Set NAV_ALLOW_SCHEME_CHANGE=1 to accept a genuine large change once.
+    """
+    import os
+    if os.environ.get("NAV_ALLOW_SCHEME_CHANGE") == "1" or old.empty:
+        return []
+    bad = []
+    names = new["name"].astype(str).str.strip().str.lower()
+    bare = names.str.fullmatch(_BARE)
+    if bare.mean() > 0.01:
+        bad.append(f"{bare.sum()} of {len(new)} scheme names are just a plan/option word "
+                   f"(e.g. {', '.join(new.loc[bare, 'name'].astype(str).head(3))}) — AMFI layout changed?")
+    direct = (new["plan"].astype(str).str.lower().str.contains("direct")
+              | names.str.contains(r"\bdirect\b"))
+    if direct.any():
+        bad.append(f"{direct.sum()} Direct plans in the Regular-only list")
+    added = len(set(new["code"]) - set(old["code"]))
+    if added > 60:
+        bad.append(f"{added} new schemes in one run (usually 0–5)")
+    if abs(len(new) - len(old)) > 0.1 * len(old):
+        bad.append(f"scheme count {len(old)} → {len(new)} (more than 10% change)")
+    return bad
 
 
 def save_state(**kw):

@@ -60,11 +60,26 @@ def main() -> int:
         seen = mf.groupby("code")["date"].max().astype(str)
         schemes["last_seen"] = [max(str(ls), seen.get(c, "")) for c, ls in zip(schemes["code"], schemes["last_seen"])]
 
-    rg = hist[L.is_regular_growth(hist)] if hist is not None else hist
-    if rg is not None:
-        schemes = L.merge_schemes(schemes, rg)        # also picks up newly launched schemes
-        parts.append(rg[["code", "date", "nav"]])
+    unclassified = []
+    if hist is not None:
+        # Since Dec 2026 AMFI gives short scheme names and, for some fund houses, blank Plan/Option.
+        # Known schemes keep the classification and full name they already have. A new code is
+        # added only when AMFI labels it Regular + Growth; unlabelled new codes are listed, not guessed.
+        known0 = set(schemes["code"])
+        fresh = hist[~hist["code"].isin(known0)]
+        labelled = (fresh["plan"].str.strip() != "") | (fresh["option"].str.strip() != "")
+        strict = (fresh["plan"].str.lower().str.contains("regular")
+                  & fresh["option"].str.strip().str.lower().str.fullmatch(r"growth(?: option| plan)?"))
+        rg_new = fresh[labelled & strict & L.is_regular_growth(fresh)]
+        unclassified = sorted(set(fresh.loc[~labelled & fresh["section"].str.lower().str.startswith("open"), "code"]))
+        if len(rg_new):
+            schemes = L.merge_schemes(schemes, rg_new)
+        seen = hist[hist["code"].isin(known0)].groupby("code")["date"].max().astype(str)
+        schemes["last_seen"] = [max(str(ls), seen.get(c, "")) for c, ls in zip(schemes["code"], schemes["last_seen"])]
+        parts.append(hist[hist["code"].isin(set(schemes["code"]))][["code", "date", "nav"]])
         sources.append("amfi-history")
+        if unclassified:
+            L.log(f"{len(unclassified)} new code(s) without plan/option labels skipped (can't tell Direct/Regular)")
     known = set(schemes["code"])
     if latest is not None:
         lat = latest[latest["code"].isin(known) & (latest["date"] >= today - timedelta(days=10))]
@@ -95,6 +110,14 @@ def main() -> int:
     if len(dropped):
         L.log(f"dropping {len(dropped)} scheme(s) with no NAV for {L.STALE_DAYS}+ days: "
               + ", ".join(dropped["name"].head(5)) + ("…" if len(dropped) > 5 else ""))
+
+    problems = L.check_schemes(L.load_schemes(), schemes)
+    if problems:
+        L.log("STOPPED — nothing written or published, yesterday's data stays live:")
+        for p in problems:
+            L.log(f"  ✗ {p}")
+        print(f"::error::NAV update stopped: {' | '.join(problems)}", flush=True)
+        return 2
 
     keep = set(schemes["code"])
     new = new[new["code"].isin(keep)]
@@ -128,7 +151,8 @@ def main() -> int:
     latest_d = max(after["date"]) if len(after) else last
     L.save_state(updated_at=datetime.now(IST).isoformat(timespec="seconds"),
                  latest_nav_date=str(latest_d), source=source,
-                 schemes=len(schemes), rows_fetched=int(len(new)))
+                 schemes=len(schemes), rows_fetched=int(len(new)),
+                 unclassified_new_codes=len(unclassified))
     L.log(f"done: latest NAV date {latest_d}, {len(schemes)} schemes, {len(new)} rows via {source}")
 
     import compute

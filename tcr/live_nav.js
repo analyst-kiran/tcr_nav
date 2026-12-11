@@ -241,9 +241,31 @@ function liveApply(raw,kind){
     o.__live=c;n++;return liveFillRisk(o,c);
   });
   out.asOn=raw.asOn;LIVE_INFO[kind]=n;
-  if(kind==='tr')LIVE_INFO.unmatched=miss;
+  if(kind==='tr'){LIVE_INFO.unmatched=miss;LIVE_INFO.fundRows=n+miss.length;}
   LIVE_INFO.funds=Math.max(LIVE_INFO.tr,LIVE_INFO.cy);
+  if(kind==='tr')liveWarn();
   return out;
+}
+// Loud warning when the live overlay is not doing its job: most funds unmatched (feed format
+// changed / names broken) or the feed itself is days old (daily job stopped). Never silent.
+function liveWarn(){
+  const D=window.TCR_NAV,msgs=[];
+  if(LIVE_ON&&D){
+    const tot=LIVE_INFO.fundRows||0,un=(LIVE_INFO.unmatched||[]).length;
+    if(tot>=20&&un/tot>0.2)msgs.push(`${un} of ${tot} funds could not be matched to the live NAV feed, so their returns are still from the uploaded file`+
+      (trRaw&&trRaw[0]&&trRaw[0]['NAV DATE']?` (NAV date ${trRaw[0]['NAV DATE']})`:'')+`. The feed's format has probably changed. Don't rely on live returns until it's fixed.`);
+    const age=Math.floor((Date.now()-new Date(D.latest_nav_date+'T00:00:00+05:30'))/864e5);
+    if(age>4)msgs.push(`The live NAV feed is ${age} days old (last NAV ${D.latest_nav_date}). The daily update has probably stopped; check the GitHub Actions page.`);
+  }
+  let el=document.getElementById('live-warn');
+  if(!msgs.length){if(el)el.remove();return;}
+  if(!el){
+    el=document.createElement('div');el.id='live-warn';
+    el.style.cssText='position:fixed;left:0;right:0;top:0;z-index:99999;background:#b91c1c;color:#fff;font:600 13px/1.45 system-ui,sans-serif;padding:8px 44px 8px 14px;box-shadow:0 2px 8px rgba(0,0,0,.35)';
+    document.body.appendChild(el);
+  }
+  el.innerHTML='⚠ LIVE NAV PROBLEM: '+msgs.join('<br>⚠ ')+'<span title="Hide until next run" style="position:absolute;right:14px;top:6px;cursor:pointer;font-size:18px" onclick="this.parentNode.remove()">✕</span>';
+  const b=document.getElementById('live-btn');if(b){b.style.background='#b91c1c';b.style.color='#fff';b.title='⚠ '+msgs.join('\n⚠ ')+'\n\n'+(b.title||'');}
 }
 function liveBadge(){
   const b=document.getElementById('live-btn');if(!b)return;
@@ -265,6 +287,8 @@ function liveBadge(){
      (typeof LIVE_HIST_READY!=='undefined'&&!LIVE_HIST_READY?'Loading NAV history for rolling returns, ratios and drawdowns…\n':'')+
      `Corpus and ratings are from the uploaded files.\nClick for date, risk-free rate and rolling settings.`
     :'Live NAV off — every number is from the uploaded files. Click to switch on.';
+  if(!LIVE_ON){b.style.background='';b.style.color='';const w=document.getElementById('live-warn');if(w)w.remove();}
+  else liveWarn();
 }
 async function toggleLive(){
   if(!window.TCR_NAV){alert('The live NAV feed could not be loaded. Check the internet connection and reload.');return;}
