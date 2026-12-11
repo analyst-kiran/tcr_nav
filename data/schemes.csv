@@ -3,14 +3,14 @@ code,name,amc,category,plan,option,last_seen
 100038,GROWTH,Aditya Birla Sun Life Mutual Fund,Income/Debt Oriented Schemes - Medium to Long Term Fund,INF209K01579,,2026-12-10
 100047,GROWTH,Aditya Birla Sun Life Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF209K01RU9,,2026-12-10
 100058,GROWTH,Aditya Birla Sun Life Mutual Fund,Income/Debt Oriented Schemes - Gilt Fund,INF209K01AC3,INF209K01AD1,2026-12-10
-100064,GROWTH,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF209K01322,,2026-12-09
+100064,GROWTH,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF209K01322,,2026-12-10
 100078,Growth,DSP Mutual Fund,Income/Debt Oriented Schemes - Medium Term Fund,INF740K01557,,2026-12-10
 100081,Growth,DSP Mutual Fund,Hybrid Scheme - Aggressive Hybrid Fund,INF740K01318,,2026-12-10
 100084,Growth,DSP Mutual Fund,Debt Scheme - Gilt Fund,INF740K01615,,2026-12-10
 100087,Growth,DSP Mutual Fund,Income/Debt Oriented Schemes - Money Market Fund,INF740K01714,,2026-12-10
 100119,Growth Option,HDFC Mutual Fund,Hybrid Scheme - Dynamic Asset Allocation or Balanced Advantage,INF179K01830,,2026-12-10
 100124,Growth Option,HDFC Mutual Fund,Income/Debt Oriented Schemes - Medium to Long Term Fund,INF179K01962,,2026-12-10
-100175,Growth Option,quant Mutual Fund,Equity Scheme - ELSS,INF966L01135,,2026-12-09
+100175,Growth Option,quant Mutual Fund,Equity Scheme - ELSS,INF966L01135,,2026-12-10
 100177,Growth Option,quant Mutual Fund,Equity Scheme - Small Cap Fund,INF966L01AA0,,2026-12-10
 100219,Growth Option,JM Financial Mutual Fund,Equity Schemes - Large Cap Fund,INF192K01601,,2026-12-10
 100221,Growth Option,JM Financial Mutual Fund,Hybrid Schemes - Aggressive Hybrid Fund,INF192K01544,,2026-12-10
@@ -29,7 +29,7 @@ code,name,amc,category,plan,option,last_seen
 100352,Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF109K01415,,2026-12-10
 100354,Growth,ICICI Prudential Mutual Fund,Equity Schemes - ELSS- Tax Saver Fund,INF109K01464,,2026-12-10
 100356,Growth,ICICI Prudential Mutual Fund,Hybrid Schemes - Aggressive Hybrid Fund,INF109K01480,,2026-12-10
-100363,Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF109K01506,,2026-12-09
+100363,Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF109K01506,,2026-12-10
 100365,Growth,ICICI Prudential Mutual Fund,Income/Debt Oriented Schemes - Long Term Fund,INF109K01365,,2026-12-10
 100369,Growth,ICICI Prudential Mutual Fund,Debt Scheme - Gilt Fund,INF109K01JR4,,2026-12-10
 100377,Growth Option,Nippon India Mutual Fund,Equity Scheme - Mid Cap Fund,INF204K01323,,2026-12-10
@@ -56,7 +56,7 @@ code,name,amc,category,plan,option,last_seen
 100597,GROWTH OPTION,Canara Robeco Mutual Fund,Income/Debt Oriented Schemes - Gilt Fund,INF760K01AE1,,2026-12-10
 100601,GROWTH OPTION,Canara Robeco Mutual Fund,Hybrid Schemes - Conservative Hybrid Fund,INF760K01282,,2026-12-10
 100603,GROWTH,Sundaram Mutual Fund,Income/Debt Oriented Schemes - Medium Term Fund,INF903J01FQ2,,2026-12-10
-100631,Growth Option,quant Mutual Fund,Equity Scheme - Multi Cap Fund,INF966L01234,,2026-12-09
+100631,Growth Option,quant Mutual Fund,Equity Scheme - Multi Cap Fund,INF966L01234,,2026-12-10
 100639,Growth,SBI Mutual Fund,Income/Debt Oriented Schemes - Medium to Long Term Fund,INF200K01594,,2026-12-10
 100641,Growth,SBI Mutual Fund,Income/Debt Oriented Schemes - Ultra Short Term Fund,INF200K01LJ4,,2026-12-10
 100646,Growth,UTI Mutual Fund,Hybrid Scheme - Dynamic Asset Allocation or Balanced Advantage,,,2026-12-10
@@ -86,13 +86,13 @@ code,name,amc,category,plan,option,last_seen
 101002,Growth,SBI Mutual Fund,Income/Debt Oriented Schemes - 10-year Constant Maturity Gilt Fund,INF200K01AN9,,2026-12-10
 101042,Growth Option,Tata Mutual Fund,Income/Debt Oriented Schemes - Gilt Fund,INF277K01519,,2026-12-10
 101048,Growth,Franklin Templeton Mutual Fund,Income/Debt Oriented Schemes - Floating Interest Rates Fund,INF090I01LM7,,2026-12-10
-101065,Growth Option,quant Mutual Fund,Equity Scheme - Mid Cap Fund,INF966L01176,,2026-12-09
-101070,Growth Option,quant Mutual Fund,Hybrid Scheme - Aggressive Hybrid Fund,INF966L01267,,2026-12-09
-101072,Growth Option,quant Mutual Fund,Hybrid Scheme - Multi Asset Allocation,INF966L01200,,2026-12-09
+101065,Growth Option,quant Mutual Fund,Equity Scheme - Mid Cap Fund,INF966L01176,,2026-12-10
+101070,Growth Option,quant Mutual Fund,Hybrid Scheme - Aggressive Hybrid Fund,INF966L01267,,2026-12-10
+101072,Growth Option,quant Mutual Fund,Hybrid Scheme - Multi Asset Allocation,INF966L01200,,2026-12-10
 101083,Growth Option,HDFC Mutual Fund,Debt Scheme - Gilt Fund,INF179K01756,,2026-12-10
 101084,Growth Option,HDFC Mutual Fund,Debt Scheme - Gilt Fund,INF179K01772,INF179K01764,2026-12-10
 101127,Growth,ICICI Prudential Mutual Fund,Solution Oriented Scheme - Children’s Fund,INF109K01605,,2026-12-10
-101144,Growth,ICICI Prudential Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,INF109K01761,,2026-12-09
+101144,Growth,ICICI Prudential Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,INF109K01761,,2026-12-10
 101161,Growth Option,Nippon India Mutual Fund,Equity Schemes - Multi Cap Fund,INF204K01489,,2026-12-10
 101169,Growth,SBI Mutual Fund,Solution Oriented Scheme - Children’s Fund,INF200K01776,,2026-12-10
 101185,Growth,LIC Mutual Fund,Debt Scheme - Liquid Fund,INF767K01IS9,,2026-12-10
@@ -127,7 +127,7 @@ code,name,amc,category,plan,option,last_seen
 101665,Growth Option,Nippon India Mutual Fund,Income/Debt Oriented Schemes - Short Term Fund,INF204K01FL4,,2026-12-10
 101672,Growth Option,Tata Mutual Fund,Equity Scheme - Value Fund,INF277K01451,,2026-12-10
 101685,Growth,HSBC Mutual Fund,Income/Debt Oriented Schemes - Medium to Long Term Fund,INF336L01776,,2026-12-10
-101738,GROWTH,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Dividend Yield Fund,INF209K01405,,2026-12-09
+101738,GROWTH,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Dividend Yield Fund,INF209K01405,,2026-12-10
 101746,,Tata Mutual Fund,Other Scheme - Index Funds,INF277K01758,,2026-12-10
 101758,Growth,ICICI Prudential Mutual Fund,Debt Scheme - Short Duration Fund,INF109K01654,,2026-12-10
 101762,Growth Option,HDFC Mutual Fund,Equity Scheme - Flexi Cap Fund,INF179K01608,,2026-12-10
@@ -225,7 +225,7 @@ code,name,amc,category,plan,option,last_seen
 103155,GROWTH,Aditya Birla Sun Life Mutual Fund,Hybrid Schemes - Aggressive Hybrid Fund,INF209K01BT5,,2026-12-10
 103159,Growth Option,Tata Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,INF277K01MA9,,2026-12-10
 103166,GROWTH,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Flexi Cap Fund,INF209K01AJ8,,2026-12-10
-103168,GROWTH,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF209K01140,,2026-12-09
+103168,GROWTH,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF209K01140,,2026-12-10
 103174,GROWTH,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Large Cap Fund,INF209K01BR9,,2026-12-10
 103178,GROWTH,Aditya Birla Sun Life Mutual Fund,Debt Scheme - Corporate Bond Fund,INF209K01785,,2026-12-10
 103192,GROWTH,Aditya Birla Sun Life Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,INF209K01LQ0,,2026-12-10
@@ -255,7 +255,7 @@ code,name,amc,category,plan,option,last_seen
 104481,Growth,DSP Mutual Fund,Equity Scheme - Mid Cap Fund,INF740K01128,,2026-12-10
 104486,Growth,Invesco Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF205K01HM5,,2026-12-10
 104488,Growth,Invesco Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF205K01HG7,,2026-12-10
-104513,Growth Option,quant Mutual Fund,Equity Scheme - Large & Mid Cap Fund,INF966L01341,,2026-12-09
+104513,Growth Option,quant Mutual Fund,Equity Scheme - Large & Mid Cap Fund,INF966L01341,,2026-12-10
 104523,Growth,SBI Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF200K01214,,2026-12-10
 104636,Growth,Invesco Mutual Fund,Equity Schemes - ELSS- Tax Saver Fund,INF205K01270,,2026-12-10
 104637,Growth Option,Nippon India Mutual Fund,Equity Scheme - Focused Fund,INF204K01GE7,,2026-12-10
@@ -297,14 +297,14 @@ code,name,amc,category,plan,option,last_seen
 106370,GROWTH,Sundaram Mutual Fund,Other Scheme - FoF Overseas,INF903J01EX1,,2026-12-09
 106425,Growth,UTI Mutual Fund,Equity Schemes - Thematic Fund,INF789F01CE6,,2026-12-10
 106441,Growth,Kotak Mahindra Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF174K01DV3,,2026-12-09
-106597,Growth,DSP Mutual Fund,Other Scheme - FoF Overseas,INF740K01250,,2026-12-09
+106597,Growth,DSP Mutual Fund,Other Scheme - FoF Overseas,INF740K01250,,2026-12-10
 106624,Growth,UTI Mutual Fund,Income/Debt Oriented Schemes - Short Term Fund,INF789F01QA4,,2026-12-10
 106654,Growth,Invesco Mutual Fund,Equity Schemes - Thematic Fund,INF205K01CD5,,2026-12-10
 106793,Growth Option,HDFC Mutual Fund,Hybrid Scheme - Arbitrage Fund,INF179K01343,,2026-12-10
 106823,Growth,ICICI Prudential Mutual Fund,Equity Schemes - Small Cap Fund,INF109K01BI0,,2026-12-10
 106841,Growth Option,HDFC Mutual Fund,Income/Debt Oriented Schemes - Floating Interest Rates Fund,INF179K01707,,2026-12-10
 106871,Growth,LIC Mutual Fund,Equity Scheme - Large Cap Fund,INF767K01105,,2026-12-10
-106873,GROWTH,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF209K01520,,2026-12-09
+106873,GROWTH,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF209K01520,,2026-12-10
 106979,Growth,Franklin Templeton Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF090I01AB3,,2026-12-09
 107288,Growth Option,JM Financial Mutual Fund,Equity Schemes - ELSS- Tax Saver Fund,INF192K01650,,2026-12-10
 107353,Growth,Invesco Mutual Fund,Equity Schemes - Multi Cap Fund,INF205K01DN2,,2026-12-10
@@ -315,9 +315,9 @@ code,name,amc,category,plan,option,last_seen
 107705,Growth,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,INF769K01937,,2026-12-10
 107745,GROWTH,Aditya Birla Sun Life Mutual Fund,Equity Scheme - ELSS,INF209K01108,,2026-12-10
 107763,Growth,LIC Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF767K01501,,2026-12-10
-107988,Growth,HSBC Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF336L01446,,2026-12-09
+107988,Growth,HSBC Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF336L01446,,2026-12-10
 108167,GROWTH,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Value Fund,INF209K01LF3,,2026-12-10
-108202,Growth,DSP Mutual Fund,Equity Schemes - Thematic Fund,INF740K01060,,2026-12-09
+108202,Growth,DSP Mutual Fund,Equity Schemes - Thematic Fund,INF740K01060,,2026-12-10
 108249,Growth Option,Nippon India Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF204K01760,,2026-12-10
 108273,GROWTH,Aditya Birla Sun Life Mutual Fund,Income/Debt Oriented Schemes - Banking and PSU Debt Fund,INF209K01LV0,,2026-12-10
 108378,Growth,Invesco Mutual Fund,Equity Schemes - Sectoral Fund,INF205K01155,,2026-12-10
@@ -348,7 +348,7 @@ code,name,amc,category,plan,option,last_seen
 109522,Growth Option,JM Financial Mutual Fund,Equity Schemes - Flexi Cap Fund,INF192K01635,,2026-12-10
 109720,Growth Option,Nippon India Mutual Fund,Debt Scheme - Gilt Fund,INF204K01BU4,,2026-12-10
 109740,Growth,ICICI Prudential Mutual Fund,Income/Debt Oriented Schemes - Medium to Long Term Fund,INF109K01BO8,,2026-12-10
-109830,Growth Option,quant Mutual Fund,Equity Scheme - Flexi Cap Fund,INF966L01457,,2026-12-09
+109830,Growth Option,quant Mutual Fund,Equity Scheme - Flexi Cap Fund,INF966L01457,,2026-12-10
 110599,Growth,Bank of India Mutual Fund,Equity Scheme - Large & Mid Cap Fund,INF761K01041,,2026-12-10
 110603,Growth,Bank of India Mutual Fund,Equity Scheme - Large & Mid Cap Fund,INF761K01108,,2026-12-10
 111524,Growth,Bandhan Mutual Fund,Income/Debt Oriented Schemes - Dynamic Term Fund,INF194K01QG4,,2026-12-10
@@ -389,13 +389,13 @@ code,name,amc,category,plan,option,last_seen
 112117,Growth,Edelweiss Mutual Fund,Hybrid Scheme - Dynamic Asset Allocation or Balanced Advantage,INF754K01285,,2026-12-10
 112120,Growth,Invesco Mutual Fund,Income/Debt Oriented Schemes - Money Market Fund,INF205K01SG4,,2026-12-10
 112123,Growth,Invesco Mutual Fund,Income/Debt Oriented Schemes - Money Market Fund,INF205K01SD1,,2026-12-10
-112126,Growth,DSP Mutual Fund,Other Scheme - FoF Overseas,INF740K01284,,2026-12-09
+112126,Growth,DSP Mutual Fund,Other Scheme - FoF Overseas,INF740K01284,,2026-12-10
 112152,GROWTH OPTION,Canara Robeco Mutual Fund,Equity Schemes - Thematic Fund,INF760K01241,,2026-12-10
 112171,Growth,Invesco Mutual Fund,Equity Schemes - Thematic Fund,INF205K01338,,2026-12-10
 112210,Growth Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF846K01412,,2026-12-10
 112214,Growth Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,INF846K01537,,2026-12-10
 112277,Growth Option,Axis Mutual Fund,Equity Schemes - Large Cap Fund,INF846K01164,,2026-12-10
-112293,Growth,DSP Mutual Fund,Other Scheme - FoF Overseas,INF740K01730,,2026-12-09
+112293,Growth,DSP Mutual Fund,Other Scheme - FoF Overseas,INF740K01730,,2026-12-10
 112323,Growth Option,Axis Mutual Fund,Equity Schemes - ELSS- Tax Saver Fund,INF846K01131,,2026-12-10
 112327,Growth,Bandhan Mutual Fund,Other Scheme - FoF Domestic,INF194K01987,,2026-12-10
 112329,Growth,Bandhan Mutual Fund,Other Scheme - FoF Domestic,INF194K01AB9,,2026-12-10
@@ -440,7 +440,7 @@ code,name,amc,category,plan,option,last_seen
 115068,Growth Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Dynamic Term Fund,INF846K01917,,2026-12-10
 115077,GROWTH OPTION,Canara Robeco Mutual Fund,Income/Debt Oriented Schemes - Short Term Fund,INF760K01BM2,,2026-12-10
 115092,Growth,ICICI Prudential Mutual Fund,Debt Scheme - Ultra Short Duration Fund,INF109K01TP7,,2026-12-10
-115116,Growth,HSBC Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF336L01164,,2026-12-09
+115116,Growth,HSBC Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF336L01164,,2026-12-10
 115132,Growth Option,Quantum Mutual Fund,Other Scheme - FoF Domestic,INF082J01150,,2026-12-10
 115270,Growth Option,Union Mutual Fund,Equity Scheme - Flexi Cap Fund,INF582M01104,,2026-12-10
 115398,Growth Option,Union Mutual Fund,Debt Scheme - Liquid Fund,INF582M01013,,2026-12-10
@@ -467,7 +467,7 @@ code,name,amc,category,plan,option,last_seen
 117560,Growth Option,Axis Mutual Fund,Equity Schemes - Focused Fund,INF846K01CH7,,2026-12-10
 117608,Growth Option,Quantum Mutual Fund,Other Scheme - FoF Domestic,INF082J01168,,2026-12-09
 117620,Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF109K01E35,,2026-12-09
-117691,Growth,DSP Mutual Fund,Other Scheme - FoF Overseas,INF740K01LP6,,2026-12-09
+117691,Growth,DSP Mutual Fund,Other Scheme - FoF Overseas,INF740K01LP6,,2026-12-10
 117716,Growth,Kotak Mahindra Mutual Fund,Debt Scheme - Credit Risk Fund,INF174K01DY7,,2026-12-10
 117981,Growth,UTI Mutual Fund,Income/Debt Oriented Schemes - Credit Risk Fund,INF789F01QZ1,,2026-12-10
 118232,Growth,Invesco Mutual Fund,Income/Debt Oriented Schemes - Banking and PSU Debt Fund,INF205K01JV2,,2026-12-10
@@ -595,7 +595,7 @@ code,name,amc,category,plan,option,last_seen
 119016,Growth Option,HDFC Mutual Fund,Income/Debt Oriented Schemes - Short Term Fund,INF179K01YM7,,2026-12-10
 119018,Growth Option,HDFC Mutual Fund,Equity Scheme - Large Cap Fund,INF179K01YV8,,2026-12-10
 119019,Growth,DSP Mutual Fund,Hybrid Scheme - Aggressive Hybrid Fund,INF740K01NY4,,2026-12-10
-119028,Growth,DSP Mutual Fund,Equity Schemes - Thematic Fund,INF740K01QA7,,2026-12-09
+119028,Growth,DSP Mutual Fund,Equity Schemes - Thematic Fund,INF740K01QA7,,2026-12-10
 119053,Growth Option,Tata Mutual Fund,Hybrid Scheme - Aggressive Hybrid Fund,INF277K01MN2,,2026-12-10
 119060,Growth Option,HDFC Mutual Fund,Equity Schemes - ELSS- Tax Saver Fund,INF179K01YS4,,2026-12-10
 119062,Growth Option,HDFC Mutual Fund,Hybrid Schemes - Aggressive Hybrid Fund,INF179K01XZ1,,2026-12-10
@@ -638,12 +638,12 @@ code,name,amc,category,plan,option,last_seen
 119247,Growth,DSP Mutual Fund,Equity Schemes - Thematic Fund,INF740K01PU7,,2026-12-10
 119250,Growth,DSP Mutual Fund,Equity Scheme - Large Cap Fund,INF740K01PR3,,2026-12-10
 119251,Growth Option,Tata Mutual Fund,Solution Oriented Scheme - Retirement Fund,INF277K01QO1,,2026-12-10
-119252,Growth,DSP Mutual Fund,Other Scheme - FoF Overseas,INF740K01OH7,,2026-12-09
+119252,Growth,DSP Mutual Fund,Other Scheme - FoF Overseas,INF740K01OH7,,2026-12-10
 119255,Growth Option,Tata Mutual Fund,Solution Oriented Scheme - Retirement Fund,INF277K01QN3,,2026-12-10
 119256,Growth Option,Tata Mutual Fund,Solution Oriented Scheme - Retirement Fund,INF277K01QM5,,2026-12-10
-119275,Growth,DSP Mutual Fund,Other Scheme - FoF Overseas,INF740K01PC5,,2026-12-09
-119277,Growth,DSP Mutual Fund,Other Scheme - FoF Overseas,INF740K01OZ9,,2026-12-09
-119279,Growth,DSP Mutual Fund,Other Scheme - FoF Overseas,INF740K01PF8,,2026-12-09
+119275,Growth,DSP Mutual Fund,Other Scheme - FoF Overseas,INF740K01PC5,,2026-12-10
+119277,Growth,DSP Mutual Fund,Other Scheme - FoF Overseas,INF740K01OZ9,,2026-12-10
+119279,Growth,DSP Mutual Fund,Other Scheme - FoF Overseas,INF740K01PF8,,2026-12-10
 119287,,Tata Mutual Fund,Other Scheme - Index Funds,INF277K01PK1,,2026-12-10
 119288,,Tata Mutual Fund,Other Scheme - Index Funds,INF277K01PJ3,,2026-12-10
 119292,Growth Option,Union Mutual Fund,Equity Scheme - Flexi Cap Fund,INF582M01633,,2026-12-10
@@ -668,10 +668,10 @@ code,name,amc,category,plan,option,last_seen
 119498,GROWTH,Aditya Birla Sun Life Mutual Fund,Debt Scheme - Short Duration Fund,INF209K01XK8,,2026-12-10
 119501,GROWTH,Aditya Birla Sun Life Mutual Fund,Income/Debt Oriented Schemes - Ultra Short Term Fund,INF209K01UR9,,2026-12-10
 119505,GROWTH,Aditya Birla Sun Life Mutual Fund,Income/Debt Oriented Schemes - Dynamic Term Fund,INF209K01N82,,2026-12-10
-119507,GROWTH,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Dividend Yield Fund,INF209K01WA1,,2026-12-09
+119507,GROWTH,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Dividend Yield Fund,INF209K01WA1,,2026-12-10
 119511,GROWTH,Aditya Birla Sun Life Mutual Fund,Income/Debt Oriented Schemes - Money Market Fund,INF209K01UU3,,2026-12-10
 119514,GROWTH,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF209K01WH6,,2026-12-10
-119517,GROWTH,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF209K01WS3,,2026-12-09
+119517,GROWTH,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF209K01WS3,,2026-12-10
 119523,GROWTH,Aditya Birla Sun Life Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,INF209K01XU7,,2026-12-10
 119526,GROWTH,Aditya Birla Sun Life Mutual Fund,Hybrid Scheme - Arbitrage Fund,INF209K01VP1,,2026-12-10
 119527,,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Large Cap Fund,INF209K01YX9,INF209K01YW1,2026-12-10
@@ -700,7 +700,7 @@ code,name,amc,category,plan,option,last_seen
 119621,GROWTH,Sundaram Mutual Fund,Debt Scheme - Corporate Bond Fund,INF903J01NR4,,2026-12-10
 119625,GROWTH,Sundaram Mutual Fund,Income/Debt Oriented Schemes - Banking and PSU Debt Fund,INF903J01PA5,,2026-12-10
 119635,GROWTH,Sundaram Mutual Fund,Hybrid Scheme - Conservative Hybrid Fund,INF903J01OP6,,2026-12-10
-119646,GROWTH,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF209K01VT3,,2026-12-09
+119646,GROWTH,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF209K01VT3,,2026-12-10
 119648,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - Index Funds,INF209K01VY3,,2026-12-10
 119657,GROWTH,Aditya Birla Sun Life Mutual Fund,Income/Debt Oriented Schemes - Medium to Long Term Fund,INF209K01WY1,,2026-12-10
 119659,,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Value Fund,INF209K01WQ7,,2026-12-10
@@ -755,8 +755,8 @@ code,name,amc,category,plan,option,last_seen
 119949,Growth Option,Tata Mutual Fund,Income/Debt Oriented Schemes - Short Term Fund,INF277K01QR4,,2026-12-10
 119953,Growth Option,Tata Mutual Fund,Income/Debt Oriented Schemes - Gilt Fund,INF277K01OX7,,2026-12-10
 120030,Growth,HSBC Mutual Fund,Equity Schemes - Large Cap Fund,INF336L01CM7,,2026-12-10
-120035,Growth,HSBC Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF336L01BY4,,2026-12-09
-120043,Growth,HSBC Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF336L01CJ3,,2026-12-09
+120035,Growth,HSBC Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF336L01BY4,,2026-12-10
+120043,Growth,HSBC Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF336L01CJ3,,2026-12-10
 120046,Growth,HSBC Mutual Fund,Equity Schemes - Flexi Cap Fund,INF336L01DH5,,2026-12-10
 120059,Growth,HSBC Mutual Fund,Income/Debt Oriented Schemes - Medium to Long Term Fund,INF336L01DE2,,2026-12-10
 120073,Growth,HSBC Mutual Fund,Hybrid Schemes - Conservative Hybrid Fund,INF336L01DW4,,2026-12-10
@@ -790,7 +790,7 @@ code,name,amc,category,plan,option,last_seen
 120315,Growth,LIC Mutual Fund,Income/Debt Oriented Schemes - Ultra Short to Short Term Fund,INF767K01FM8,,2026-12-10
 120323,Growth,ICICI Prudential Mutual Fund,Equity Scheme - Value Fund,INF109K012K1,,2026-12-10
 120333,Growth,Invesco Mutual Fund,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation,INF205K01LN5,,2026-12-10
-120334,Growth,ICICI Prudential Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,INF109K015K4,,2026-12-09
+120334,Growth,ICICI Prudential Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,INF109K015K4,,2026-12-10
 120338,Growth,LIC Mutual Fund,Income/Debt Oriented Schemes - Banking and PSU Debt Fund,INF767K01GI4,,2026-12-10
 120348,Growth,Invesco Mutual Fund,Equity Schemes - Contra Fund,INF205K01LE4,,2026-12-10
 120351,Growth,LIC Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF767K01GW5,,2026-12-10
@@ -840,7 +840,7 @@ code,name,amc,category,plan,option,last_seen
 120524,Growth Option Option,Axis Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,INF846K01EV4,,2026-12-10
 120531,Growth,Invesco Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF205K01NJ9,,2026-12-10
 120537,Growth,Invesco Mutual Fund,Income/Debt Oriented Schemes - Liquid Fund,INF205K01MF9,,2026-12-10
-120539,GROWTH,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF209K01VF2,,2026-12-09
+120539,GROWTH,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF209K01VF2,,2026-12-10
 120541,Growth,Invesco Mutual Fund,Income/Debt Oriented Schemes - Ultra Short Term Fund,INF205K01TH0,,2026-12-10
 120546,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,INF209K01YU5,,2026-12-10
 120560,Growth,Invesco Mutual Fund,Income/Debt Oriented Schemes - Short Term Fund,INF205K01UH8,,2026-12-10
@@ -856,7 +856,7 @@ code,name,amc,category,plan,option,last_seen
 120590,Growth,ICICI Prudential Mutual Fund,Debt Scheme - Gilt Fund,INF109K018C5,,2026-12-10
 120591,Growth,ICICI Prudential Mutual Fund,Equity Schemes - Small Cap Fund,INF109K015M0,,2026-12-10
 120592,Growth,ICICI Prudential Mutual Fund,Equity Schemes - ELSS- Tax Saver Fund,INF109K01Y31,,2026-12-10
-120594,Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF109K01Z48,,2026-12-09
+120594,Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF109K01Z48,,2026-12-10
 120596,Growth,ICICI Prudential Mutual Fund,Equity Scheme - Large & Mid Cap Fund,INF109K011O5,,2026-12-10
 120599,Growth,ICICI Prudential Mutual Fund,Equity Schemes - Multi Cap Fund,INF109K014O9,,2026-12-10
 120603,Growth,ICICI Prudential Mutual Fund,Income/Debt Oriented Schemes - Dynamic Term Fund,INF109K016E5,,2026-12-10
@@ -908,24 +908,24 @@ code,name,amc,category,plan,option,last_seen
 120790,Monthly Payment Plan,UTI Mutual Fund,Hybrid Schemes - Conservative Hybrid Fund,INF789F01UM1,,2026-12-10
 120792,Growth,UTI Mutual Fund,Income/Debt Oriented Schemes - Gilt Fund,INF789F01TL5,,2026-12-10
 120795,Growth,UTI Mutual Fund,Hybrid Schemes - Arbitrage Fund,INF789FB1RG6,,2026-12-10
-120819,Growth Option,quant Mutual Fund,Hybrid Scheme - Aggressive Hybrid Fund,INF966L01556,,2026-12-09
-120821,Growth Option,quant Mutual Fund,Hybrid Scheme - Multi Asset Allocation,INF966L01580,,2026-12-09
-120823,Growth Option,quant Mutual Fund,Equity Scheme - Multi Cap Fund,INF966L01614,,2026-12-09
-120826,Growth Option,quant Mutual Fund,Equity Scheme - Large & Mid Cap Fund,INF966L01648,,2026-12-09
+120819,Growth Option,quant Mutual Fund,Hybrid Scheme - Aggressive Hybrid Fund,INF966L01556,,2026-12-10
+120821,Growth Option,quant Mutual Fund,Hybrid Scheme - Multi Asset Allocation,INF966L01580,,2026-12-10
+120823,Growth Option,quant Mutual Fund,Equity Scheme - Multi Cap Fund,INF966L01614,,2026-12-10
+120826,Growth Option,quant Mutual Fund,Equity Scheme - Large & Mid Cap Fund,INF966L01648,,2026-12-10
 120828,Growth Option,quant Mutual Fund,Equity Scheme - Small Cap Fund,INF966L01689,,2026-12-10
 120833,Growth Option,quant Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF966L01721,,2026-12-10
 120834,Growth Option,quant Mutual Fund,Equity Scheme - Focused Fund,INF966L01853,,2026-12-10
 120837,Growth Option,quant Mutual Fund,Debt Scheme - Liquid Fund,INF966L01820,,2026-12-10
-120841,Growth Option,quant Mutual Fund,Equity Scheme - Mid Cap Fund,INF966L01887,,2026-12-09
-120843,Growth Option,quant Mutual Fund,Equity Scheme - Flexi Cap Fund,INF966L01911,,2026-12-09
-120847,Growth Option,quant Mutual Fund,Equity Scheme - ELSS,INF966L01986,,2026-12-09
+120841,Growth Option,quant Mutual Fund,Equity Scheme - Mid Cap Fund,INF966L01887,,2026-12-10
+120843,Growth Option,quant Mutual Fund,Equity Scheme - Flexi Cap Fund,INF966L01911,,2026-12-10
+120847,Growth Option,quant Mutual Fund,Equity Scheme - ELSS,INF966L01986,,2026-12-10
 121279,Growth,Bandhan Mutual Fund,Income/Debt Oriented Schemes - Banking and PSU Debt Fund,INF194K015G8,,2026-12-10
 121280,Growth,Bandhan Mutual Fund,Income/Debt Oriented Schemes - Banking and PSU Debt Fund,INF194K01SN6,,2026-12-10
 122387,Growth,Motilal Oswal Mutual Fund,Equity Scheme - Focused Fund,INF247L01155,,2026-12-10
 122389,Growth,Motilal Oswal Mutual Fund,Equity Scheme - Focused Fund,INF247L01189,,2026-12-10
 122612,GROWTH Option,360 ONE Mutual Fund,Income/Debt Oriented Schemes - Dynamic Term Fund,INF579M01183,,2026-12-10
-122639,Growth,PPFAS Mutual Fund,Equity Scheme - Flexi Cap Fund,INF879O01027,,2026-12-09
-122640,Growth,PPFAS Mutual Fund,Equity Scheme - Flexi Cap Fund,INF879O01019,,2026-12-09
+122639,Growth,PPFAS Mutual Fund,Equity Scheme - Flexi Cap Fund,INF879O01027,,2026-12-10
+122640,Growth,PPFAS Mutual Fund,Equity Scheme - Flexi Cap Fund,INF879O01019,,2026-12-10
 122644,GROWTH,Aditya Birla Sun Life Mutual Fund,Income/Debt Oriented Schemes - Floating Interest Rates Fund,INF209K01MG9,,2026-12-10
 122646,GROWTH,Aditya Birla Sun Life Mutual Fund,Income/Debt Oriented Schemes - Floating Interest Rates Fund,INF209K01UX7,,2026-12-10
 122711,GROWTH Option,360 ONE Mutual Fund,Income/Debt Oriented Schemes - Dynamic Term Fund,INF579M01191,,2026-12-10
@@ -965,8 +965,8 @@ code,name,amc,category,plan,option,last_seen
 127040,,Motilal Oswal Mutual Fund,Equity Scheme - Mid Cap Fund,INF247L01437,INF247L01429,2026-12-10
 127042,,Motilal Oswal Mutual Fund,Equity Scheme - Mid Cap Fund,INF247L01445,,2026-12-10
 127044,,Motilal Oswal Mutual Fund,Equity Scheme - Mid Cap Fund,INF247L01460,INF247L01452,2026-12-10
-127071,Growth,HSBC Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF336L01HF0,,2026-12-09
-127073,Growth,HSBC Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF336L01HC7,,2026-12-09
+127071,Growth,HSBC Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF336L01HF0,,2026-12-10
+127073,Growth,HSBC Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF336L01HC7,,2026-12-10
 127849,Growth,Bank of India Mutual Fund,Hybrid Scheme - Dynamic Asset Allocation or Balanced Advantage,INF761K01BR9,,2026-12-10
 127850,Growth,Bank of India Mutual Fund,Hybrid Scheme - Dynamic Asset Allocation or Balanced Advantage,INF761K01BO6,,2026-12-10
 128006,Growth,Kotak Mahindra Mutual Fund,Debt Scheme - Medium Duration Fund,INF174K01VQ5,,2026-12-10
@@ -980,14 +980,14 @@ code,name,amc,category,plan,option,last_seen
 129046,Growth,Motilal Oswal Mutual Fund,Equity Scheme - Flexi Cap Fund,INF247L01502,,2026-12-10
 129048,Growth,Motilal Oswal Mutual Fund,Equity Scheme - Flexi Cap Fund,INF247L01478,,2026-12-10
 129052,Growth Option,HDFC Mutual Fund,Hybrid Scheme - Arbitrage Fund,INF179KA1KT6,,2026-12-10
-129065,Growth,HSBC Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF336L01IA9,,2026-12-09
+129065,Growth,HSBC Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF336L01IA9,,2026-12-10
 129187,Growth,Invesco Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF205K01B15,,2026-12-10
 129188,Growth,Invesco Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF205K01B49,,2026-12-10
-129191,Growth,HSBC Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF336L01IG6,,2026-12-09
-129193,Growth,HSBC Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF336L01IJ0,,2026-12-09
-129195,Growth,HSBC Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF336L01IM4,,2026-12-09
-129197,Growth,HSBC Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF336L01IP7,,2026-12-09
-129200,Growth,HSBC Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF336L01ID3,,2026-12-09
+129191,Growth,HSBC Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF336L01IG6,,2026-12-10
+129193,Growth,HSBC Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF336L01IJ0,,2026-12-10
+129195,Growth,HSBC Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF336L01IM4,,2026-12-10
+129197,Growth,HSBC Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF336L01IP7,,2026-12-10
+129200,Growth,HSBC Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF336L01ID3,,2026-12-10
 129212,GROWTH,Sundaram Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF903J01F92,,2026-12-10
 129213,GROWTH,Sundaram Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF903J01F68,,2026-12-10
 129310,Growth,ICICI Prudential Mutual Fund,Equity Schemes - Dividend Yield Fund,INF109KA1TX4,,2026-12-10
@@ -1001,8 +1001,8 @@ code,name,amc,category,plan,option,last_seen
 130208,,Edelweiss Mutual Fund,Hybrid Scheme - Arbitrage Fund,INF754K01EJ5,,2026-12-10
 130309,Growth Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Credit Risk Fund,INF846K01PO5,,2026-12-10
 130314,Growth Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Credit Risk Fund,INF846K01PJ5,,2026-12-10
-130492,Growth,DSP Mutual Fund,Other Scheme - FoF Domestic,INF740K01Z27,,2026-12-09
-130493,Growth,DSP Mutual Fund,Other Scheme - FoF Domestic,INF740K01Z50,,2026-12-09
+130492,Growth,DSP Mutual Fund,Other Scheme - FoF Domestic,INF740K01Z27,,2026-12-10
+130493,Growth,DSP Mutual Fund,Other Scheme - FoF Domestic,INF740K01Z50,,2026-12-10
 130496,Growth Option,HDFC Mutual Fund,Equity Schemes - Large & Mid Cap Fund,INF179KA1RT1,,2026-12-10
 130498,Growth Option,HDFC Mutual Fund,Equity Schemes - Large & Mid Cap Fund,INF179KA1RQ7,,2026-12-10
 130502,Growth Option,HDFC Mutual Fund,Equity Scheme - Small Cap Fund,INF179KA1RZ8,,2026-12-10
@@ -1027,21 +1027,21 @@ code,name,amc,category,plan,option,last_seen
 131580,GROWTH Option,360 ONE Mutual Fund,Equity Schemes - Focused Fund,INF579M01902,,2026-12-10
 131666,GROWTH,Aditya Birla Sun Life Mutual Fund,Hybrid Scheme - Dynamic Asset Allocation or Balanced Advantage,INF084M01AB8,,2026-12-10
 131670,GROWTH,Aditya Birla Sun Life Mutual Fund,Hybrid Scheme - Dynamic Asset Allocation or Balanced Advantage,INF084M01DJ5,,2026-12-10
-131864,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,INF084M01AE2,,2026-12-09
-131865,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,INF084M01DM9,,2026-12-09
-131896,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,INF084M01AH5,,2026-12-09
-131898,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,INF084M01DP2,,2026-12-09
+131864,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,INF084M01AE2,,2026-12-10
+131865,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,INF084M01DM9,,2026-12-10
+131896,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,INF084M01AH5,,2026-12-10
+131898,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,INF084M01DP2,,2026-12-10
 132005,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Overseas,INF084M01AZ7,,2026-12-09
 132009,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Overseas,INF084M01EH7,,2026-12-09
 132010,,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Overseas,INF084M01EI5,INF084M01EJ3,2026-12-09
 132138,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Overseas,INF084M01AT0,,2026-12-09
 132140,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Overseas,INF084M01EB0,,2026-12-09
-132174,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,INF084M01077,,2026-12-09
-132178,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,INF084M01044,,2026-12-09
-132180,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,INF084M01101,,2026-12-09
-132183,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,INF084M01EQ8,,2026-12-09
-132185,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,INF084M01ET2,,2026-12-09
-132186,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,INF084M01EW6,,2026-12-09
+132174,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,INF084M01077,,2026-12-10
+132178,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,INF084M01044,,2026-12-10
+132180,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,INF084M01101,,2026-12-10
+132183,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,INF084M01EQ8,,2026-12-10
+132185,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,INF084M01ET2,,2026-12-10
+132186,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,INF084M01EW6,,2026-12-10
 132756,Growth Option,Tata Mutual Fund,Equity Schemes - ELSS- Tax Saver Fund,INF277K01I86,,2026-12-10
 132757,Growth Option,Tata Mutual Fund,Equity Schemes - ELSS- Tax Saver Fund,INF277K01I52,,2026-12-10
 132987,Growth,Franklin Templeton Mutual Fund,Other Scheme - FoF Domestic,INF090I01LE4,,2026-12-09
@@ -1090,8 +1090,8 @@ code,name,amc,category,plan,option,last_seen
 134644,Growth,SBI Mutual Fund,Hybrid Scheme - Equity Savings,INF200KA1DA4,,2026-12-10
 134813,Growth,Mirae Asset Mutual Fund,Hybrid Schemes - Aggressive Hybrid Fund,INF769K01DH9,,2026-12-10
 134815,Growth,Mirae Asset Mutual Fund,Hybrid Schemes - Aggressive Hybrid Fund,INF769K01DE6,,2026-12-10
-134922,Growth Option,Nippon India Mutual Fund,Equity Schemes - Thematic Fund,INF204KA12G2,,2026-12-09
-134923,Growth Option,Nippon India Mutual Fund,Equity Schemes - Thematic Fund,INF204KA15G5,,2026-12-09
+134922,Growth Option,Nippon India Mutual Fund,Equity Schemes - Thematic Fund,INF204KA12G2,,2026-12-10
+134923,Growth Option,Nippon India Mutual Fund,Equity Schemes - Thematic Fund,INF204KA15G5,,2026-12-10
 135120,Growth Option,Axis Mutual Fund,Hybrid Schemes - Equity Savings Fund,INF846K01VJ3,,2026-12-10
 135122,Growth Option,Axis Mutual Fund,Hybrid Schemes - Equity Savings Fund,INF846K01VO3,,2026-12-10
 135341,Growth,Groww Mutual Fund,Equity Schemes - Value Fund,INF666M01BE4,,2026-12-10
@@ -1131,9 +1131,9 @@ code,name,amc,category,plan,option,last_seen
 138343,Regular Growth,PGIM India Mutual Fund,Income/Debt Oriented Schemes - Ultra Short Term Fund,INF223J01FK8,,2026-12-10
 138372,Regular Growth,PGIM India Mutual Fund,Hybrid Scheme - Equity Savings,INF223J01FB7,,2026-12-10
 138382,Regular Growth,PGIM India Mutual Fund,Hybrid Scheme - Aggressive Hybrid Fund,INF663L01HC4,,2026-12-10
-138453,Regular Growth,PGIM India Mutual Fund,Other Scheme - FoF Overseas,INF223J01AY0,,2026-12-09
+138453,Regular Growth,PGIM India Mutual Fund,Other Scheme - FoF Overseas,INF223J01AY0,,2026-12-10
 138470,Regular Growth,PGIM India Mutual Fund,Debt Scheme - Gilt Fund,INF223J01AQ6,,2026-12-10
-138523,Regular Growth,PGIM India Mutual Fund,Other Scheme - FoF Overseas,INF223J01AU8,,2026-12-09
+138523,Regular Growth,PGIM India Mutual Fund,Other Scheme - FoF Overseas,INF223J01AU8,,2026-12-10
 138875,,PGIM India Mutual Fund,Hybrid Scheme - Arbitrage Fund,INF223J013N7,,2026-12-10
 138876,,PGIM India Mutual Fund,Hybrid Scheme - Arbitrage Fund,INF223J019N4,,2026-12-10
 138877,,PGIM India Mutual Fund,Hybrid Scheme - Arbitrage Fund,INF223J019M6,INF223J014N5,2026-12-10
@@ -1279,8 +1279,8 @@ code,name,amc,category,plan,option,last_seen
 144646,Growth,DSP Mutual Fund,Debt Scheme - Corporate Bond Fund,INF740KA1KE8,,2026-12-10
 144754,Growth Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Ultra Short Term Fund,INF846K01F40,,2026-12-10
 144759,Growth Option,Axis Mutual Fund,Income/Debt Oriented Schemes - Ultra Short Term Fund,INF846K01G23,,2026-12-10
-144835,GROWTH,Sundaram Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF903JA1FA2,,2026-12-09
-144838,GROWTH,Sundaram Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF903JA1EX7,,2026-12-09
+144835,GROWTH,Sundaram Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF903JA1FA2,,2026-12-10
+144838,GROWTH,Sundaram Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF903JA1EX7,,2026-12-10
 144902,Growth,Shriram Mutual Fund,Equity Scheme - Flexi Cap Fund,INF680P01075,,2026-12-10
 144905,Growth,Shriram Mutual Fund,Equity Scheme - Flexi Cap Fund,INF680P01109,,2026-12-10
 145034,Growth Option,HDFC Mutual Fund,Debt Scheme - Ultra Short Duration Fund,INF179KB15Q6,,2026-12-10
@@ -1301,8 +1301,8 @@ code,name,amc,category,plan,option,last_seen
 145356,Growth,Mahindra Manulife Mutual Fund,Equity Schemes - Thematic Fund,INF174V01663,,2026-12-10
 145387,Growth Option,Baroda BNP Paribas Mutual Fund,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation,INF955L01HC4,,2026-12-10
 145396,Growth Option,Baroda BNP Paribas Mutual Fund,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation,INF955L01HF7,,2026-12-10
-145454,Growth,DSP Mutual Fund,Equity Schemes - Sectoral Fund,INF740KA1LG1,,2026-12-09
-145456,Growth,DSP Mutual Fund,Equity Schemes - Sectoral Fund,INF740KA1LD8,,2026-12-09
+145454,Growth,DSP Mutual Fund,Equity Schemes - Sectoral Fund,INF740KA1LG1,,2026-12-10
+145456,Growth,DSP Mutual Fund,Equity Schemes - Sectoral Fund,INF740KA1LD8,,2026-12-10
 145471,Growth Option,Union Mutual Fund,Equity Scheme - Value Fund,INF582M01EO6,,2026-12-10
 145473,Growth Option,Union Mutual Fund,Equity Scheme - Value Fund,INF582M01EK4,,2026-12-10
 145481,GROWTH,Aditya Birla Sun Life Mutual Fund,Debt Scheme - Overnight Fund,INF209KB1ZC3,,2026-12-10
@@ -1423,8 +1423,8 @@ code,name,amc,category,plan,option,last_seen
 147306,Growth,DSP Mutual Fund,Equity Schemes - Thematic Fund,INF740KA1NQ6,,2026-12-10
 147307,Growth Option,WhiteOak Capital Mutual Fund,Income/Debt Oriented Schemes - Ultra Short Term Fund,INF03VN01282,,2026-12-10
 147311,Growth Option,WhiteOak Capital Mutual Fund,Income/Debt Oriented Schemes - Ultra Short Term Fund,INF03VN01209,,2026-12-10
-147345,Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF109KC1D69,,2026-12-09
-147346,Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF109KC1D93,,2026-12-09
+147345,Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF109KC1D69,,2026-12-10
+147346,Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF109KC1D93,,2026-12-10
 147371,Growth Option,Quantum Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF082J01390,,2026-12-10
 147372,Growth Option,Quantum Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF082J01382,,2026-12-10
 147377,Growth Option,Baroda BNP Paribas Mutual Fund,Income/Debt Oriented Schemes - Money Market Fund,INF955L01ID0,,2026-12-10
@@ -1476,8 +1476,8 @@ code,name,amc,category,plan,option,last_seen
 147626,Growth,Motilal Oswal Mutual Fund,Other Scheme - Index Funds,INF247L01940,,2026-12-10
 147647,Growth,ICICI Prudential Mutual Fund,Other Scheme - FoF Domestic,INF109KC1F00,,2026-12-09
 147648,Growth,ICICI Prudential Mutual Fund,Other Scheme - FoF Domestic,INF109KC1F34,,2026-12-09
-147661,Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF109KC1F67,,2026-12-09
-147662,Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF109KC1F91,,2026-12-09
+147661,Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF109KC1F67,,2026-12-10
+147662,Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF109KC1F91,,2026-12-10
 147665,Growth Option,Axis Mutual Fund,Other Scheme - Index Funds,INF846K01S52,,2026-12-10
 147666,Growth Option,Axis Mutual Fund,Other Scheme - Index Funds,INF846K01S29,,2026-12-10
 147701,Growth,Motilal Oswal Mutual Fund,Equity Scheme - Large & Mid Cap Fund,INF247L01965,,2026-12-10
@@ -1539,8 +1539,8 @@ code,name,amc,category,plan,option,last_seen
 147951,Growth,Bank of India Mutual Fund,Debt Scheme - Overnight Fund,INF761K01EU7,,2026-12-10
 148033,Growth,ICICI Prudential Mutual Fund,Other Scheme - FoF Domestic,INF109KC1I15,,2026-12-09
 148035,Growth,ICICI Prudential Mutual Fund,Other Scheme - FoF Domestic,INF109KC1I49,,2026-12-09
-148050,Growth Option,Tata Mutual Fund,Hybrid Scheme - Multi Asset Allocation,INF277K012Z5,,2026-12-09
-148053,Growth Option,Tata Mutual Fund,Hybrid Scheme - Multi Asset Allocation,INF277K019Y3,,2026-12-09
+148050,Growth Option,Tata Mutual Fund,Hybrid Scheme - Multi Asset Allocation,INF277K012Z5,,2026-12-10
+148053,Growth Option,Tata Mutual Fund,Hybrid Scheme - Multi Asset Allocation,INF277K019Y3,,2026-12-10
 148063,Growth,Edelweiss Mutual Fund,Other Scheme - FoF Overseas,INF754K01LB7,,2026-12-09
 148064,Growth,Edelweiss Mutual Fund,Other Scheme - FoF Overseas,INF754K01LC5,,2026-12-09
 148071,Growth Option,Union Mutual Fund,Equity Scheme - Mid Cap Fund,INF582M01GM5,,2026-12-10
@@ -1548,8 +1548,8 @@ code,name,amc,category,plan,option,last_seen
 148159,Regular Growth,PGIM India Mutual Fund,Debt Scheme - Money Market Fund,INF663L01U24,,2026-12-10
 148351,Growth Option,ITI Mutual Fund,Equity Scheme - Large Cap Fund,INF00XX01770,,2026-12-10
 148353,Growth Option,ITI Mutual Fund,Equity Scheme - Large Cap Fund,INF00XX01804,,2026-12-10
-148381,GROWTH,Motilal Oswal Mutual Fund,Other Scheme - Index Funds,INF247L01AG2,,2026-12-09
-148382,GROWTH,Motilal Oswal Mutual Fund,Other Scheme - Index Funds,INF247L01AH0,,2026-12-09
+148381,GROWTH,Motilal Oswal Mutual Fund,Other Scheme - Index Funds,INF247L01AG2,,2026-12-10
+148382,GROWTH,Motilal Oswal Mutual Fund,Other Scheme - Index Funds,INF247L01AH0,,2026-12-10
 148400,Growth,Mirae Asset Mutual Fund,Hybrid Schemes - Arbitrage Fund,INF769K01FP7,,2026-12-10
 148401,Growth,Mirae Asset Mutual Fund,Hybrid Schemes - Arbitrage Fund,INF769K01FS1,,2026-12-10
 148404,Growth,Bank of India Mutual Fund,Equity Scheme - Flexi Cap Fund,INF761K01FF5,,2026-12-10
@@ -1560,8 +1560,8 @@ code,name,amc,category,plan,option,last_seen
 148419,Growth,Mirae Asset Mutual Fund,Income/Debt Oriented Schemes - Banking and PSU Debt Fund,INF769K01FY9,,2026-12-10
 148450,Growth,Edelweiss Mutual Fund,Other Scheme - FoF Domestic,INF754K01LO0,,2026-12-09
 148452,Growth,Edelweiss Mutual Fund,Other Scheme - FoF Domestic,INF754K01LL6,,2026-12-09
-148457,Growth Option,Nippon India Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,INF204KB19V4,,2026-12-09
-148459,Growth Option,Nippon India Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,INF204KB16V0,,2026-12-09
+148457,Growth Option,Nippon India Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,INF204KB19V4,,2026-12-10
+148459,Growth Option,Nippon India Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,INF204KB16V0,,2026-12-10
 148467,Growth,Mahindra Manulife Mutual Fund,Hybrid Schemes - Arbitrage Fund,INF174V01978,,2026-12-10
 148468,Growth,Mahindra Manulife Mutual Fund,Hybrid Schemes - Arbitrage Fund,INF174V01AA0,,2026-12-10
 148471,Growth Option,Baroda BNP Paribas Mutual Fund,Equity Scheme - Large & Mid Cap Fund,INF955L01JR8,,2026-12-10
@@ -1620,8 +1620,8 @@ code,name,amc,category,plan,option,last_seen
 148642,Growth Option,Nippon India Mutual Fund,Other Scheme - FoF Domestic,INF204KB16X6,,2026-12-10
 148645,Growth,Kotak Mahindra Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF174KA1FL8,,2026-12-09
 148646,Growth,Kotak Mahindra Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF174KA1FO2,,2026-12-09
-148651,Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF109KC1P24,,2026-12-09
-148653,Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF109KC1O90,,2026-12-09
+148651,Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF109KC1P24,,2026-12-10
+148653,Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF109KC1O90,,2026-12-10
 148657,Regular Growth,PGIM India Mutual Fund,Hybrid Scheme - Dynamic Asset Allocation or Balanced Advantage,INF663L01V72,,2026-12-10
 148661,Growth,Kotak Mahindra Mutual Fund,Other Scheme - FoF Overseas,INF174KA1FR5,,2026-12-09
 148662,Growth,Kotak Mahindra Mutual Fund,Other Scheme - FoF Overseas,INF174KA1FQ7,,2026-12-09
@@ -1651,8 +1651,8 @@ code,name,amc,category,plan,option,last_seen
 148733,Growth Option,ITI Mutual Fund,Equity Scheme - Mid Cap Fund,INF00XX01929,,2026-12-10
 148743,Growth,Kotak Mahindra Mutual Fund,Other Scheme - Index Funds,INF174KA1FX3,,2026-12-10
 148745,Growth,Kotak Mahindra Mutual Fund,Other Scheme - Index Funds,INF174KA1GA9,,2026-12-10
-148747,,Motilal Oswal Mutual Fund,Other Scheme - FoF Domestic,INF247L01AL2,,2026-12-09
-148748,,Motilal Oswal Mutual Fund,Other Scheme - FoF Domestic,INF247L01AM0,,2026-12-09
+148747,,Motilal Oswal Mutual Fund,Other Scheme - FoF Domestic,INF247L01AL2,,2026-12-10
+148748,,Motilal Oswal Mutual Fund,Other Scheme - FoF Domestic,INF247L01AM0,,2026-12-10
 148749,Motilal Oswal Asset Allocation FOF- C- Regular Growth,Motilal Oswal Mutual Fund,Other Scheme - FoF Domestic,Regular Plan,Growth,2026-11-13
 148751,Growth,Invesco Mutual Fund,Equity Schemes - Thematic Fund,INF205KA1338,,2026-12-10
 148753,Growth,Invesco Mutual Fund,Equity Schemes - Thematic Fund,INF205KA1304,,2026-12-10
@@ -1682,10 +1682,10 @@ code,name,amc,category,plan,option,last_seen
 148913,Growth Option,ITI Mutual Fund,Income/Debt Oriented Schemes - Ultra Short Term Fund,INF00XX01AE2,,2026-12-10
 148918,GROWTH,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Multi Cap Fund,INF209KB1Y23,,2026-12-10
 148921,GROWTH,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Multi Cap Fund,INF209KB1Y49,,2026-12-10
-148923,Growth Option,quant Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF966L01AH5,,2026-12-09
-148925,Growth Option,quant Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF966L01AK9,,2026-12-09
-148928,Growth,Mirae Asset Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF769K01HH0,,2026-12-09
-148929,Growth,Mirae Asset Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF769K01HG2,,2026-12-09
+148923,Growth Option,quant Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF966L01AH5,,2026-12-10
+148925,Growth Option,quant Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF966L01AK9,,2026-12-10
+148928,Growth,Mirae Asset Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF769K01HH0,,2026-12-10
+148929,Growth,Mirae Asset Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF769K01HG2,,2026-12-10
 148943,Growth,SBI Mutual Fund,Other Scheme - Index Funds,INF200KA1V76,,2026-12-10
 148945,Growth,SBI Mutual Fund,Other Scheme - Index Funds,INF200KA1W00,,2026-12-10
 148947,Growth Option,Tata Mutual Fund,Equity Scheme - Dividend Yield Fund,INF277K015Z8,,2026-12-10
@@ -1731,8 +1731,8 @@ code,name,amc,category,plan,option,last_seen
 149090,Growth,UTI Mutual Fund,Equity Schemes - Focused Fund,INF789F1AUY5,,2026-12-10
 149091,Growth,UTI Mutual Fund,Equity Schemes - Focused Fund,INF789F1AVA3,,2026-12-10
 149094,Growth Option,Nippon India Mutual Fund,Equity Scheme - Flexi Cap Fund,INF204KC1121,,2026-12-10
-149098,Growth,Bandhan Mutual Fund,Other Scheme - FoF Overseas,INF194KB1CF2,,2026-12-09
-149100,Growth,Bandhan Mutual Fund,Other Scheme - FoF Overseas,INF194KB1CC9,,2026-12-09
+149098,Growth,Bandhan Mutual Fund,Other Scheme - FoF Overseas,INF194KB1CF2,,2026-12-10
+149100,Growth,Bandhan Mutual Fund,Other Scheme - FoF Overseas,INF194KB1CC9,,2026-12-10
 149101,Growth,Mahindra Manulife Mutual Fund,Equity Schemes - Flexi Cap Fund,INF174V01AP8,,2026-12-10
 149104,Growth,Mahindra Manulife Mutual Fund,Equity Schemes - Flexi Cap Fund,INF174V01AS2,,2026-12-10
 149106,Growth Option,HDFC Mutual Fund,Other Scheme - Index Funds,INF179KC1BN6,,2026-12-10
@@ -1749,8 +1749,8 @@ code,name,amc,category,plan,option,last_seen
 149158,Growth,ICICI Prudential Mutual Fund,Other Scheme - FoF Domestic,INF109KC1R89,,2026-12-10
 149166,Growth Option,Axis Mutual Fund,Equity Schemes - Value Fund,INF846K010C0,,2026-12-10
 149167,Growth Option,Axis Mutual Fund,Equity Schemes - Value Fund,INF846K013C4,,2026-12-10
-149170,Growth,Mirae Asset Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF769K01HR9,,2026-12-09
-149171,Growth,Mirae Asset Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF769K01HQ1,,2026-12-09
+149170,Growth,Mirae Asset Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF769K01HR9,,2026-12-10
+149171,Growth,Mirae Asset Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF769K01HQ1,,2026-12-10
 149180,,HDFC Mutual Fund,Other Scheme - FoF Overseas,INF179KC1BO4,,2026-12-09
 149181,,HDFC Mutual Fund,Other Scheme - FoF Overseas,INF179KC1BP1,,2026-12-09
 149182,Growth,Kotak Mahindra Mutual Fund,Equity Schemes - Multi Cap Fund,INF174KA1HS9,,2026-12-10
@@ -1779,11 +1779,11 @@ code,name,amc,category,plan,option,last_seen
 149283,Growth,ICICI Prudential Mutual Fund,Other Scheme - Index Funds,INF109KC1V18,,2026-12-10
 149287,Growth Option,HDFC Mutual Fund,Other Scheme - Index Funds,INF179KC1BR7,,2026-12-10
 149288,Growth Option,HDFC Mutual Fund,Other Scheme - Index Funds,INF179KC1BQ9,,2026-12-10
-149290,GROWTH,Aditya Birla Sun Life Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF209KB15C1,,2026-12-09
-149291,GROWTH,Aditya Birla Sun Life Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF209KB18C5,,2026-12-09
-149295,GROWTH,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF209KB14D2,,2026-12-09
-149296,GROWTH,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF209KB12D6,,2026-12-09
-149299,Regular Growth,PGIM India Mutual Fund,Other Scheme - FoF Overseas,INF663L01W97,,2026-12-09
+149290,GROWTH,Aditya Birla Sun Life Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF209KB15C1,,2026-12-10
+149291,GROWTH,Aditya Birla Sun Life Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF209KB18C5,,2026-12-10
+149295,GROWTH,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF209KB14D2,,2026-12-10
+149296,GROWTH,Aditya Birla Sun Life Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF209KB12D6,,2026-12-10
+149299,Regular Growth,PGIM India Mutual Fund,Other Scheme - FoF Overseas,INF663L01W97,,2026-12-10
 149303,Growth,Bandhan Mutual Fund,Equity Scheme - Multi Cap Fund,INF194KB1CL0,,2026-12-10
 149305,Growth,Bandhan Mutual Fund,Equity Scheme - Multi Cap Fund,INF194KB1CI6,,2026-12-10
 149310,,DSP Mutual Fund,Debt Scheme - Overnight Fund,,,2026-12-10
@@ -1798,8 +1798,8 @@ code,name,amc,category,plan,option,last_seen
 149329,Growth Option,Nippon India Mutual Fund,Equity Schemes - Thematic Fund,INF204KC1303,,2026-12-10
 149331,Growth,ICICI Prudential Mutual Fund,Other Scheme - FoF Domestic,INF109KC1V91,,2026-12-10
 149334,Growth,ICICI Prudential Mutual Fund,Other Scheme - FoF Domestic,INF109KC1V67,,2026-12-10
-149335,Growth Option,quant Mutual Fund,Equity Scheme - Value Fund,INF966L01AN3,,2026-12-09
-149337,Growth Option,quant Mutual Fund,Equity Scheme - Value Fund,INF966L01AQ6,,2026-12-09
+149335,Growth Option,quant Mutual Fund,Equity Scheme - Value Fund,INF966L01AN3,,2026-12-10
+149337,Growth Option,quant Mutual Fund,Equity Scheme - Value Fund,INF966L01AQ6,,2026-12-10
 149341,Growth,Edelweiss Mutual Fund,Other Scheme - Index Funds,INF754K01NN8,,2026-12-10
 149343,Growth,Edelweiss Mutual Fund,Other Scheme - Index Funds,INF754K01NR9,,2026-12-10
 149351,Growth Option,Tata Mutual Fund,Debt Scheme - Corporate Bond Fund,INF277KA1299,,2026-12-10
@@ -1960,8 +1960,8 @@ code,name,amc,category,plan,option,last_seen
 150264,Growth Option,Baroda BNP Paribas Mutual Fund,Equity Scheme - Focused Fund,INF251K01PN0,,2026-12-10
 150266,Growth Option,Baroda BNP Paribas Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF251K01PT7,,2026-12-10
 150268,Growth Option,Baroda BNP Paribas Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF251K01PQ3,,2026-12-10
-150284,Growth Option,Baroda BNP Paribas Mutual Fund,Other Scheme - FoF Overseas,INF251K01QQ1,,2026-12-09
-150285,Growth Option,Baroda BNP Paribas Mutual Fund,Other Scheme - FoF Overseas,INF251K01QT5,,2026-12-09
+150284,Growth Option,Baroda BNP Paribas Mutual Fund,Other Scheme - FoF Overseas,INF251K01QQ1,,2026-12-10
+150285,Growth Option,Baroda BNP Paribas Mutual Fund,Other Scheme - FoF Overseas,INF251K01QT5,,2026-12-10
 150308,Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF109KC17B9,,2026-12-10
 150310,Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF109KC10C2,,2026-12-10
 150312,Growth,UTI Mutual Fund,Index Funds - Equity Funds,INF789F1AVG0,,2026-12-10
@@ -2043,10 +2043,10 @@ code,name,amc,category,plan,option,last_seen
 150589,Growth Option,WhiteOak Capital Mutual Fund,Equity Schemes - ELSS- Tax Saver Fund,INF03VN01647,,2026-12-10
 150591,Growth,Bandhan Mutual Fund,Other Scheme - Index Funds,INF194KB1DP9,,2026-12-10
 150592,Growth,Bandhan Mutual Fund,Other Scheme - Index Funds,INF194KB1DS3,,2026-12-10
-150594,Growth,Mirae Asset Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF769K01IP1,,2026-12-09
-150595,Growth,Mirae Asset Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF769K01IQ9,,2026-12-09
-150596,Growth,Mirae Asset Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF769K01IR7,,2026-12-09
-150597,Growth,Mirae Asset Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF769K01IS5,,2026-12-09
+150594,Growth,Mirae Asset Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF769K01IP1,,2026-12-10
+150595,Growth,Mirae Asset Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF769K01IQ9,,2026-12-10
+150596,Growth,Mirae Asset Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF769K01IR7,,2026-12-10
+150597,Growth,Mirae Asset Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF769K01IS5,,2026-12-10
 150615,Growth Option,Axis Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF846K015J4,,2026-12-10
 150617,Growth Option,Axis Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF846K018J8,,2026-12-10
 150624,Growth,Kotak Mahindra Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF174KA1JN6,,2026-12-10
@@ -2072,8 +2072,8 @@ code,name,amc,category,plan,option,last_seen
 150683,Growth,SBI Mutual Fund,Other Scheme - Index Funds,INF200KA19P6,,2026-12-10
 150684,Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF109KC19J8,,2026-12-10
 150685,Growth,ICICI Prudential Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF109KC12K1,,2026-12-10
-150688,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,INF209KB15M0,,2026-12-09
-150690,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,INF209KB12M7,,2026-12-09
+150688,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,INF209KB15M0,,2026-12-10
+150690,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Domestic,INF209KB12M7,,2026-12-10
 150702,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - Index Funds,INF209KB14N1,,2026-12-10
 150703,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - Index Funds,INF209KB12N5,,2026-12-10
 150706,Growth,SBI Mutual Fund,Other Scheme - Index Funds,INF200KA18Q6,,2026-12-10
@@ -2281,8 +2281,8 @@ code,name,amc,category,plan,option,last_seen
 151496,Growth Option,HDFC Mutual Fund,Other Scheme - Index Funds,INF179KC1FR8,,2026-12-10
 151523,Growth,UTI Mutual Fund,Income/Debt Oriented Schemes - Long Term Fund,INF789F1AYB5,,2026-12-10
 151527,Growth,UTI Mutual Fund,Income/Debt Oriented Schemes - Long Term Fund,INF789F1AXS1,,2026-12-10
-151546,Growth,Bandhan Mutual Fund,Other Scheme - FoF Overseas,INF194KB1FT6,,2026-12-09
-151548,Growth,Bandhan Mutual Fund,Other Scheme - FoF Overseas,INF194KB1FV2,,2026-12-09
+151546,Growth,Bandhan Mutual Fund,Other Scheme - FoF Overseas,INF194KB1FT6,,2026-12-10
+151548,Growth,Bandhan Mutual Fund,Other Scheme - FoF Overseas,INF194KB1FV2,,2026-12-10
 151560,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - Index Funds,INF209KB14T8,,2026-12-10
 151562,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - Index Funds,INF209KB16T3,,2026-12-10
 151570,Growth Option,HDFC Mutual Fund,Other Scheme - Index Funds,INF179KC1GA2,,2026-12-10
@@ -2317,8 +2317,8 @@ code,name,amc,category,plan,option,last_seen
 151732,Growth,UTI Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF789F1AYM2,,2026-12-10
 151738,Growth,UTI Mutual Fund,Index Funds - Equity Funds,INF789F1AYO8,,2026-12-10
 151739,Growth,UTI Mutual Fund,Index Funds - Equity Funds,INF789F1AYN0,,2026-12-10
-151745,Growth Option,WhiteOak Capital Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,INF03VN01761,,2026-12-09
-151746,Growth Option,WhiteOak Capital Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,INF03VN01779,,2026-12-09
+151745,Growth Option,WhiteOak Capital Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,INF03VN01761,,2026-12-10
+151746,Growth Option,WhiteOak Capital Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,INF03VN01779,,2026-12-10
 151747,Growth Option,Baroda BNP Paribas Mutual Fund,Equity Scheme - Value Fund,INF251K01SA1,,2026-12-10
 151750,Growth Option,HDFC Mutual Fund,Equity Schemes - Thematic Fund,INF179KC1GI5,,2026-12-10
 151751,Growth Option,HDFC Mutual Fund,Equity Schemes - Thematic Fund,INF179KC1GL9,,2026-12-10
@@ -2409,8 +2409,8 @@ code,name,amc,category,plan,option,last_seen
 152046,Growth,Mahindra Manulife Mutual Fund,Equity Schemes - Thematic Fund,INF174V01BN1,,2026-12-10
 152051,Growth,Shriram Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,INF680P01406,,2026-12-10
 152052,Growth,Shriram Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,INF680P01414,,2026-12-10
-152053,Growth,DSP Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,INF740KA1TB5,,2026-12-09
-152056,Growth,DSP Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,INF740KA1TE9,,2026-12-09
+152053,Growth,DSP Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,INF740KA1TB5,,2026-12-10
+152056,Growth,DSP Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,INF740KA1TE9,,2026-12-10
 152058,Growth Option,HDFC Mutual Fund,Equity Schemes - Thematic Fund,INF179KC1HF9,,2026-12-10
 152059,Growth Option,HDFC Mutual Fund,Equity Schemes - Thematic Fund,INF179KC1HI3,,2026-12-10
 152061,GROWTH,Navi Mutual Fund,Index Funds - Equity Funds,INF959L01HJ1,,2026-12-10
@@ -2429,8 +2429,8 @@ code,name,amc,category,plan,option,last_seen
 152084,Growth Option,HDFC Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF179KC1HL7,,2026-12-10
 152086,Growth,UTI Mutual Fund,Equity Schemes - Thematic Fund,INF789F1AYY7,,2026-12-10
 152087,Growth,UTI Mutual Fund,Equity Schemes - Thematic Fund,INF789F1AZA4,,2026-12-10
-152090,Growth,Motilal Oswal Mutual Fund,Other Scheme - FoF Overseas,INF247L01BT3,,2026-12-09
-152091,Growth,Motilal Oswal Mutual Fund,Other Scheme - FoF Overseas,INF247L01BS5,,2026-12-09
+152090,Growth,Motilal Oswal Mutual Fund,Other Scheme - FoF Overseas,INF247L01BT3,,2026-12-10
+152091,Growth,Motilal Oswal Mutual Fund,Other Scheme - FoF Overseas,INF247L01BS5,,2026-12-10
 152092,Growth,Groww Mutual Fund,Index Funds - Equity Funds,INF666M01HM4,,2026-12-10
 152094,Growth,Edelweiss Mutual Fund,Equity Scheme - Multi Cap Fund,INF754K01SD8,,2026-12-10
 152095,Growth,Edelweiss Mutual Fund,Equity Scheme - Multi Cap Fund,INF754K01RW0,,2026-12-10
@@ -2449,10 +2449,10 @@ code,name,amc,category,plan,option,last_seen
 152133,Growth Option,WhiteOak Capital Mutual Fund,Hybrid Schemes - Balanced Hybrid Fund,INF03VN01811,,2026-12-10
 152135,Growth,Helios Mutual Fund,Equity Schemes - Flexi Cap Fund,INF0R8701046,,2026-12-10
 152136,Growth,Helios Mutual Fund,Equity Schemes - Flexi Cap Fund,INF0R8701012,,2026-12-10
-152140,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Overseas,INF209KB16W7,,2026-12-09
-152142,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Overseas,INF209KB13W4,,2026-12-09
-152147,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Overseas,INF209KB19W1,,2026-12-09
-152150,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Overseas,INF209KB12X4,,2026-12-09
+152140,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Overseas,INF209KB16W7,,2026-12-10
+152142,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Overseas,INF209KB13W4,,2026-12-10
+152147,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Overseas,INF209KB19W1,,2026-12-10
+152150,GROWTH,Aditya Birla Sun Life Mutual Fund,Other Scheme - FoF Overseas,INF209KB12X4,,2026-12-10
 152152,Growth,Helios Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF0R8701079,,2026-12-10
 152153,Growth,Helios Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF0R8701095,,2026-12-10
 152156,Growth Option,Zerodha CASE Mutual Fund,Index Funds - Equity Funds,INF0R8F01018,,2026-12-10
@@ -2469,8 +2469,8 @@ code,name,amc,category,plan,option,last_seen
 152183,Growth,DSP Mutual Fund,Other Scheme - FoF Domestic,INF740KA1TK6,,2026-12-10
 152187,Growth,Samco Mutual Fund,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation,INF0K1H01099,,2026-12-10
 152188,Growth,Samco Mutual Fund,Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation,INF0K1H01131,,2026-12-10
-152189,Growth Option,quant Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF966L01CZ3,,2026-12-09
-152190,Growth Option,quant Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF966L01CW0,,2026-12-09
+152189,Growth Option,quant Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF966L01CZ3,,2026-12-10
+152190,Growth Option,quant Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF966L01CW0,,2026-12-10
 152194,Growth,Bajaj Finserv Mutual Fund,Hybrid Scheme - Dynamic Asset Allocation or Balanced Advantage,INF0QA701656,,2026-12-10
 152196,Growth,Bajaj Finserv Mutual Fund,Hybrid Scheme - Dynamic Asset Allocation or Balanced Advantage,INF0QA701680,,2026-12-10
 152202,Growth Option,Axis Mutual Fund,Equity Schemes - Thematic Fund,INF846K016S3,,2026-12-10
@@ -2511,8 +2511,8 @@ code,name,amc,category,plan,option,last_seen
 152314,GROWTH,Sundaram Mutual Fund,Hybrid Scheme - Multi Asset Allocation,INF903JA1LK9,,2026-12-10
 152321,Growth Option,WhiteOak Capital Mutual Fund,Equity Schemes - Sectoral Fund,INF03VN01860,,2026-12-10
 152322,Growth Option,WhiteOak Capital Mutual Fund,Equity Schemes - Sectoral Fund,INF03VN01852,,2026-12-10
-152324,Growth,Bandhan Mutual Fund,Hybrid Scheme - Multi Asset Allocation,INF194KB1HM7,,2026-12-09
-152326,Growth,Bandhan Mutual Fund,Hybrid Scheme - Multi Asset Allocation,INF194KB1HJ3,,2026-12-09
+152324,Growth,Bandhan Mutual Fund,Hybrid Scheme - Multi Asset Allocation,INF194KB1HM7,,2026-12-10
+152326,Growth,Bandhan Mutual Fund,Hybrid Scheme - Multi Asset Allocation,INF194KB1HJ3,,2026-12-10
 152329,Growth Option,Baroda BNP Paribas Mutual Fund,Other Scheme - Index Funds,INF251K01SY1,,2026-12-10
 152331,Growth Option,Baroda BNP Paribas Mutual Fund,Other Scheme - Index Funds,INF251K01SV7,,2026-12-10
 152336,Growth Option,quant Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF966L01DN7,,2026-12-10
@@ -2583,8 +2583,8 @@ code,name,amc,category,plan,option,last_seen
 152520,Growth,Bandhan Mutual Fund,Income/Debt Oriented Schemes - Long Term Fund,INF194KB1HY2,,2026-12-10
 152521,Growth Option,HDFC Mutual Fund,Other Scheme - Index Funds,INF179KC1IE0,,2026-12-10
 152522,Growth Option,HDFC Mutual Fund,Other Scheme - Index Funds,INF179KC1ID2,,2026-12-10
-152527,Growth,DSP Mutual Fund,Other Scheme - FoF Overseas,INF740KA1UG2,,2026-12-09
-152528,Growth,DSP Mutual Fund,Other Scheme - FoF Overseas,INF740KA1UJ6,,2026-12-09
+152527,Growth,DSP Mutual Fund,Other Scheme - FoF Overseas,INF740KA1UG2,,2026-12-10
+152528,Growth,DSP Mutual Fund,Other Scheme - FoF Overseas,INF740KA1UJ6,,2026-12-10
 152535,Growth,Navi Mutual Fund,Other Scheme - Index Funds,INF959L01HM5,,2026-12-10
 152536,Growth,Navi Mutual Fund,Other Scheme - Index Funds,INF959L01HL7,,2026-12-10
 152538,Regular Growth,PGIM India Mutual Fund,Solution Oriented Scheme - Retirement Fund,INF663L01Y46,,2026-12-10
@@ -2847,8 +2847,8 @@ code,name,amc,category,plan,option,last_seen
 153089,Growth,UTI Mutual Fund,Index Funds - Equity Funds,INF789F1AZO5,,2026-12-10
 153090,Growth,Samco Mutual Fund,Hybrid Schemes - Arbitrage Fund,INF0K1H01214,,2026-12-10
 153091,Growth,Samco Mutual Fund,Hybrid Schemes - Arbitrage Fund,INF0K1H01222,,2026-12-10
-153092,Growth,Samco Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,INF0K1H01230,,2026-12-09
-153093,Growth,Samco Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,INF0K1H01248,,2026-12-09
+153092,Growth,Samco Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,INF0K1H01230,,2026-12-10
+153093,Growth,Samco Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,INF0K1H01248,,2026-12-10
 153094,Growth Option,Quantum Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF082J01473,,2026-12-10
 153095,Growth Option,Quantum Mutual Fund,Equity Scheme - Sectoral/ Thematic,INF082J01481,,2026-12-10
 153096,Growth Option,HDFC Mutual Fund,Other Scheme - Index Funds,INF179KC1JA6,,2026-12-10
@@ -3181,8 +3181,8 @@ code,name,amc,category,plan,option,last_seen
 153809,Growth Option,Nippon India Mutual Fund,Other Scheme - Index Funds,INF204KC1GI4,,2026-12-10
 153812,Growth,Mirae Asset Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF769K01PM3,,2026-12-10
 153814,Growth,Mirae Asset Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF769K01PP6,,2026-12-10
-153816,Growth,Mirae Asset Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF769K01PH3,,2026-12-09
-153818,Growth,Mirae Asset Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF769K01PE0,,2026-12-09
+153816,Growth,Mirae Asset Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF769K01PH3,,2026-12-10
+153818,Growth,Mirae Asset Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF769K01PE0,,2026-12-10
 153821,Growth,Groww Mutual Fund,Hybrid Schemes - Multi Asset Allocation Fund,INF666M01MA9,,2026-12-10
 153822,Growth Option,Union Mutual Fund,Other Scheme - FoF Domestic,INF582M01LV6,,2026-12-10
 153824,Growth Option,Union Mutual Fund,Other Scheme - FoF Domestic,INF582M01LZ7,,2026-12-10
@@ -3307,8 +3307,8 @@ code,name,amc,category,plan,option,last_seen
 154115,Growth,Samco Mutual Fund,Equity Schemes - Mid Cap Fund,INF0K1H01321,,2026-12-10
 154120,Growth,Mahindra Manulife Mutual Fund,Equity Schemes - Thematic Fund,INF174V01CX8,,2026-12-10
 154121,Growth,Mahindra Manulife Mutual Fund,Equity Schemes - Thematic Fund,INF174V01DA4,,2026-12-10
-154123,GROWTH,Sundaram Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF903JA1LZ7,,2026-12-09
-154127,GROWTH,Sundaram Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF903JA1MC4,,2026-12-09
+154123,GROWTH,Sundaram Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF903JA1LZ7,,2026-12-10
+154127,GROWTH,Sundaram Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF903JA1MC4,,2026-12-10
 154129,Growth,Bandhan Mutual Fund,Other Scheme - FoF Domestic,INF194KB1KL3,,2026-12-10
 154130,Growth,Bandhan Mutual Fund,Other Scheme - FoF Domestic,INF194KB1KK5,,2026-12-10
 154131,Growth,The Wealth Company Mutual Fund,Other Scheme - FoF Domestic,INF2F0001412,,2026-12-10
@@ -3362,8 +3362,8 @@ code,name,amc,category,plan,option,last_seen
 154218,Growth,Mirae Asset Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF769K01QJ7,,2026-12-10
 154223,Growth,Groww Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF666M01OA5,,2026-12-10
 154226,Regular Growth,Old Bridge Mutual Fund,Equity Scheme - Flexi Cap Fund,INF0S5R01166,,2026-12-10
-154231,Growth,Capitalmind Mutual Fund,Hybrid Scheme - Multi Asset Allocation,INF226401083,,2026-12-09
-154232,Growth,Capitalmind Mutual Fund,Hybrid Scheme - Multi Asset Allocation,INF226401059,,2026-12-09
+154231,Growth,Capitalmind Mutual Fund,Hybrid Scheme - Multi Asset Allocation,INF226401083,,2026-12-10
+154232,Growth,Capitalmind Mutual Fund,Hybrid Scheme - Multi Asset Allocation,INF226401059,,2026-12-10
 154233,Growth,Capitalmind Mutual Fund,Hybrid Scheme - Arbitrage Fund,INF226401141,,2026-12-10
 154236,Growth,Capitalmind Mutual Fund,Hybrid Scheme - Arbitrage Fund,INF226401117,,2026-12-10
 154238,,Motilal Oswal Mutual Fund,Other Scheme - FoF Domestic,INF247L01GU0,,2026-12-10
@@ -3392,8 +3392,8 @@ code,name,amc,category,plan,option,last_seen
 154284,Growth,Groww Mutual Fund,Index Funds - Equity Funds,INF666M01OK4,,2026-12-10
 154286,Growth,Kotak Mahindra Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF174KA1ZL6,,2026-12-09
 154287,Growth,Kotak Mahindra Mutual Fund,Overseas Fund of Funds - Fund of Funds investing overseas,INF174KA1ZI2,,2026-12-09
-154295,Growth,HSBC Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF336L01SB6,,2026-12-09
-154298,Growth,HSBC Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF336L01RY0,,2026-12-09
+154295,Growth,HSBC Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF336L01SB6,,2026-12-10
+154298,Growth,HSBC Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF336L01RY0,,2026-12-10
 154301,Growth,Choice Mutual Fund,Index Funds - Equity Funds,INF2KCX01020,,2026-12-10
 154302,Growth,Choice Mutual Fund,Index Funds - Equity Funds,INF2KCX01038,,2026-12-10
 154303,Growth,Choice Mutual Fund,Index Funds - Equity Funds,INF2KCX01053,,2026-12-10
@@ -3580,8 +3580,8 @@ code,name,amc,category,plan,option,last_seen
 154737,GROWTH,Lakshya Mutual Fund,Income/Debt Oriented Schemes - Overnight Fund,INF2ZPR01022,,2026-12-10
 154738,Growth,Axis Mutual Fund,Index Funds - Equity Funds,INF846KA1614,,2026-12-10
 154739,Growth,Axis Mutual Fund,Index Funds - Equity Funds,INF846KA1606,,2026-12-10
-154740,Growth,ICICI Prudential Mutual Fund,Equity Schemes - Contra Fund,INF109K1A682,,2026-12-09
-154741,Growth,ICICI Prudential Mutual Fund,Equity Schemes - Contra Fund,INF109K1A658,,2026-12-09
+154740,Growth,ICICI Prudential Mutual Fund,Equity Schemes - Contra Fund,INF109K1A682,,2026-12-10
+154741,Growth,ICICI Prudential Mutual Fund,Equity Schemes - Contra Fund,INF109K1A658,,2026-12-10
 154744,Growth Option,Tata Mutual Fund,Index Funds - Debt Funds,INF277KA1EY0,,2026-12-10
 154747,Growth Option,Tata Mutual Fund,Index Funds - Debt Funds,INF277KA1FB5,,2026-12-10
 154752,Growth Option,HDFC Mutual Fund,Index Funds - Equity Funds,INF179KC1KU2,,2026-12-10
@@ -3592,8 +3592,8 @@ code,name,amc,category,plan,option,last_seen
 154760,Growth,SBI Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF200KB1CG2,,2026-12-10
 154762,Growth,Motilal Oswal Mutual Fund,Index Funds - Equity Funds,INF247L01HO1,,2026-12-10
 154763,Growth,Motilal Oswal Mutual Fund,Index Funds - Equity Funds,INF247L01HP8,,2026-12-10
-154769,Growth,WhiteOak Capital Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF03VN01AO0,,2026-12-09
-154770,Growth,WhiteOak Capital Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF03VN01AN2,,2026-12-09
+154769,Growth,WhiteOak Capital Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF03VN01AO0,,2026-12-10
+154770,Growth,WhiteOak Capital Mutual Fund,Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic),INF03VN01AN2,,2026-12-10
 154771,Growth Option,Aditya Birla Sun Life Mutual Fund,Index Funds - Equity Funds,INF209KC1753,,2026-12-10
 154772,Growth Option,Aditya Birla Sun Life Mutual Fund,Index Funds - Equity Funds,INF209KC1761,,2026-12-10
 154775,Growth,Mirae Asset Mutual Fund,Life Cycle Funds - Life Cycle Fund with Maturity of 30 Years,INF769K01RU2,,2026-12-10
