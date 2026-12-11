@@ -5,10 +5,16 @@ on:
     - cron: "20 18 * * *"   # 23:50 IST — after AMFI's 11 pm NAV deadline
     - cron: "40 1 * * *"    # 07:10 IST — picks up late NAVs (overseas FoFs etc.)
     - cron: "10 8 * * *"    # 13:40 IST — safety net if the earlier runs were skipped
-  workflow_dispatch: {}      # "Run workflow" button on the Actions tab
+  workflow_dispatch:         # "Run workflow" button on the Actions tab
+    inputs:
+      test_alert:
+        description: "Fail on purpose to test the failure alert (no data is changed)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
+  issues: write
   pages: write
   id-token: write
 
@@ -33,8 +39,14 @@ jobs:
 
       - run: pip install -r requirements.txt
 
+      - name: Test the failure alert
+        if: inputs.test_alert
+        run: |
+          echo "::error::Test failure (test_alert was ticked). No data was changed."
+          exit 1
+
       - name: Fetch new NAVs and recompute
-        run: python scripts/update.py
+        run: python scripts/update.py 2>&1 | tee update.log; exit ${PIPESTATUS[0]}
 
       - name: Save the NAV store
         run: |
@@ -61,3 +73,18 @@ jobs:
       - id: deploy_retry
         if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v5
+
+      # Any failure (data guard, AMFI down, publish error) opens or updates one issue that
+      # @mentions the owner, so an alert arrives even if Actions email notifications are off.
+      - name: Raise an alert issue
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          title="⚠ NAV update failed"
+          detail=$(grep -E "✗|STOPPED|error|Error|failed" update.log 2>/dev/null | tail -15)
+          body=$(printf '@%s the daily NAV update failed on %s IST. Yesterday'"'"'s data stays live; nothing bad was published.\n\nRun: %s\n\n```\n%s\n```' \
+            "${{ github.repository_owner }}" "$(TZ=Asia/Kolkata date '+%d %b %Y %H:%M')" "$RUN_URL" "${detail:-see the run log}")
+          num=$(gh issue list --state open --search "in:title NAV update failed" --json number --jq '.[0].number')
+          if [ -n "$num" ]; then gh issue comment "$num" --body "$body"; else gh issue create --title "$title" --body "$body"; fi
