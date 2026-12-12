@@ -1,10 +1,10 @@
 {
   "seeded_at": "2026-11-11T13:59:41+05:30",
   "latest_nav_date": "2026-12-13",
-  "schemes": 1795,
+  "schemes": 1797,
   "history_source": "mfapi.in full history + AMFI history report",
-  "updated_at": "2026-12-12T01:14:11+05:30",
+  "updated_at": "2026-12-12T08:39:01+05:30",
   "source": "amfi-history+amfi-latest",
-  "rows_fetched": 8962,
+  "rows_fetched": 8824,
   "unclassified_new_codes": 365
 }
