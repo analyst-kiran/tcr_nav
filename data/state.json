@@ -3,8 +3,8 @@
   "latest_nav_date": "2026-12-14",
   "schemes": 1797,
   "history_source": "mfapi.in full history + AMFI history report",
-  "updated_at": "2026-12-14T21:49:44+05:30",
+  "updated_at": "2026-12-15T10:29:40+05:30",
   "source": "amfi-history+amfi-latest",
-  "rows_fetched": 9119,
+  "rows_fetched": 9106,
   "unclassified_new_codes": 365
 }
