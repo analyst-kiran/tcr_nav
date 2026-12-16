@@ -41,6 +41,15 @@ def patch(html: str, user: str) -> str:
       html = html.replace(old_r, "    if(typeof liveRescore==='function')try{liveRescore();}catch(e){console.warn('[live] mix',e);}\n"
                                "    if(typeof LIVE_SILENT!=='undefined'&&LIVE_SILENT)return;\n" + old_r)
 
+    # 3e. files saved from the new-funds notification replace the embedded ones (unless the html is newer)
+    old_e = "  for(const f of e.files||[]){loadOneFile(new File([b64ToBytes(f.b64)],f.name),f.type);await waitLoads();}"
+    new_e = ("  const _ov=typeof liveSavedFiles==='function'?await liveSavedFiles(e.saved):{};\n"
+             "  for(const f of e.files||[]){if(_ov[f.type])continue;loadOneFile(new File([b64ToBytes(f.b64)],f.name),f.type);await waitLoads();}\n"
+             "  for(const[t,o]of Object.entries(_ov)){loadOneFile(new File([o.buf],o.name),t);await waitLoads();}")
+    if new_e not in html:
+        assert html.count(old_e) == 1, "loadEmbedded hook not found"
+        html = html.replace(old_e, new_e)
+
     # 3d. Actions menu: password-protected score mix
     edit_btn = '<button class="mi" role="menuitem" id="btn-edit-data"'
     assert html.count(edit_btn) == 1

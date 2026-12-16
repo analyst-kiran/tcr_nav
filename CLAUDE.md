@@ -138,7 +138,11 @@ forward with ETF NAV ratios (AMFI data). The vendor's trailing and calendar retu
   shows them as new, unrated <1Y), category learnt from matched funds (≥3 and ≥80% agreement), benchmark
   = category majority (≥50%). New funds show as an Actions-menu notification
   ("🔔 N new funds · View", orange count = not yet seen; pop-up lists them with an "Add Top Schemes file" upload and
-  "Mark as seen"). Only real problems get the red bar. Banner sits in page flow (pushes header down). update.py now pulls full mfapi history for any
+  "Mark as seen"). Only real problems get the red bar. Upload from the pop-up REPLACES the Top Schemes file
+  and saves it in IndexedDB ('tcr_live' key 'file:ts'); loadEmbedded (patch hook 3e) uses it instead of the
+  embedded TS unless the html was saved later. A new fund listed in the loaded TS takes the TS name + category
+  (TCR joins AUM/manager), counts as covered and leaves the notification; TS categories not in the vendor
+  files (debt) and names already in the files are skipped; name match = liveNorm exact, else dice ≥0.85. Banner sits in page flow (pushes header down). update.py now pulls full mfapi history for any
   code new to the list (the 22 codes admitted 11 Dec were backfilled). patch_tcr.py re-patches already
   patched files (hooks 3/3b skipped when present).
 

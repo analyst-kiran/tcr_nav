@@ -255,6 +255,15 @@ function liveApply(raw,kind){
 // Only funds whose first NAV is after the file's NAV date are added, so a file fund that merely failed
 // to match is never duplicated. Once a new Top Schemes / returns file lists the fund, its row matches
 // and this one is no longer added.
+// The Top Schemes file currently loaded: normalised name → {name, cat}. A new fund listed there takes the
+// file's own name (so TCR joins its AUM / manager / launch like any fund) and its category.
+let LIVE_TSCUR=null;
+function liveTSIndex(rows){
+  const h=(rows||[]).findIndex(r=>(r||[]).some(v=>/^(SCHEMES?|SCHEME NAME)$/.test(String(v||'').trim().toUpperCase())));if(h<0)return;
+  const H=rows[h].map(v=>String(v||'').trim().toUpperCase()),n=H.findIndex(v=>/^(SCHEMES?|SCHEME NAME)$/.test(v)),c=H.indexOf('CATEGORY'),map={};
+  for(let i=h+1;i<rows.length;i++){const r=rows[i];if(!r||!r[n])continue;const nm=String(r[n]).trim();map[liveNorm(nm)]={name:nm,cat:c>=0&&r[c]?String(r[c]).trim():''};}
+  LIVE_TSCUR=map;
+}
 function liveNewFunds(raw,kind,seen,miss){
   const S=window.TCR_NAV.schemes;if(kind==='tr')LIVE_INFO.newFunds=[];
   let fileDay=null;
@@ -267,14 +276,20 @@ function liveNewFunds(raw,kind,seen,miss){
     const b=r['SCHEME BENCHMARK'];if(b)(bench[vc]=bench[vc]||{})[b]=(bench[vc][b]||0)+1;
   }
   const top=o=>{let k=null,v=0,t=0;for(const[a,b]of Object.entries(o||{})){t+=b;if(b>v){v=b;k=a;}}return{k,v,t};};
+  const fileCats=new Set(raw.map(r=>r['CATEGORY']).filter(Boolean)),fileNames=new Set(raw.map(r=>liveNorm(r['SCHEME NAME'])));
   const missN=miss.map(liveNorm),cols=raw.length?Object.keys(raw.find(r=>fin(toN(r['CORPUS'])))||raw[0]):[];
   const rows=[];
   for(const[c,f]of Object.entries(S)){
     if(have.has(c)||!f.first||lday(f.first)<=fileDay)continue;
-    const m=top(cat[f.category]);if(!m.k||m.v<3||m.v/m.t<0.8)continue;
     const base=String(f.name||'').split(' - ')[0].replace(/\s+/g,' ').trim();if(!base)continue;
     const vn=liveNorm(base);if(missN.some(x=>liveDice(x,vn)>=0.6))continue; // a file row that failed to match
-    const nm=base+' Reg (G)',b=top(bench[m.k]);
+    let ts=LIVE_TSCUR&&LIVE_TSCUR[vn];
+    if(LIVE_TSCUR&&!ts){let bd=0,bk=null;for(const k in LIVE_TSCUR){const d=liveDice(k,vn);if(d>bd){bd=d;bk=k;}}if(bd>=0.85)ts=LIVE_TSCUR[bk];} // small name differences
+    if(ts&&ts.cat&&!fileCats.has(ts.cat))continue;   // e.g. debt funds: not in these files
+    if(fileNames.has(vn)||(ts&&fileNames.has(liveNorm(ts.name))))continue;   // already a row in the files
+    const m=ts&&ts.cat?{k:ts.cat}:top(cat[f.category]);
+    if(!ts&&(!m.k||m.v<3||m.v/m.t<0.8))continue;
+    const nm=ts?ts.name:base+' Reg (G)',b=top(bench[m.k]);
     const o={};for(const k of cols)o[k]='';
     Object.assign(o,{'SCHEME NAME':nm,'CATEGORY':m.k,'CORPUS':'','NAV':f.nav,'NAV DATE':liveDMY(f.nav_date),
       'SCHEME BENCHMARK':b.k&&b.v/b.t>=0.5?b.k:'','FUND RATING':0,'LAUNCH DATE':liveDMY(f.first)});
@@ -284,7 +299,7 @@ function liveNewFunds(raw,kind,seen,miss){
     o.__live=c;o.__new=true;rows.push(o);
     if(typeof FUND_LAUNCH!=='undefined'&&!FUND_LAUNCH[nm])FUND_LAUNCH[nm]=liveDMY(f.first);
     if(typeof FUND_AMC!=='undefined'&&!FUND_AMC[nm]&&f.amc)FUND_AMC[nm]=f.amc;
-    if(kind==='tr')LIVE_INFO.newFunds.push({name:nm,cat:m.k,first:f.first,si:f.si,amc:f.amc||''});
+    if(kind==='tr')LIVE_INFO.newFunds.push({name:nm,cat:m.k,first:f.first,si:f.si,amc:f.amc||'',inTS:!!ts});
   }
   return rows;
 }
@@ -319,19 +334,19 @@ const liveSeenGet=()=>{try{return new Set(JSON.parse(localStorage.getItem('tcr_n
 function liveNewNote(){
   const m=document.getElementById('hdr-dd-m'),btn=document.getElementById('hdr-dd-b');if(!m||!btn)return;
   m.querySelector('#mi-newfunds')?.remove();btn.querySelector('.live-dot')?.remove();
-  const nf=(LIVE_ON&&LIVE_INFO.newFunds)||[];if(!nf.length)return;
+  const nf=((LIVE_ON&&LIVE_INFO.newFunds)||[]).filter(f=>!f.inTS);if(!nf.length)return;
   const seen=liveSeenGet(),unseen=nf.filter(f=>!seen.has(f.name)).length;
   m.insertAdjacentHTML('afterbegin',`<button class="mi" role="menuitem" id="mi-newfunds" onclick="hdrMenu();liveNewView()">🔔 ${nf.length} new fund${nf.length>1?'s':''} <span style="color:var(--blue,#2563eb);font-weight:700">View</span><small>Launched after your files · NAV returns only</small></button>`);
   if(unseen)btn.insertAdjacentHTML('beforeend',`<span class="live-dot" title="${unseen} new fund${unseen>1?'s':''}" style="display:inline-block;min-width:16px;height:16px;line-height:16px;margin-left:6px;padding:0 4px;border-radius:8px;background:#f59e0b;color:#111;font-size:.65rem;font-weight:700;text-align:center">${unseen}</span>`);
 }
 function liveNewView(){
-  const nf=LIVE_INFO.newFunds||[],e=x=>String(x??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const nf=(LIVE_INFO.newFunds||[]).filter(f=>!f.inTS),e=x=>String(x??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const d=s=>s?new Date(s+'T00:00:00').toLocaleDateString('en-IN',{day:'2-digit',month:'short',year:'numeric'}):'—';
   const rows=nf.slice().sort((a,b)=>String(b.first).localeCompare(String(a.first))).map(f=>`<tr><td style="padding:5px 8px"><a href="#" onclick="document.getElementById('live-modal').remove();openDrawer(${JSON.stringify(f.name).replace(/"/g,'&quot;')});return false">${e(f.name)}</a></td><td style="padding:5px 8px">${e(f.cat)}</td><td style="padding:5px 8px">${e(f.amc)}</td><td style="padding:5px 8px;white-space:nowrap">${d(f.first)}</td><td style="padding:5px 8px;text-align:right">${f.si!=null?(+f.si).toFixed(2)+'%':'—'}</td></tr>`).join('');
-  const box=`<p style="margin:0 0 10px;font-size:.8rem;color:var(--text2)">These funds started after the NAV date of your files, so they come from AMFI NAVs only: returns are live, but there is no AUM, fund manager or rating. They show as <b>new · unrated &lt;1Y</b>. Adding the latest Top Schemes file fills in what the vendor has for them.</p>
+  const box=`<p style="margin:0 0 10px;font-size:.8rem;color:var(--text2)">These funds started after the NAV date of your files, so they come from AMFI NAVs only: returns are live, but there is no AUM, fund manager or rating. They show as <b>new · unrated &lt;1Y</b>. Upload the latest Top Schemes file: it replaces the old one, is kept in this browser, and every fund it lists drops off this list.</p>
   <table style="width:100%;border-collapse:collapse;font-size:.8rem"><tr style="text-align:left;color:var(--muted);border-bottom:1px solid var(--border)"><th style="padding:5px 8px">Scheme</th><th style="padding:5px 8px">Category</th><th style="padding:5px 8px">Fund house</th><th style="padding:5px 8px">First NAV</th><th style="padding:5px 8px;text-align:right">Since launch</th></tr>${rows}</table>
   <div style="margin-top:14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap">
-    <label class="lp-btn" style="cursor:pointer;display:inline-block;padding:7px 14px;border-radius:6px;background:var(--navy,#1e293b);color:#fff;font-weight:600">⬆ Add Top Schemes file<input type="file" accept=".xlsx,.xls" style="display:none" onchange="liveAddTS(this.files)"></label>
+    <label class="lp-btn" style="cursor:pointer;display:inline-block;padding:7px 14px;border-radius:6px;background:var(--navy,#1e293b);color:#fff;font-weight:600">⬆ Upload new Top Schemes file<input type="file" accept=".xlsx,.xls" style="display:none" onchange="liveAddTS(this.files)"></label>
     <button onclick="liveNewSeen()" style="padding:7px 14px;border-radius:6px;border:1px solid var(--border);background:var(--card2,transparent);color:var(--text);cursor:pointer">Mark as seen</button>
     <span id="live-ts-msg" style="font-size:.75rem;color:var(--muted)"></span></div>`;
   if(typeof liveModal==='function')liveModal('🔔 New funds launched after your files',box);
@@ -339,10 +354,19 @@ function liveNewView(){
 function liveNewSeen(){try{localStorage.setItem('tcr_newseen',JSON.stringify([...liveSeenGet(),...(LIVE_INFO.newFunds||[]).map(f=>f.name)]))}catch(e){}document.getElementById('live-modal')?.remove();liveNewNote();}
 async function liveAddTS(files){
   const f=files&&files[0];if(!f)return;const msg=document.getElementById('live-ts-msg');if(msg)msg.textContent='Loading '+f.name+'…';
+  LOADED_FILES=LOADED_FILES.filter(x=>x.type!=='ts');            // replaces the old Top Schemes file
   loadOneFile(f,'ts');
   await new Promise(r=>{let n=0;const t=setInterval(()=>{if(!LOAD_PENDING||++n>300){clearInterval(t);r();}},100);});
+  try{await liveIDBput('file:ts',{name:f.name,buf:await f.arrayBuffer(),saved:new Date().toISOString()});}catch(e){console.warn('[live] save TS',e);}
   await runModel(true);if(typeof applyFilters==='function')applyFilters();
-  if(msg)msg.textContent='✓ '+f.name+' added. Save an HTML copy (Actions → HTML copy) to keep it inside the file.';
+  const left=(LIVE_INFO.newFunds||[]).filter(x=>!x.inTS).length;
+  if(left)liveNewView();else document.getElementById('live-modal')?.remove();
+  if(typeof setStatus==='function')setStatus('✓ '+f.name+' replaced the Top Schemes file and is saved in this browser'+(left?` · ${left} new fund${left>1?'s':''} still not in it`:' · all new funds covered'));
+}
+// Files uploaded from the notification are kept in this browser and used instead of the copies embedded
+// in the html, unless the html was saved after them (Actions → HTML copy).
+async function liveSavedFiles(embedSaved){
+  const o={};try{const v=await liveIDBget('file:ts');if(v&&v.buf&&(!embedSaved||v.saved>embedSaved))o.ts=v;}catch(e){}return o;
 }
 function liveBadge(){
   try{liveNewNote();}catch(e){}

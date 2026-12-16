@@ -432,7 +432,7 @@ function liveTSSnap(rows){
   const key=Object.entries(dates).sort((a,b)=>b[1]-a[1])[0]?.[0];if(key&&Object.keys(snap).length>100)liveTSSave(key,snap);
 }
 const _liveParseTS=parseTSFile;
-parseTSFile=function(rows){const out=_liveParseTS(rows);try{liveTSSnap(rows);}catch(e){console.warn('[live] TS snapshot',e);}return out;};
+parseTSFile=function(rows){const out=_liveParseTS(rows);try{liveTSSnap(rows);}catch(e){console.warn('[live] TS snapshot',e);}try{liveTSIndex(rows);}catch(e){}return out;};
 const liveMgrSet=s=>String(s||'').toLowerCase().split(/[,&/]| and /).map(x=>x.trim()).filter(Boolean).sort().join(', ');
 const LIVE_TSNK={};
 function liveTSHistory(name){ // oldest → newest; exact name, else normalised name
