@@ -284,7 +284,7 @@ function liveNewFunds(raw,kind,seen,miss){
     o.__live=c;o.__new=true;rows.push(o);
     if(typeof FUND_LAUNCH!=='undefined'&&!FUND_LAUNCH[nm])FUND_LAUNCH[nm]=liveDMY(f.first);
     if(typeof FUND_AMC!=='undefined'&&!FUND_AMC[nm]&&f.amc)FUND_AMC[nm]=f.amc;
-    if(kind==='tr')LIVE_INFO.newFunds.push({name:nm,cat:m.k,first:f.first});
+    if(kind==='tr')LIVE_INFO.newFunds.push({name:nm,cat:m.k,first:f.first,si:f.si,amc:f.amc||''});
   }
   return rows;
 }
@@ -298,28 +298,54 @@ function liveWarn(){
       (trRaw&&trRaw[0]&&trRaw[0]['NAV DATE']?` (NAV date ${trRaw[0]['NAV DATE']})`:'')+`. The feed's format has probably changed. Don't rely on live returns until it's fixed.`);
     const age=Math.floor((Date.now()-new Date(D.latest_nav_date+'T00:00:00+05:30'))/864e5);
     if(age>4)msgs.push(`The live NAV feed is ${age} days old (last NAV ${D.latest_nav_date}). The daily update has probably stopped; check the GitHub Actions page.`);
-    const nf=LIVE_INFO.newFunds||[];
-    if(nf.length){
-      const eh_=x=>String(x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-      notes.push(`${nf.length} new fund${nf.length>1?'s':''} launched after your files, added from AMFI NAV (returns only; no AUM, manager or rating): `+
-        nf.slice(0,6).map(f=>`<b>${eh_(f.name)}</b> (${eh_(f.cat)})`).join(', ')+(nf.length>6?` and ${nf.length-6} more`:'')+
-        `. <u>Upload a new Top Schemes file</u> (plus Trailing &amp; Calendar) for full details.`);
-    }
   }
+  liveNewNote();   // new funds: a notification in the Actions menu, not a bar
   let el=document.getElementById('live-warn');
-  if(!msgs.length&&!notes.length){if(el)el.remove();return;}
+  if(!msgs.length){if(el)el.remove();return;}
   if(!el){
     el=document.createElement('div');el.id='live-warn';
     document.body.insertBefore(el,document.body.firstChild); // in the page flow: pushes the header down, covers nothing
   }
   const red=msgs.length>0;
   el.style.cssText='position:relative;z-index:50;color:#fff;font:600 13px/1.45 system-ui,sans-serif;padding:8px 44px 8px 14px;box-shadow:0 2px 8px rgba(0,0,0,.35);background:'+(red?'#b91c1c':'#b45309');
-  el.innerHTML=(red?'⚠ LIVE NAV PROBLEM: '+msgs.join('<br>⚠ ')+(notes.length?'<br>':''):'')+(notes.length?'ℹ '+notes.join('<br>ℹ '):'')+
+  el.innerHTML='⚠ LIVE NAV PROBLEM: '+msgs.join('<br>⚠ ')+
     '<span title="Hide until next run" style="position:absolute;right:14px;top:6px;cursor:pointer;font-size:18px" onclick="this.parentNode.remove()">✕</span>';
   const b=document.getElementById('live-btn');
   if(b&&red){b.style.background='#b91c1c';b.style.color='#fff';b.title='⚠ '+msgs.join('\n⚠ ')+'\n\n'+(b.title||'');}
 }
+// New funds launched after the uploaded files: one item in the Actions menu ("View" opens the list).
+// A dot on Actions marks funds not yet seen; "Mark as seen" clears it until another new fund appears.
+const liveSeenGet=()=>{try{return new Set(JSON.parse(localStorage.getItem('tcr_newseen')||'[]'))}catch(e){return new Set()}};
+function liveNewNote(){
+  const m=document.getElementById('hdr-dd-m'),btn=document.getElementById('hdr-dd-b');if(!m||!btn)return;
+  m.querySelector('#mi-newfunds')?.remove();btn.querySelector('.live-dot')?.remove();
+  const nf=(LIVE_ON&&LIVE_INFO.newFunds)||[];if(!nf.length)return;
+  const seen=liveSeenGet(),unseen=nf.filter(f=>!seen.has(f.name)).length;
+  m.insertAdjacentHTML('afterbegin',`<button class="mi" role="menuitem" id="mi-newfunds" onclick="hdrMenu();liveNewView()">🔔 ${nf.length} new fund${nf.length>1?'s':''} <span style="color:var(--blue,#2563eb);font-weight:700">View</span><small>Launched after your files · NAV returns only</small></button>`);
+  if(unseen)btn.insertAdjacentHTML('beforeend',`<span class="live-dot" title="${unseen} new fund${unseen>1?'s':''}" style="display:inline-block;min-width:16px;height:16px;line-height:16px;margin-left:6px;padding:0 4px;border-radius:8px;background:#f59e0b;color:#111;font-size:.65rem;font-weight:700;text-align:center">${unseen}</span>`);
+}
+function liveNewView(){
+  const nf=LIVE_INFO.newFunds||[],e=x=>String(x??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const d=s=>s?new Date(s+'T00:00:00').toLocaleDateString('en-IN',{day:'2-digit',month:'short',year:'numeric'}):'—';
+  const rows=nf.slice().sort((a,b)=>String(b.first).localeCompare(String(a.first))).map(f=>`<tr><td style="padding:5px 8px"><a href="#" onclick="document.getElementById('live-modal').remove();openDrawer(${JSON.stringify(f.name).replace(/"/g,'&quot;')});return false">${e(f.name)}</a></td><td style="padding:5px 8px">${e(f.cat)}</td><td style="padding:5px 8px">${e(f.amc)}</td><td style="padding:5px 8px;white-space:nowrap">${d(f.first)}</td><td style="padding:5px 8px;text-align:right">${f.si!=null?(+f.si).toFixed(2)+'%':'—'}</td></tr>`).join('');
+  const box=`<p style="margin:0 0 10px;font-size:.8rem;color:var(--text2)">These funds started after the NAV date of your files, so they come from AMFI NAVs only: returns are live, but there is no AUM, fund manager or rating. They show as <b>new · unrated &lt;1Y</b>. Adding the latest Top Schemes file fills in what the vendor has for them.</p>
+  <table style="width:100%;border-collapse:collapse;font-size:.8rem"><tr style="text-align:left;color:var(--muted);border-bottom:1px solid var(--border)"><th style="padding:5px 8px">Scheme</th><th style="padding:5px 8px">Category</th><th style="padding:5px 8px">Fund house</th><th style="padding:5px 8px">First NAV</th><th style="padding:5px 8px;text-align:right">Since launch</th></tr>${rows}</table>
+  <div style="margin-top:14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+    <label class="lp-btn" style="cursor:pointer;display:inline-block;padding:7px 14px;border-radius:6px;background:var(--navy,#1e293b);color:#fff;font-weight:600">⬆ Add Top Schemes file<input type="file" accept=".xlsx,.xls" style="display:none" onchange="liveAddTS(this.files)"></label>
+    <button onclick="liveNewSeen()" style="padding:7px 14px;border-radius:6px;border:1px solid var(--border);background:var(--card2,transparent);color:var(--text);cursor:pointer">Mark as seen</button>
+    <span id="live-ts-msg" style="font-size:.75rem;color:var(--muted)"></span></div>`;
+  if(typeof liveModal==='function')liveModal('🔔 New funds launched after your files',box);
+}
+function liveNewSeen(){try{localStorage.setItem('tcr_newseen',JSON.stringify([...liveSeenGet(),...(LIVE_INFO.newFunds||[]).map(f=>f.name)]))}catch(e){}document.getElementById('live-modal')?.remove();liveNewNote();}
+async function liveAddTS(files){
+  const f=files&&files[0];if(!f)return;const msg=document.getElementById('live-ts-msg');if(msg)msg.textContent='Loading '+f.name+'…';
+  loadOneFile(f,'ts');
+  await new Promise(r=>{let n=0;const t=setInterval(()=>{if(!LOAD_PENDING||++n>300){clearInterval(t);r();}},100);});
+  await runModel(true);if(typeof applyFilters==='function')applyFilters();
+  if(msg)msg.textContent='✓ '+f.name+' added. Save an HTML copy (Actions → HTML copy) to keep it inside the file.';
+}
 function liveBadge(){
+  try{liveNewNote();}catch(e){}
   const b=document.getElementById('live-btn');if(!b)return;
   const D=window.TCR_NAV;
   if(!D){b.textContent='NAV ✕';b.title='Live NAV feed not reachable (offline?) — using the uploaded files only';b.dataset.state='off';return;}

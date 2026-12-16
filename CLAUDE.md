@@ -136,8 +136,9 @@ forward with ETF NAV ratios (AMFI data). The vendor's trailing and calendar retu
   (since inception) for schemes launched inside the stored window. tcr/live_nav.js liveNewFunds() adds feed
   funds whose first NAV is AFTER the files' NAV date as vendor-shaped rows (no corpus/manager/rating; TCR
   shows them as new, unrated <1Y), category learnt from matched funds (≥3 and ≥80% agreement), benchmark
-  = category majority (≥50%). Amber bar lists them and asks for a new Top Schemes upload; red bar = real
-  problems. Banner sits in page flow (pushes header down). update.py now pulls full mfapi history for any
+  = category majority (≥50%). New funds show as an Actions-menu notification
+  ("🔔 N new funds · View", orange count = not yet seen; pop-up lists them with an "Add Top Schemes file" upload and
+  "Mark as seen"). Only real problems get the red bar. Banner sits in page flow (pushes header down). update.py now pulls full mfapi history for any
   code new to the list (the 22 codes admitted 11 Dec were backfilled). patch_tcr.py re-patches already
   patched files (hooks 3/3b skipped when present).
 
