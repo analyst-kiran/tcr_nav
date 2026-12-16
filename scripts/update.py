@@ -74,6 +74,13 @@ def main() -> int:
         unclassified = sorted(set(fresh.loc[~labelled & fresh["section"].str.lower().str.startswith("open"), "code"]))
         if len(rg_new):
             schemes = L.merge_schemes(schemes, rg_new)
+            # A code new to the list may be an old fund (e.g. relabelled by AMFI): pull its full
+            # history so returns, launch date and since-inception are right from day one.
+            for c in sorted(set(rg_new["code"])):
+                try:
+                    parts.append(L.fetch_mfapi(int(c)))
+                except Exception as e:
+                    L.log(f"  history for new scheme {c} not fetched: {e}")
         seen = hist[hist["code"].isin(known0)].groupby("code")["date"].max().astype(str)
         schemes["last_seen"] = [max(str(ls), seen.get(c, "")) for c, ls in zip(schemes["code"], schemes["last_seen"])]
         parts.append(hist[hist["code"].isin(set(schemes["code"]))][["code", "date", "nav"]])

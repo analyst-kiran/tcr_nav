@@ -124,6 +124,13 @@ def main():
         if last_d is None or (asof_all - last_d).days > 10:
             continue  # no recent NAV
         m = metrics(s, asof_all)
+        if s.index[0] > pd.Timestamp(years[0], 2, 1):
+            # Launched inside the stored window: first NAV date and since-inception return
+            # (absolute under 1 year, CAGR after), so TCR can show funds that are newer than the vendor files.
+            f0, n0, n1 = s.index[0], float(s.iloc[0]), float(s[:asof_all].iloc[-1])
+            days = (last_d - f0).days
+            m["first"] = f0.strftime("%Y-%m-%d")
+            m["si"] = r2(((n1 / n0) ** (365 / days) - 1 if days >= 365 else n1 / n0 - 1) * 100) if days > 0 else None
         r = meta.loc[code]
         out[str(code)] = {"name": r["name"], "amc": r["amc"], "category": r["category"],
                           "nav": float(s[:asof_all].iloc[-1]), "nav_date": last_d.strftime("%Y-%m-%d"), **m}

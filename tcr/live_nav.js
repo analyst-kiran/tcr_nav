@@ -226,7 +226,7 @@ function liveApply(raw,kind){
   if(typeof LIVE_T!=='undefined'&&LIVE_T!=null&&LIVE_HIST_READY)return liveRowsAt(raw,kind,LIVE_T);
   const S=window.TCR_NAV.schemes,iso=window.TCR_NAV.latest_nav_date,T=lday(iso);
   const BR=liveBenchAll(T);
-  let n=0;const miss=[];
+  let n=0;const miss=[],seen=[];
   const out=raw.map(r=>{
     const nm=r['SCHEME NAME'];if(!nm)return r;
     if(!fin(toN(r['CORPUS']))){ // benchmark / index rows
@@ -238,34 +238,86 @@ function liveApply(raw,kind){
     const c=liveMatch(r);if(!c){miss.push(nm);return r;}
     const f=S[c],o={...r,'NAV':f.nav,'NAV DATE':liveDMY(f.nav_date)};
     for(const[k,v]of Object.entries(kind==='tr'?f.tr:f.cy))if(v!=null&&k in r)o[k]=v;
-    o.__live=c;n++;return liveFillRisk(o,c);
+    o.__live=c;n++;seen.push([c,r]);return liveFillRisk(o,c);
   });
+  const added=liveNewFunds(raw,kind,seen,miss);
+  for(const a of added)out.push(a);
   out.asOn=raw.asOn;LIVE_INFO[kind]=n;
   if(kind==='tr'){LIVE_INFO.unmatched=miss;LIVE_INFO.fundRows=n+miss.length;}
   LIVE_INFO.funds=Math.max(LIVE_INFO.tr,LIVE_INFO.cy);
   if(kind==='tr')liveWarn();
   return out;
 }
+// Funds launched after the vendor files were made exist only in the AMFI feed. Add them as rows
+// shaped like the vendor's (NAV, trailing & calendar returns from NAV; corpus, manager, rating and
+// portfolio ratios unknown) so they appear in their category. Category and benchmark are learnt from
+// how the file's own funds map: AMFI category → vendor CATEGORY needs ≥3 matched funds and ≥80% agreement.
+// Only funds whose first NAV is after the file's NAV date are added, so a file fund that merely failed
+// to match is never duplicated. Once a new Top Schemes / returns file lists the fund, its row matches
+// and this one is no longer added.
+function liveNewFunds(raw,kind,seen,miss){
+  const S=window.TCR_NAV.schemes;if(kind==='tr')LIVE_INFO.newFunds=[];
+  let fileDay=null;
+  for(const r of raw)if(fin(toN(r['CORPUS']))){const d=liveVendorDay(r);if(d!=null&&(fileDay==null||d>fileDay))fileDay=d;}
+  if(fileDay==null)return[];
+  const cat={},bench={},have=new Set(seen.map(x=>x[0]));
+  for(const[c,r]of seen){
+    const ac=S[c].category,vc=r['CATEGORY'];if(!ac||!vc)continue;
+    (cat[ac]=cat[ac]||{})[vc]=(cat[ac][vc]||0)+1;
+    const b=r['SCHEME BENCHMARK'];if(b)(bench[vc]=bench[vc]||{})[b]=(bench[vc][b]||0)+1;
+  }
+  const top=o=>{let k=null,v=0,t=0;for(const[a,b]of Object.entries(o||{})){t+=b;if(b>v){v=b;k=a;}}return{k,v,t};};
+  const missN=miss.map(liveNorm),cols=raw.length?Object.keys(raw.find(r=>fin(toN(r['CORPUS'])))||raw[0]):[];
+  const rows=[];
+  for(const[c,f]of Object.entries(S)){
+    if(have.has(c)||!f.first||lday(f.first)<=fileDay)continue;
+    const m=top(cat[f.category]);if(!m.k||m.v<3||m.v/m.t<0.8)continue;
+    const base=String(f.name||'').split(' - ')[0].replace(/\s+/g,' ').trim();if(!base)continue;
+    const vn=liveNorm(base);if(missN.some(x=>liveDice(x,vn)>=0.6))continue; // a file row that failed to match
+    const nm=base+' Reg (G)',b=top(bench[m.k]);
+    const o={};for(const k of cols)o[k]='';
+    Object.assign(o,{'SCHEME NAME':nm,'CATEGORY':m.k,'CORPUS':'','NAV':f.nav,'NAV DATE':liveDMY(f.nav_date),
+      'SCHEME BENCHMARK':b.k&&b.v/b.t>=0.5?b.k:'','FUND RATING':0,'LAUNCH DATE':liveDMY(f.first)});
+    for(const k of Object.keys(o))if(/^SINCE INCEPTION/.test(k))o[k]=f.si??'';
+    for(const[k,v]of Object.entries(kind==='tr'?f.tr:f.cy))if(v!=null&&k in o)o[k]=v;
+    for(const k of['ALPHA','BETA','MEAN','STANDARD DEV','SHARP RATIO','SORTINO RATIO'])if(k in o)o[k]=0;
+    o.__live=c;o.__new=true;rows.push(o);
+    if(typeof FUND_LAUNCH!=='undefined'&&!FUND_LAUNCH[nm])FUND_LAUNCH[nm]=liveDMY(f.first);
+    if(typeof FUND_AMC!=='undefined'&&!FUND_AMC[nm]&&f.amc)FUND_AMC[nm]=f.amc;
+    if(kind==='tr')LIVE_INFO.newFunds.push({name:nm,cat:m.k,first:f.first});
+  }
+  return rows;
+}
 // Loud warning when the live overlay is not doing its job: most funds unmatched (feed format
 // changed / names broken) or the feed itself is days old (daily job stopped). Never silent.
 function liveWarn(){
-  const D=window.TCR_NAV,msgs=[];
+  const D=window.TCR_NAV,msgs=[],notes=[];
   if(LIVE_ON&&D){
     const tot=LIVE_INFO.fundRows||0,un=(LIVE_INFO.unmatched||[]).length;
     if(tot>=20&&un/tot>0.2)msgs.push(`${un} of ${tot} funds could not be matched to the live NAV feed, so their returns are still from the uploaded file`+
       (trRaw&&trRaw[0]&&trRaw[0]['NAV DATE']?` (NAV date ${trRaw[0]['NAV DATE']})`:'')+`. The feed's format has probably changed. Don't rely on live returns until it's fixed.`);
     const age=Math.floor((Date.now()-new Date(D.latest_nav_date+'T00:00:00+05:30'))/864e5);
     if(age>4)msgs.push(`The live NAV feed is ${age} days old (last NAV ${D.latest_nav_date}). The daily update has probably stopped; check the GitHub Actions page.`);
+    const nf=LIVE_INFO.newFunds||[];
+    if(nf.length){
+      const eh_=x=>String(x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+      notes.push(`${nf.length} new fund${nf.length>1?'s':''} launched after your files, added from AMFI NAV (returns only; no AUM, manager or rating): `+
+        nf.slice(0,6).map(f=>`<b>${eh_(f.name)}</b> (${eh_(f.cat)})`).join(', ')+(nf.length>6?` and ${nf.length-6} more`:'')+
+        `. <u>Upload a new Top Schemes file</u> (plus Trailing &amp; Calendar) for full details.`);
+    }
   }
   let el=document.getElementById('live-warn');
-  if(!msgs.length){if(el)el.remove();return;}
+  if(!msgs.length&&!notes.length){if(el)el.remove();return;}
   if(!el){
     el=document.createElement('div');el.id='live-warn';
-    el.style.cssText='position:fixed;left:0;right:0;top:0;z-index:99999;background:#b91c1c;color:#fff;font:600 13px/1.45 system-ui,sans-serif;padding:8px 44px 8px 14px;box-shadow:0 2px 8px rgba(0,0,0,.35)';
-    document.body.appendChild(el);
+    document.body.insertBefore(el,document.body.firstChild); // in the page flow: pushes the header down, covers nothing
   }
-  el.innerHTML='⚠ LIVE NAV PROBLEM: '+msgs.join('<br>⚠ ')+'<span title="Hide until next run" style="position:absolute;right:14px;top:6px;cursor:pointer;font-size:18px" onclick="this.parentNode.remove()">✕</span>';
-  const b=document.getElementById('live-btn');if(b){b.style.background='#b91c1c';b.style.color='#fff';b.title='⚠ '+msgs.join('\n⚠ ')+'\n\n'+(b.title||'');}
+  const red=msgs.length>0;
+  el.style.cssText='position:relative;z-index:50;color:#fff;font:600 13px/1.45 system-ui,sans-serif;padding:8px 44px 8px 14px;box-shadow:0 2px 8px rgba(0,0,0,.35);background:'+(red?'#b91c1c':'#b45309');
+  el.innerHTML=(red?'⚠ LIVE NAV PROBLEM: '+msgs.join('<br>⚠ ')+(notes.length?'<br>':''):'')+(notes.length?'ℹ '+notes.join('<br>ℹ '):'')+
+    '<span title="Hide until next run" style="position:absolute;right:14px;top:6px;cursor:pointer;font-size:18px" onclick="this.parentNode.remove()">✕</span>';
+  const b=document.getElementById('live-btn');
+  if(b&&red){b.style.background='#b91c1c';b.style.color='#fff';b.title='⚠ '+msgs.join('\n⚠ ')+'\n\n'+(b.title||'');}
 }
 function liveBadge(){
   const b=document.getElementById('live-btn');if(!b)return;

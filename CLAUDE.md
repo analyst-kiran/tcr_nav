@@ -132,6 +132,15 @@ forward with ETF NAV ratios (AMFI data). The vendor's trailing and calendar retu
   plans, >60 new codes or >10% count change (override NAV_ALLOW_SCHEME_CHANGE=1). tcr/live_nav.js shows a
   red banner when >20% of fund rows don't match the feed or the feed is >4 days old (needs re-patch).
 
+* NEW FUNDS NOT IN THE VENDOR FILES (16 Dec 2026): nav_data.js carries "first" (first NAV date) and "si"
+  (since inception) for schemes launched inside the stored window. tcr/live_nav.js liveNewFunds() adds feed
+  funds whose first NAV is AFTER the files' NAV date as vendor-shaped rows (no corpus/manager/rating; TCR
+  shows them as new, unrated <1Y), category learnt from matched funds (≥3 and ≥80% agreement), benchmark
+  = category majority (≥50%). Amber bar lists them and asks for a new Top Schemes upload; red bar = real
+  problems. Banner sits in page flow (pushes header down). update.py now pulls full mfapi history for any
+  code new to the list (the 22 codes admitted 11 Dec were backfilled). patch_tcr.py re-patches already
+  patched files (hooks 3/3b skipped when present).
+
 ## Repo housekeeping
 * `.github/workflows/monthly-squash.yml` (1st of each month, 09:20 IST, same concurrency group as the
   daily job): collapses the whole git history into one snapshot commit (same files). Daily runs

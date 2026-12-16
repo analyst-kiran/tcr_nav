@@ -28,14 +28,17 @@ def patch(html: str, user: str) -> str:
 
     # 3. use the live rows (and wait briefly for the feed) at the start of each run
     old = "    const cyCl=cleanData(cyRaw),trCl=cleanData(trRaw);"
-    assert html.count(old) == 1, "cleanData hook not found"
-    html = html.replace(old, "    await LIVE_READY;\n"
+    done = "const cyCl=cleanData(liveApply(cyRaw,'cy')),trCl=cleanData(liveApply(trRaw,'tr'));liveBadge();"
+    assert html.count(old) == 1 or html.count(done) == 1, "cleanData hook not found"
+    if html.count(old) == 1:
+      html = html.replace(old, "    await LIVE_READY;\n"
                              "    const cyCl=cleanData(liveApply(cyRaw,'cy')),trCl=cleanData(liveApply(trRaw,'tr'));liveBadge();")
 
     # 3b. quiet runs (score history): stop after scoring, before drawing
     old_r = "    buildHeatMaps();\n    setLoadMsg('Rendering…');await tick();"
     assert html.count(old_r) == 1, "render hook not found"
-    html = html.replace(old_r, "    if(typeof liveRescore==='function')try{liveRescore();}catch(e){console.warn('[live] mix',e);}\n"
+    if "if(typeof liveRescore==='function')try{liveRescore();}" + "catch(e){console.warn('[live] mix',e);}\n    if(typeof LIVE_SILENT" not in html:
+      html = html.replace(old_r, "    if(typeof liveRescore==='function')try{liveRescore();}catch(e){console.warn('[live] mix',e);}\n"
                                "    if(typeof LIVE_SILENT!=='undefined'&&LIVE_SILENT)return;\n" + old_r)
 
     # 3d. Actions menu: password-protected score mix
