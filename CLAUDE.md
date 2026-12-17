@@ -109,9 +109,7 @@ forward with ETF NAV ratios (AMFI data). The vendor's trailing and calendar retu
    (downside capture vs category avg, pain 3Y, down months beating category, time >5% under high 5Y)
    predict ~1.1 pts smaller 5Y max fall at no 5Y return cost. Classic top-20% falls MORE (−0.47).
    TCR Risk fails because Sortino has past return in the numerator + upside capture rewards
-   aggression. Score mix (Actions → ⚖ Score mix, password 1201 — client-side soft lock only):
-   classic / stable (T20 C30 R10 KX40) / protective (T15 C25 P30 K30) / custom; liveRescore() runs
-   inside runModel before the silent-return hook, so history/signals follow the mix.
+   aggression. (The Score mix built here was removed on 17 Dec 2026, see item 11.)
 9. NEXT: AUM-flow signal (whitelist AUM history), capture trend, weight tuning from the backtest,
    survivorship (closed funds are missing from mfapi universe — consider adding them for backtests).
 10. "What is the score good for" backtest (Nov 21, classic score, scratch only): NOT a 5Y winner-picker
@@ -121,6 +119,35 @@ forward with ETF NAV ratios (AMFI data). The vendor's trailing and calendar retu
    bottom-40% & rising ≥10 → +0.91/yr 3Y; bottom-40% & falling ≥10 → −1.09 next 1Y, 29% bad.
    Works in hybrids/Flexi/Large/Value/Banking; inverse in Mid/Small/Focused/Tech/Multi Cap.
    4-pillar proposal (R20 K40 S20 P20 = Calendar/Consistency/Vol/Down-month hit) awaiting owner.
+11. SCORE VERSION + REVIEW LAYER (17 Dec 2026, owner approved; supersedes the score mixes of item 8):
+   * Validation (scratch, Dec 2016–Nov 2026, survivors + 65 closed funds, Newey–West, year-block bootstrap):
+     volatility (SD of 36 monthly returns) predicts smaller next-12/24M falls beyond the other pillars
+     (identical-sample fall IC +0.059 vs Classic Risk, CI 0.024..0.093) at no return cost; DD/DC/max-DD add
+     nothing once SD is known; Sortino is 75% explained by past returns. Recent 3M/6M return vs category +
+     Δ upside capture vs category median ("Direction") adds ~+0.17 IC beyond Classic (weak in 2024).
+   * DEFAULT score now: Risk = SD percentile within category (lower better), everything else unchanged
+     (T20 C40 R20 K20, same ratings, imputation median capped 60, <3 peers → all funds). Actions → ⚖ Score
+     version → "Classic (original)" restores Sortino/capture Risk; verified identical to the old Classic
+     (564 funds at 2025-06-30, max diff 0.0000). ~42% of funds change rating band. localStorage 'tcr_riskv'.
+     Implemented as runtime wraps of rkScores/rkScoresWith/capCtx/riskComposite (capture scoring off in SD
+     mode so missing SD imputes); patch hook 3f rewrites TCR's Risk texts/columns with /*LSD{*/…/*}LSD*/
+     markers (re-patch safe). Score history signature includes the version.
+   * Review layer (never changes the score): 🔎 Review tab (All / Needs review / Direction ▲ / ▼) and a drawer
+     section. Direction = rank of mean(category pct of rel3, rel6, Δupcap36 vs category-median monthly
+     return; 33/36 months, ≥3 up months), thirds; <4y funds use returns only. ⚠ Slipping = r.pct ≥ 60 and
+     Direction bottom third. Manager change (last 12M), SEBI minimum, "low reliability" label (Large Cap, BAF,
+     Multi Asset, Healthcare), volatility vs category, below 1Y high vs category, last ≥10% fall + recovery.
+     Matches the research panel (Direction rank corr 0.98, rel3/rel6/SD identical; gap = closed funds).
+   * 📋 Signal check (Actions menu + NAV panel): score→F12 IC, Direction→F12 beyond score (partial),
+     Slipping→extra drop-outs (top-40% → bottom-40% in 12M), low vol→smaller 12M fall beyond score.
+     Last 36 completed monthly starts, NW lag 12, 3×12M block bootstrap (27 combos, 5–95%). Working: lo>0;
+     Broken: mean≤0 and hi < earlier record (≥24 pts) → Direction/Slipping hidden; else Weak (note).
+     First run (Dec 2026): score Working +0.107, Direction Weak +0.085 (−0.012..0.183), Slipping Working
+     +2.5 pts, volatility Working +0.282. liveBacktest kept below it.
+   * REMOVED: score mixes + password 1201, NAV style regression, behaviour tags/🧬 tab, old signals
+     (rising star, turnaround, fading, early deterioration, recovery leader, style drift), best-10-days line.
+     liveRescore() is a no-op stub (patch hook 3b still calls it).
+   * Portfolio analyzer (owner's separate tool) will send monthly holdings summaries later; not wired.
 
 * AMFI FORMAT CHANGE (8 Dec 2026): history report header "NAV Name" → "Scheme Name", names are now short
   (no "- Regular Growth"), and some AMCs (Motilal, Edelweiss, DSP, BOI…) leave Plan/Option BLANK in both

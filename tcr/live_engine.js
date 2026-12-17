@@ -211,7 +211,7 @@ function livePanel(){
   <div class="lp-row"><span>Rolling window</span><select id="lp-lb">${[3,5,7,10].map(y=>`<option value="${y}" ${y===LIVE_RR_LB?'selected':''}>last ${y} years</option>`).join('')}</select></div>
   <div class="lp-note" id="lp-note">${LIVE_HIST_READY?'History loaded.':'Loading NAV history…'} Latest NAV ${latest}.</div>
   <button id="lp-apply" class="lp-btn lp-go">Apply</button>
-  <div class="lp-row" style="margin-top:8px"><button class="lp-btn" style="flex:1" onclick="document.getElementById('live-panel').remove();liveModal('Signals',liveSignals())">🚀 Signals &amp; backtest</button><button class="lp-btn" style="flex:1" onclick="document.getElementById('live-panel').remove();liveModal('Benchmark sources',liveBenchSources())">Benchmark sources</button></div>`;
+  <div class="lp-row" style="margin-top:8px"><button class="lp-btn" style="flex:1" onclick="document.getElementById('live-panel').remove();liveModal('📋 Signal check',liveSignalCheck())">📋 Signal check</button><button class="lp-btn" style="flex:1" onclick="document.getElementById('live-panel').remove();liveModal('Benchmark sources',liveBenchSources())">Benchmark sources</button></div>`;
   document.body.appendChild(p);
   const r=document.getElementById('live-btn').getBoundingClientRect();p.style.top=(r.bottom+6)+'px';p.style.right=Math.max(8,innerWidth-r.right)+'px';
   document.getElementById('lp-latest').onclick=()=>{document.getElementById('lp-date').value=latest;};
@@ -300,7 +300,7 @@ async function liveIDBget(k){try{const db=await liveIDB();return await new Promi
 async function liveIDBput(k,v){try{const db=await liveIDB();await new Promise(r=>{const t=db.transaction('sh','readwrite');t.objectStore('sh').put(v,k);t.oncomplete=r;t.onerror=r;});}catch(e){}}
 function liveSHSig(){ // what the scores depend on: the uploaded files and the live settings
   const f=(LOADED_FILES||[]).map(x=>x.file.name+':'+x.file.size).sort().join('|');
-  return['v2',LIVE_MIX,JSON.stringify(LIVE_MIX==='custom'?LIVE_MIXW:''),f,trRaw?trRaw.length:0,cyRaw?cyRaw.length:0,LIVE_GRAN,LIVE_CAP,LIVE_RF_USER??'',INCLUDE_PASSIVE?1:0,INCLUDE_FOF?1:0].join('#');
+  return['v3',LIVE_RISKV,f,trRaw?trRaw.length:0,cyRaw?cyRaw.length:0,LIVE_GRAN,LIVE_CAP,LIVE_RF_USER??'',INCLUDE_PASSIVE?1:0,INCLUDE_FOF?1:0].join('#');
 }
 function liveSHDates(){
   const L=lday(window.TCR_NAV.latest_nav_date),t=ldate(L),out=[];
@@ -378,7 +378,7 @@ function liveScoreSection(name){
 }
 
 
-// ── pop-up views: benchmark sources, signals ──
+// ── pop-up views: benchmark sources ──
 function liveModal(title,html){
   document.getElementById('live-modal')?.remove();
   const m=document.createElement('div');m.id='live-modal';
@@ -450,29 +450,6 @@ function liveMgrChange(name){
 // SEBI minimums for the size categories (reported portfolio, latest snapshot)
 const LIVE_MANDATE={'Equity: Large Cap':[1,80,'large'],'Equity: Mid Cap':[2,65,'mid'],'Equity: Small Cap':[3,65,'small'],'Equity: Large & Mid Cap':[[1,35],[2,35]],'Equity: Multi Cap':[[1,25],[2,25],[3,25]]};
 
-// ── style from NAV: weekly returns regressed on Nifty 100 / Midcap 150 / Smallcap 250 (weights ≥0, sum 1) ──
-const LIVE_FAC=['NSE Nifty 100 TRI','NSE Nifty Midcap 150 TRI','NSE Nifty Smallcap 250 TRI'];
-let LIVE_FACS=null;
-function liveFactors(T){if(LIVE_FACS&&LIVE_FACS.T===T)return LIVE_FACS;const f=LIVE_FAC.map(n=>liveBenchSeries(n,T));return LIVE_FACS={T,f:f.every(Boolean)?f:null};}
-function liveStyleAt(s,end,days=252){ // daily returns over ~1 year; exact least squares on the 3×3 moments, weights on a 5% grid
-  const F=liveFactors(LIVE_T??lday(window.TCR_NAV.latest_nav_date)).f;if(!F||!s)return null;
-  const z=lidx(s,end);if(z<days||end-s.days[z]>10)return null;
-  const R=[],X=[[],[],[]];
-  for(let i=z-days+1;i<=z;i++){const a=s.days[i-1],b=s.days[i];const xs=F.map(f=>{const xa=lon(f,a),xb=lon(f,b);return fin(xa)&&fin(xb)&&xa>0?xb/xa-1:NaN;});
-    if(xs.some(x=>!fin(x)))continue;R.push(s.vals[i]/s.vals[i-1]-1);xs.forEach((x,j)=>X[j].push(x));}
-  const n=R.length;if(n<days*0.8)return null;
-  const mean=a=>a.reduce((p,q)=>p+q,0)/a.length,mr=mean(R),mx=X.map(mean);
-  const cov=(a,ma,b,mb)=>{let t=0;for(let k=0;k<n;k++)t+=(a[k]-ma)*(b[k]-mb);return t/n;};
-  const vR=cov(R,mr,R,mr),cR=X.map((x,j)=>cov(R,mr,x,mx[j])),S=X.map((x,i)=>X.map((y,j)=>cov(x,mx[i],y,mx[j])));
-  let best=null;
-  for(let i=0;i<=20;i++)for(let j=0;j<=20-i;j++){const w=[i/20,j/20,(20-i-j)/20];let q=vR;
-    for(let a=0;a<3;a++){q-=2*w[a]*cR[a];for(let b=0;b<3;b++)q+=w[a]*w[b]*S[a][b];}
-    if(!best||q<best.q)best={w,q};}
-  return{L:Math.round(best.w[0]*100),M:Math.round(best.w[1]*100),S:Math.round(best.w[2]*100),r2:vR>0?1-best.q/vR:0};
-}
-function liveStyle(code,T){const s=liveFund(code);if(!s)return null;const now=liveStyleAt(s,T),y1=liveStyleAt(s,lback(T,{years:1})),y3=liveStyleAt(s,lback(T,{years:3}));
-  const drift=(a,b)=>a&&b?(Math.abs(a.L-b.L)+Math.abs(a.M-b.M)+Math.abs(a.S-b.S))/2:null;return{now,y1,y3,d1:drift(now,y1),d3:drift(now,y3)};}
-
 // ── fund diagnostics from daily NAVs ──
 function liveMonthEnds(T,n){const t=ldate(T),o=[];for(let k=n;k>=1;k--){const mm=t.m-k+1,y=t.y+Math.floor(mm/12),m=((mm%12)+12)%12;o.push(LDAY(y,m,0));}return o;} // n month-ends before T's month
 function liveRollDist(s,bs,T,P,LB){ // monthly observation dates (independent-ish entry points)
@@ -488,129 +465,20 @@ function livePain(s,T,yrs=3){ // average fall below the running high, and share 
   let pk=s.vals[a],sum=0,under=0,n=0;for(let i=a;i<=z;i++){pk=Math.max(pk,s.vals[i]);const dd=s.vals[i]/pk-1;sum+=dd;if(dd<-0.02)under++;n++;}
   return{pain:-sum/n*100,under:under/n*100};
 }
-function liveConcentration(s,T,yrs=3){ // CAGR with the best / worst days removed (diagnostic path, not investable)
-  const a=lidx(s,lback(T,{years:yrs})),z=lidx(s,T);if(a<0||z-a<250)return null;
-  const r=[];for(let i=a+1;i<=z;i++)r.push(Math.log(s.vals[i]/s.vals[i-1]));const tot=r.reduce((x,y)=>x+y,0),so=[...r].sort((x,y)=>y-x),yr=(s.days[z]-s.days[a])/365;
-  const cagr=lg=>(Math.exp(lg/yr)-1)*100,top=k=>so.slice(0,k).reduce((x,y)=>x+y,0),bot=k=>so.slice(-k).reduce((x,y)=>x+y,0);
-  return{cagr:cagr(tot),exBest5:cagr(tot-top(5)),exBest10:cagr(tot-top(10)),exWorst5:cagr(tot-bot(5))};
-}
 function liveDownside(s,bs,T,n=36){ // months the benchmark fell
   if(!s||!bs)return null;const e=[...liveMonthEnds(T,n+1)];let down=0,less=0,pos=0,rel=0;
   for(let i=1;i<e.length;i++){const f0=lon(s,e[i-1]),f1=lon(s,e[i]),b0=lon(bs,e[i-1]),b1=lon(bs,e[i]);if(![f0,f1,b0,b1].every(fin)||e[i-1]<s.days[0])continue;
     const fr=f1/f0-1,br=b1/b0-1;if(br<0){down++;if(fr>br)less++;if(fr>0)pos++;rel+=(fr-br)*100;}}
   return down>=4?{down,less,pos,relAvg:rel/down,share:less/down*100}:null;
 }
-function liveIntel(name){ // everything the drawer card and the signals need, at the date shown
+function liveIntel(name){ // what the drawer readings need, at the date shown
   const c=LIVE_MAP&&LIVE_MAP.get(name),s=c&&liveFund(c);if(!s)return null;
   const T=LIVE_T??lday(window.TCR_NAV.latest_nav_date),res=RES[name];
   const bn=res?benchKeyOf(fundBench(name,res.cat))||fundBench(name,res.cat):null,bs=bn?liveBenchSeries(bn,T):null;
   const cy=liveCycles(s,T),bcy=bs?liveCycles(bs,T):null;
   return{T,bn,r1:liveRollDist(s,bs,T,1,LIVE_RR_LB),r3:liveRollDist(s,bs,T,3,Math.max(LIVE_RR_LB,5)),pain:livePain(s,T),bpain:bs?livePain(bs,T):null,
-    conc:liveConcentration(s,T),bconc:bs?liveConcentration(bs,T):null,down:liveDownside(s,bs,T),cy,bcy,style:/^Equity/.test(res?.homeCat||res?.cat||'')?liveStyle(c,T):null,mgr:liveMgrChange(name)};
+    down:liveDownside(s,bs,T),cy,bcy,mgr:liveMgrChange(name)};
 }
-function liveTags(name,I){ // behaviour fingerprint (a description, not a score)
-  const t=[],d=RES[name]?.disp||{},uc=toN(d['UPSIDE CAPTURE']),dc=toN(d['DOWNSIDE CAPTURE']);
-  if(I.r1&&I.r1.pos>=85&&I.r1.beat!=null&&I.r1.beat>=60&&I.pain&&I.bpain&&I.pain.pain<=I.bpain.pain)t.push(['Consistent compounder','positive in '+I.r1.pos.toFixed(0)+'% of 1Y windows, beat its benchmark in '+I.r1.beat.toFixed(0)+'%, shallower falls than the benchmark']);
-  if((fin(dc)&&dc<85&&I.down&&I.down.share>=60)||(I.down&&I.down.share>=80))t.push(['Defensive','fell less than the benchmark in '+(I.down?I.down.less+' of '+I.down.down:'most')+' down months'+(fin(dc)?', downside capture '+dc.toFixed(0):'')]);
-  if(fin(uc)&&fin(dc)&&uc>=110&&dc>=105)t.push(['High beta','upside capture '+uc.toFixed(0)+', downside capture '+dc.toFixed(0)+': amplifies the market both ways']);
-  if(I.conc&&I.bconc){const f=I.conc.cagr-I.conc.exBest10,b=I.bconc.cagr-I.bconc.exBest10;  // CAGR lost without the 10 best days, fund vs benchmark
-    if(f>b+3)t.push(['Return concentrated','losing its 10 best days cuts 3Y CAGR by '+f.toFixed(1)+' pts vs '+b.toFixed(1)+' for the benchmark']);}
-  const last=I.cy?.cycles?.filter(x=>x.recovered).slice(-1)[0],blast=I.bcy?.cycles?.filter(x=>x.recovered).slice(-1)[0];
-  if(last&&blast&&Math.abs(last.peak-blast.peak)<120&&(last.recovered-last.trough)<(blast.recovered-blast.trough)*0.8)t.push(['Recovery specialist','recovered its last major fall in '+Math.round((last.recovered-last.trough)/30.44)+' months vs '+Math.round((blast.recovered-blast.trough)/30.44)+' for the benchmark']);
-  if(I.r1&&I.r1.beat!=null&&I.r1.beat<25&&RES[name]&&toN(RES[name].rawTr['3 YEARS'])>0)t.push(['Inconsistent','beat its benchmark in only '+I.r1.beat.toFixed(0)+'% of 1Y windows']);
-  if(I.style&&I.style.d1!=null&&I.style.d1>=30&&I.style.now.r2>=0.85&&I.style.y1&&I.style.y1.r2>=0.85)t.push(['Style drift','effective large/mid/small mix moved '+I.style.d1.toFixed(0)+' pts in a year']);
-  return t;
-}
-function liveIntelSection(name){
-  if(!LIVE_HIST_READY||!window.TCR_NAV)return'';const I=liveIntel(name);if(!I)return'';
-  const p=v=>fin(v)?v.toFixed(1)+'%':'—',col=v=>fin(v)&&v<0?'var(--red)':'var(--green)',tags=liveTags(name,I);
-  const tg=tags.length?tags.map(([a,b])=>`<span title="${eh(b)}" style="display:inline-block;margin:0 6px 6px 0;padding:2px 8px;border-radius:10px;background:var(--bluelt);color:var(--blue);font-size:.66rem;font-weight:600;cursor:help">${a}</span>`).join(''):'<span style="color:var(--muted);font-size:.66rem">No distinctive pattern.</span>';
-  const r=(x,l)=>x?dMini(l+' median',p(x.med),col(x.med))+dMini(l+' worst',p(x.worst),col(x.worst))+dMini(l+' positive',x.pos.toFixed(0)+'%')+dMini(l+' beat bench',x.beat!=null?x.beat.toFixed(0)+'%':'—'):'';
-  const st=I.style,sty=st&&st.now?`${st.now.L.toFixed(0)}/${st.now.M.toFixed(0)}/${st.now.S.toFixed(0)}`:'—',sty1=st&&st.y1?`${st.y1.L.toFixed(0)}/${st.y1.M.toFixed(0)}/${st.y1.S.toFixed(0)}`:'—',sty3=st&&st.y3?`${st.y3.L.toFixed(0)}/${st.y3.M.toFixed(0)}/${st.y3.S.toFixed(0)}`:'—';
-  const h=liveTSHistory(name),rep=h.length?h[h.length-1].v:null,mand=LIVE_MANDATE[RES[name]?.homeCat];
-  let mandTxt='';if(rep&&mand){const chk=Array.isArray(mand[0])?mand:[mand];const bad=chk.filter(([i,min])=>fin(rep[i])&&rep[i]<min);mandTxt=bad.length?`<span style="color:var(--red)">below SEBI minimum: ${bad.map(([i,min])=>['','large','mid','small'][i]+' '+rep[i].toFixed(1)+'% (min '+min+'%)').join(', ')}</span>`:'<span style="color:var(--green)">within SEBI minimums</span>';}
-  const mg=I.mgr?(I.mgr.none?`no change in ${I.mgr.months} monthly files`:`<b style="color:var(--orange)">changed ${I.mgr.when}</b>: ${eh(I.mgr.from)} → ${eh(I.mgr.to)}`):'needs two monthly Top Schemes files';
-  return`<div class="drw-sec"><div class="drw-sec-lbl">🧭 Fund intelligence <span style="font-weight:400;color:var(--muted)">(daily NAVs to ${liveISO(I.T)}${I.bn?' · vs '+eh(I.bn):''})</span></div>
-  <div style="margin-bottom:4px">${tg}</div>
-  <div style="font-size:.64rem;color:var(--muted);margin:4px 0">Rolling returns, monthly entry points, last ${LIVE_RR_LB} years (3Y: last ${Math.max(LIVE_RR_LB,5)})</div>
-  <div class="d-mini-grid">${r(I.r1,'1Y')}${r(I.r3,'3Y')}</div>
-  <div class="d-mini-grid" style="margin-top:6px">${dMini('Pain index 3Y',I.pain?I.pain.pain.toFixed(1)+'%':'—')}${dMini('Bench pain 3Y',I.bpain?I.bpain.pain.toFixed(1)+'%':'—')}
-  ${dMini('Days >2% below high',I.pain?I.pain.under.toFixed(0)+'%':'—')}${dMini('Down months fell less',I.down?I.down.less+' of '+I.down.down:'—')}
-  ${dMini('3Y CAGR · w/o 10 best days',I.conc?p(I.conc.cagr)+' · '+p(I.conc.exBest10):'—')}${dMini('Bench · w/o 10 best days',I.bconc?p(I.bconc.cagr)+' · '+p(I.bconc.exBest10):'—')}</div>
-  <div style="font-size:.68rem;margin-top:8px;line-height:1.6">
-   <div><span style="color:var(--muted)">Style from NAV (large/mid/small):</span> now <b>${sty}</b> · 1Y ago ${sty1} · 3Y ago ${sty3}${st&&st.now?` <span style="color:var(--muted)">(fit R² ${st.now.r2.toFixed(2)}${st.d1!=null?', drift '+st.d1.toFixed(0)+' pts in 1Y':''})</span>`:''}</div>
-   <div><span style="color:var(--muted)">Reported portfolio:</span> ${rep?`${fin(rep[1])?rep[1].toFixed(0):'—'}/${fin(rep[2])?rep[2].toFixed(0):'—'}/${fin(rep[3])?rep[3].toFixed(0):'—'} ${mandTxt}`:'—'}</div>
-   <div><span style="color:var(--muted)">Fund manager:</span> ${rep?eh(rep[0]):'—'} · ${mg}</div></div></div>`;
-}
-
-// ── signals ──
-function liveSignalRows(){
-  const D=LIVE_SH.dates,L=D[D.length-1],at=k=>{const t=lback(L,{months:k});let b=null;for(const d of D)if(d<=t)b=d;return b;};
-  const d6=at(6),d12=at(12),H=LIVE_SH.H,pos=v=>v&&v[5]&&v[6]>1?1-(v[5]-1)/(v[6]-1):NaN;
-  const byCat={};for(const r of allResults)if(fin(r.composite))(byCat[r.cat]=byCat[r.cat]||[]).push(r);
-  const T=L,mrows={};for(const x of liveMonthlyRows(T))mrows[x['SCHEME NAME']]=x;
-  const lastM=livePeriods(T,'M',7).slice(0,6).map(p=>p.key),pil=[['Trailing',1,LIVE_W.t],['Calendar',2,LIVE_W.c],['Risk',3,LIVE_W.r],['Consistency',4,LIVE_W.k]];
-  const rows=[];
-  for(const[cat,rs]of Object.entries(byCat)){
-    const r3=rs.map(r=>r.rawTr['3 YEARS']),r6=rs.map(r=>r.rawTr['6 MONTHS']),bn=getBench(cat),bm=mrows[benchKeyOf(bn)||bn];
-    for(const r of rs){
-      const now=H[L]?.[r.name],p6=d6!=null?H[d6]?.[r.name]:null,p12=d12!=null?H[d12]?.[r.name]:null;if(!now)continue;
-      const fm=mrows[r.name];let hits=null,ok=0,ex6=null;
-      if(fm&&bm){const ks=lastM.filter(k=>fin(fm[k])&&fin(bm[k]));if(ks.length>=6){ok=ks.length;hits=ks.filter(k=>fm[k]>bm[k]).length;
-        ex6=(ks.reduce((a,k)=>a*(1+fm[k]/100),1)-ks.reduce((a,k)=>a*(1+bm[k]/100),1))*100;}}
-      let drv='—';if(p6){const ds=pil.map(([l,i,w])=>fin(now[i])&&fin(p6[i])?[l,(now[i]-p6[i])*w]:null).filter(Boolean).sort((a,b)=>Math.abs(b[1])-Math.abs(a[1]));if(ds[0])drv=ds[0][0]+' '+(ds[0][1]>=0?'+':'')+ds[0][1].toFixed(1);}
-      rows.push({n:r.name,cat:r.catLbl||cat,s:now[0],ds6:p6?now[0]-p6[0]:NaN,ds12:p12?now[0]-p12[0]:NaN,pos:pos(now),pos6:pos(p6),pos12:pos(p12),
-        rk:now[5]+'/'+now[6],rk6:p6?p6[5]+'/'+p6[6]:'—',rk12:p12?p12[5]+'/'+p12[6]:'—',p3:lpct(r.rawTr['3 YEARS'],r3),p6m:lpct(r.rawTr['6 MONTHS'],r6),hits,ok,ex6,drv});
-    }
-  }
-  return rows;
-}
-function liveSignals(){
-  if(!LIVE_SH||LIVE_SH.sig!==liveSHSig())
-    return`<p class="lm-p">Signals need the score history (TCR re-scored at past month-ends).</p><button class="lp-btn" onclick="liveBuildScoreHistory().then(()=>liveModal('Signals',liveSignals()))">Build score history (~1 minute)</button>`;
-  const rows=liveSignalRows(),L=LIVE_SH.dates[LIVE_SH.dates.length-1];
-  // every signal needs evidence from returns as well as from the score; missing data never qualifies
-  const rising=rows.filter(r=>r.ds6>=10&&r.pos>=0.6&&fin(r.p6m)&&r.p6m>=0.5&&r.ex6!=null&&r.ex6>0).sort((a,b)=>b.ds6-a.ds6).slice(0,25);
-  const turn=rows.filter(r=>fin(r.p3)&&r.p3<0.5&&fin(r.pos12)&&r.pos12<0.4&&r.ds6>=8&&fin(r.p6m)&&r.p6m>=0.75&&r.hits!=null&&r.hits>=4).sort((a,b)=>b.ds6-a.ds6).slice(0,25);
-  const fading=rows.filter(r=>r.pos>=0.6&&r.ds6<=-10).sort((a,b)=>a.ds6-b.ds6).slice(0,25);
-  const early=[],recov=[],drift=[],mgr=[];
-  for(const r of rows){
-    const I=liveIntel(r.n);if(!I)continue;
-    if(r.pos>=0.6&&!(r.ds6<=-10)){const why=[];
-      if(fin(r.p6m)&&r.p6m<0.5)why.push('6M return below category median');
-      if(r.hits!=null&&r.hits<=2)why.push(`beat benchmark in only ${r.hits}/6 months`);
-      if(I.cy&&I.bcy&&I.cy.current<I.bcy.current-3)why.push(`${(-I.cy.current).toFixed(1)}% below its high vs ${(-I.bcy.current).toFixed(1)}% for the benchmark`);
-      if(I.down&&I.down.share<40)why.push(`fell less than the benchmark in only ${I.down.less}/${I.down.down} down months`);
-      if(why.length>=2)early.push({...r,why:why.join('; ')});}
-    const big=I.cy?.cycles?.filter(x=>x.fall<=-15&&x.peak>=lback(I.T,{years:3})).slice(-1)[0];
-    if(big){const s=liveFund(LIVE_MAP.get(r.n)),pk=lon(s,big.peak),tr=lon(s,big.trough),nw=lon(s,I.T),rec=(nw-tr)/(pk-tr)*100;
-      let brec=null;const bn=I.bn&&liveBenchSeries(I.bn,I.T);if(bn){const bp=lon(bn,big.peak),bt=lon(bn,big.trough),bw=lon(bn,I.T);if([bp,bt,bw].every(fin)&&bp>bt)brec=(bw-bt)/(bp-bt)*100;}
-      if(rec>=80&&(brec==null||rec>brec))recov.push({...r,fall:big.fall,rec,brec,mo:Math.round(((big.recovered||I.T)-big.trough)/30.44),done:!!big.recovered});}
-    if(I.style&&I.style.d1!=null&&I.style.d1>=30&&I.style.now.r2>=0.85&&I.style.y1&&I.style.y1.r2>=0.85)drift.push({...r,st:I.style});
-    if(I.mgr&&!I.mgr.none)mgr.push({...r,m:I.mgr});
-  }
-  const head=(extra)=>`<tr><th>Fund</th><th>Category</th><th>Score</th><th>Δ 6M</th><th>Driver</th><th>Rank now</th><th>6M ago</th><th>12M ago</th>${extra||''}</tr>`;
-  const base=r=>`<td>${lnk(r.n)}</td><td>${eh(r.cat)}</td><td>${lf(r.s)}</td><td class="${r.ds6>=0?'lm-up':'lm-dn'}">${lf(r.ds6)}</td><td>${r.drv}</td><td>${r.rk}</td><td>${r.rk6}</td><td>${r.rk12}</td>`;
-  const pc=v=>fin(v)?Math.round(v*100):'—',ex=r=>r.ex6!=null?((r.ex6>=0?'+':'')+r.ex6.toFixed(1)):'—';
-  const tbl=(list,ext,cell)=>list.length?`<table class="lm-t">${head(ext)}${list.map(r=>`<tr>${base(r)}${cell?cell(r):''}</tr>`).join('')}</table>`:'<p class="lm-p">None right now.</p>';
-  const st=x=>x?`${x.L.toFixed(0)}/${x.M.toFixed(0)}/${x.S.toFixed(0)}`:'—';
-  return`<p class="lm-p">Signals from TCR's own scores at past month-ends (to ${liveISO(L)}), each confirmed by the fund's actual returns. Click a fund to open it. "Driver" = the pillar that moved the score most over 6 months (points of final score).</p>
-  <h4>🚀 Rising stars <span class="lm-s">score up ≥10 in 6 months · now top 40% of category · 6M return at or above category median · ahead of benchmark over 6 months</span></h4>
-  ${tbl(rising,'<th>6M pct</th><th>6M vs bench</th>',r=>`<td>${pc(r.p6m)}</td><td class="${r.ex6>=0?'lm-up':'lm-dn'}">${ex(r)}</td>`)}
-  <h4>🔄 Turnaround candidates <span class="lm-s">weak 3Y record (bottom half) · was bottom 40% a year ago · score up ≥8 in 6 months · top-quartile 6M return · beat benchmark in ≥4 of the last 6 months</span></h4>
-  ${tbl(turn,'<th>3Y pct</th><th>6M pct</th><th>Months beat</th><th>6M vs bench</th>',r=>`<td>${pc(r.p3)}</td><td>${pc(r.p6m)}</td><td>${r.hits}/6</td><td class="${r.ex6>=0?'lm-up':'lm-dn'}">${ex(r)}</td>`)}
-  <h4>⚠️ Fading <span class="lm-s">still top 40% · score down ≥10 in 6 months</span></h4>${tbl(fading)}
-  <h4>🟠 Early deterioration <span class="lm-s">top 40%, not yet fading, but at least two warning signs in its returns</span></h4>
-  ${tbl(early.sort((a,b)=>a.ds6-b.ds6).slice(0,25),'<th>Warning signs</th>',r=>`<td style="white-space:normal;max-width:380px">${eh(r.why)}</td>`)}
-  <h4>💪 Recovery leaders <span class="lm-s">fell ≥15% in the last 3 years and has recovered ≥80% of it, faster than its benchmark</span></h4>
-  ${tbl(recov.sort((a,b)=>b.rec-a.rec).slice(0,25),'<th>Fall</th><th>Recovered</th><th>Bench recovered</th><th>Months</th>',r=>`<td class="lm-dn">${r.fall.toFixed(1)}%</td><td>${r.rec>=100?'new high':r.rec.toFixed(0)+'%'}</td><td>${r.brec!=null?(r.brec>=100?'new high':r.brec.toFixed(0)+'%'):'—'}</td><td>${r.mo}${r.done?'':'+'}</td>`)}
-  <h4>🧭 Style drift <span class="lm-s">effective large/mid/small mix from daily NAV returns moved ≥30 pts in a year (fit R² ≥ 0.85 at both dates)</span></h4>
-  ${tbl(drift.sort((a,b)=>b.st.d1-a.st.d1).slice(0,25),'<th>Now L/M/S</th><th>1Y ago</th><th>3Y ago</th><th>Drift</th>',r=>`<td>${st(r.st.now)}</td><td>${st(r.st.y1)}</td><td>${st(r.st.y3)}</td><td>${r.st.d1.toFixed(0)} pts</td>`)}
-  <h4>👤 Fund manager changes <span class="lm-s">between monthly Top Schemes files (${Object.keys(LIVE_TS).length} saved so far)</span></h4>
-  ${tbl(mgr,'<th>When</th><th>From → to</th>',r=>`<td>${r.m.when}</td><td style="white-space:normal">${eh(r.m.from)} → ${eh(r.m.to)}</td>`)}
-  <h4>🧪 Does TCR pick winners?</h4>${liveBacktest()}`;
-}
-
 // ── backtest: score levels, score changes, market conditions ──
 function liveBacktest(){
   const D=LIVE_SH.dates,L=D[D.length-1],H=LIVE_SH.H,cat={};for(const r of allResults)cat[r.name]=r.catLbl||r.cat;
@@ -649,93 +517,170 @@ function liveBacktest(){
 }
 
 
-// ── ⚖ Score mix (Actions menu, password): alternative pillar designs tested in the backtest ──
-// Classic = TCR as built. Stable = Consistency rebuilt with rolling returns, more weight on it.
-// Protective = a Protection pillar (downside behaviour) instead of Risk. Custom = your weights.
-const LIVE_MIXES={
-  classic:{label:'Classic (TCR as built)',w:{T:.20,C:.40,R:.20,K:.20}},
-  stable:{label:'Stable: Consistency + rolling',w:{T:.20,C:.30,R:.10,KX:.40}},
-  protective:{label:'Protective: Protection replaces Risk',w:{T:.15,C:.25,P:.30,K:.30}},
+// ── ⚖ Score version (Actions menu). Default: Risk = volatility (Std Dev of 36 monthly returns,
+// percentile within category, lower = better). "Original" = TCR's Sortino/capture Risk, unchanged.
+// Only the Risk pillar differs; weights, other pillars and ratings work as built.
+let LIVE_RISKV=lsGet('tcr_riskv','sd')==='orig'?'orig':'sd';
+function liveSDRisk(){return LIVE_RISKV==='sd';}
+const LIVE_RISK_TXT='Risk Score = volatility: Std Dev of the last 36 monthly returns, percentile vs category peers (lower volatility = higher score). Imputed funds capped at 60.';
+let LIVE_RKA=null;                        // the lookups of the rkScores call in progress
+function liveRiskSD(n){const A=LIVE_RKA;if(!A)return NaN;const cy=toN(A.cyL[n]?.['STANDARD DEV']);if(!missingSD(cy))return cy;const tr=toN(A.trL?.[n]?.['STANDARD DEV']);return missingSD(tr)?NaN:tr;}
+const _liveRkScores=rkScores,_liveRkScoresWith=rkScoresWith,_liveCapCtx=capCtx,_liveRiskComposite=riskComposite;
+rkScores=function(catFunds,cyL,trL){const k=LIVE_RKA;LIVE_RKA={cyL,trL};try{return _liveRkScores.apply(this,arguments);}finally{LIVE_RKA=k;}};
+rkScoresWith=function(catFunds,cyL,trL){const k=LIVE_RKA;LIVE_RKA={cyL,trL};try{return _liveRkScoresWith.apply(this,arguments);}finally{LIVE_RKA=k;}};
+// peers' Std Devs travel in the capture context; capture scoring is off in this version, so a missing
+// Std Dev is imputed with the category median (capped at 60) exactly as TCR does without captures
+// (fewer than 3 peers with a Std Dev → all funds, as TCR does for its own peer pools)
+const LIVE_SDALL=new WeakMap();
+function liveSDAll(){const A=LIVE_RKA;if(!A||!A.cyL)return[];let v=LIVE_SDALL.get(A.cyL);if(!v){v=[...new Set([...Object.keys(A.cyL),...Object.keys(A.trL||{})])].map(liveRiskSD).filter(x=>x>0);LIVE_SDALL.set(A.cyL,v);}return v;}
+capCtx=function(p){const c=_liveCapCtx(p);if(liveSDRisk()){c.on=false;c._sdPeers=(p||[]).map(liveRiskSD).filter(v=>v>0);if(c._sdPeers.length<3)c._sdPeers=liveSDAll();}return c;};
+riskComposite=function(d,ctx){
+  if(!liveSDRisk())return _liveRiskComposite(d,ctx);
+  const sd=toN(d['STANDARD DEV']),peers=ctx&&ctx._sdPeers||[];
+  d['_sdPct']=missingSD(sd)||!peers.length?NaN:percentileRank(sd,peers,false);return d['_sdPct'];
 };
-let LIVE_MIX=lsGet('tcr_mix','classic'),LIVE_MIXW=(()=>{try{return JSON.parse(lsGet('tcr_mixw','null'))}catch(e){return null}})();
-const liveMixW=()=>LIVE_MIX==='custom'&&LIVE_MIXW?LIVE_MIXW:(LIVE_MIXES[LIVE_MIX]||LIVE_MIXES.classic).w;
-function liveMonthVal(s,y,m){ // NAV at month-end, only if the fund published in that month
-  const d=LDAY(y,m+1,0),i=lidx(s,d);return i>=0&&s.days[i]>=LDAY(y,m,1)?s.vals[i]:NaN;}
-let LIVE_MIXM=null;
-function liveMixMeasures(T){ // per fund, category percentiles of the extra measures, as of T
-  const key=T+'|'+(allResults||[]).length;if(LIVE_MIXM&&LIVE_MIXM.key===key)return LIVE_MIXM.v;
-  const t=ldate(T),eY=t.y,eM=t.m-1; // last complete month-end before T's month... use the month-end on/before T
-  const meY=ldate(LDAY(t.y,t.m+1,0)).y,lastM=LDAY(t.y,t.m+1,0)<=T?t.m:t.m-1;
-  const N=96,mkey=k=>{const mm=lastM-k,y=t.y+Math.floor(mm/12),m=((mm%12)+12)%12;return[y,m];};   // k=0 → latest month-end ≤ T
-  const byCat={};for(const r of allResults)if(r.kind==='active'&&LIVE_MAP)(byCat[r.cat]=byCat[r.cat]||[]).push(r);
-  const out={};
-  for(const rs of Object.values(byCat)){
-    const F=rs.map(r=>{const c=LIVE_MAP.get(r.name),s=c?liveFund(c):null;return{n:r.name,v:s?Array.from({length:N+1},(_,k)=>{const[y,m]=mkey(k);return liveMonthVal(s,y,m);}):null};}).filter(x=>x.v);
-    if(F.length<5)continue;
-    const med=a=>{const b=a.filter(fin).sort((x,y)=>x-y);return b.length?b[b.length>>1]:NaN;},avg=a=>{const b=a.filter(fin);return b.length?b.reduce((x,y)=>x+y,0)/b.length:NaN;};
-    // rolling windows: start k (months back) → return over 12 / 36 months
-    const ret=(v,k,h)=>fin(v[k])&&fin(v[k-h])&&v[k]>0?(h===12?v[k-h]/v[k]-1:Math.pow(v[k-h]/v[k],12/h)-1):NaN;
-    const m={};F.forEach(f=>m[f.n]={w1:[],q3:[],dm:0,dl:0,fr:[],cr:[]});
-    for(let k=12;k<=60;k++){const r=F.map(f=>ret(f.v,k,12)),md=med(r);F.forEach((f,i)=>{if(fin(r[i]))m[f.n].w1.push(r[i]-md);});}
-    for(let k=36;k<=84;k++){const r=F.map(f=>ret(f.v,k,36)),ok=r.filter(fin).sort((a,b)=>a-b);
-      F.forEach((f,i)=>{if(!fin(r[i]))return;const p=ok.filter(x=>x<r[i]).length/((ok.length-1)||1);m[f.n].q3.push(p>=.75?100:p>=.5?75:p>=.25?40:0);});}
-    for(let k=1;k<=36;k++){const r=F.map(f=>fin(f.v[k-1])&&fin(f.v[k])?f.v[k-1]/f.v[k]-1:NaN),ca=avg(r);
-      F.forEach((f,i)=>{if(!fin(r[i])||!fin(ca))return;const x=m[f.n];x.fr.push(r[i]);x.cr.push(ca);if(ca<0){x.dm++;if(r[i]>ca)x.dl++;}});}
-    for(const f of F){const x=m[f.n],v=f.v;
-      const seg=(n)=>v.slice(0,n+1).reverse().filter(fin);
-      const s3=seg(36),s5=seg(60);let pk=-Infinity,pain=0,uw=0,n3=0,n5=0;
-      for(const y of s3){pk=Math.max(pk,y);pain+=1-y/pk;n3++;}pk=-Infinity;for(const y of s5){pk=Math.max(pk,y);if(y/pk-1<-0.05)uw++;n5++;}
-      const down=x.fr.map((r,i)=>[r,x.cr[i]]).filter(([,c])=>c<0),annz=a=>Math.exp(a.reduce((p,[r])=>p+Math.log1p(r),0)/a.length*12)-1,annc=a=>Math.exp(a.reduce((p,[,c])=>p+Math.log1p(c),0)/a.length*12)-1;
-      out[f.n]={worst1:x.w1.length>=24?Math.min(...x.w1):NaN,rr3q:x.q3.length>=24?avg(x.q3):NaN,dhit:x.dm>=4&&x.fr.length>=30?x.dl/x.dm:NaN,
-        dcap:down.length>=4&&x.fr.length>=30?-(annz(down)/annc(down)):NaN,pain:n3>=33?-(pain/n3):NaN,uw:n5>=54?-(uw/n5):NaN,cat:rs[0].cat};}
-  }
-  // category percentiles
-  const pc={};const cats={};for(const[n,o]of Object.entries(out))(cats[o.cat]=cats[o.cat]||[]).push(n);
-  for(const ns of Object.values(cats))for(const k of['worst1','rr3q','dhit','dcap','pain','uw']){const vals=ns.map(n=>out[n][k]);ns.forEach(n=>{(pc[n]=pc[n]||{})[k]=fin(out[n][k])?lpct(out[n][k],vals)*100:NaN;});}
-  LIVE_MIXM={key,v:pc};return pc;
+function liveRescore(){} // hook kept for older patched files (score mixes were removed)
+function liveVersionDialog(){
+  const opt=(k,l,d)=>`<label style="display:block;margin:10px 0;cursor:pointer"><input type="radio" name="lrv" value="${k}" ${LIVE_RISKV===k?'checked':''}> <b>${l}</b><div class="lm-s" style="margin-left:22px">${d}</div></label>`;
+  liveModal('⚖ Score version',`<p class="lm-p">Only the Risk pillar differs. Weights stay Trailing 20 · Calendar 40 · Risk 20 · Consistency 20.</p>
+  ${opt('sd','Current: Risk = volatility','Std Dev of the last 36 monthly returns, percentile within the category (lower = higher score). In the backtest it predicted smaller future falls better than the original Risk, at the same future return, and it does not repeat past returns (Sortino has past return inside it).')}
+  ${opt('orig','Classic (original)','Sortino 50% + downside capture 30% + upside capture 20% (Sortino 75% + Std Dev quartile 25% where captures are missing). TCR exactly as built.')}
+  <div style="margin-top:12px"><button class="lp-btn" onclick="liveVersionApply()">Apply</button></div>`);
 }
-function liveRescore(){
-  if(LIVE_MIX==='classic'||!LIVE_ON||!LIVE_HIST_READY||!window.TCR_NAV||!allResults)return;
-  const T=LIVE_T??lday(window.TCR_NAV.latest_nav_date),M=liveMixMeasures(T),W=liveMixW();
-  const byCat={};for(const r of allResults)if(fin(r.composite))(byCat[r.cat]=byCat[r.cat]||[]).push(r);
-  const wav=pairs=>{let a=0,b=0;for(const[v,w]of pairs)if(fin(v)&&w>0){a+=v*w;b+=w;}return b?a/b:NaN;};
-  for(const rs of Object.values(byCat)){
-    const kv=rs.map(r=>r.consistency);
-    for(const r of rs){const m=M[r.name]||{};r.consClassic??=r.consistency;
-      const kp=fin(r.consClassic)?lpct(r.consClassic,rs.map(x=>x.consClassic??x.consistency))*100:NaN;
-      r._kx=wav([[kp,.5],[m.worst1,.3],[m.rr3q,.2]]);r._prot=wav([[m.dcap,.30],[m.pain,.25],[m.dhit,.25],[m.uw,.20]]);}
-    const kx=rs.map(r=>r._kx),pr=rs.map(r=>r._prot);
-    for(const r of rs){r.consistencyX=fin(r._kx)?lpct(r._kx,kx)*100:NaN;r.protection=fin(r._prot)?lpct(r._prot,pr)*100:NaN;
-      if(W.KX)r.consistency=r.consistencyX; else r.consistency=r.consClassic;
-      r.composite=(!fin(r.trailing)&&!fin(r.calendar))?NaN:wav([[r.trailing,W.T||0],[r.calendar,W.C||0],[r.risk,W.R||0],[r.consClassic,W.K||0],[r.consistencyX,W.KX||0],[r.protection,W.P||0]]);}
-    const peers=rs.filter(r=>r.kind==='active'&&!r.judgedVs&&fin(r.composite)).map(r=>r.composite);
-    for(const r of rs){if(!fin(r.composite))continue;r.pct=pctRank(r.composite,peers);r.rating=ratingLbl(r.pct);}
-  }
-}
-function liveMixDialog(){
-  const pw=prompt('Score mix password');if(pw===null)return;if(pw!=='1201'){alert('Wrong password');return;}
-  const w=liveMixW(),cw=LIVE_MIXW||{T:.2,C:.4,R:.2,K:.2,KX:0,P:0};
-  const opt=(k,l,d)=>`<label style="display:block;margin:8px 0;cursor:pointer"><input type="radio" name="lmx" value="${k}" ${LIVE_MIX===k?'checked':''}> <b>${l}</b><div class="lm-s" style="margin-left:22px">${d}</div></label>`;
-  const inp=(k,l)=>`<label style="display:inline-block;margin:4px 12px 4px 0">${l} <input id="lmx-${k}" type="number" min="0" max="100" step="5" value="${Math.round((cw[k]||0)*100)}" style="width:56px;padding:3px 5px;border:1px solid var(--border);border-radius:4px;background:var(--bg);color:var(--text)">%</label>`;
-  liveModal('⚖ Score mix',`<p class="lm-p">Changes how the four pillar scores are combined into the TCR Score and rating. Pillars themselves are unchanged; "Consistency + rolling" and "Protection" are added from the NAV history. Backtest results (2015–2026) are in the report.</p>
-  ${opt('classic','Classic: Trailing 20 · Calendar 40 · Risk 20 · Consistency 20','TCR as built.')}
-  ${opt('stable','Stable: Trailing 20 · Calendar 30 · Risk 10 · Consistency+rolling 40','Consistency = 50% your quartile points + 30% worst rolling 1-year vs category + 20% rolling 3-year quartile points. Most stable ratings: 71% of top funds still top 40% three years later (Classic 66%).')}
-  ${opt('protective','Protective: Trailing 15 · Calendar 25 · Protection 30 · Consistency 30','Protection = downside capture vs category 30% + pain index 25% + down months beating the category 25% + time more than 5% below its high 20%. Top-rated funds stop falling more than their category over 5 years (−0.47 → +0.06 pts) at about the same 5-year return.')}
-  ${opt('custom','Custom weights','')}
-  <div style="margin-left:22px">${inp('T','Trailing')}${inp('C','Calendar')}${inp('R','Risk')}${inp('K','Consistency')}${inp('KX','Consistency+rolling')}${inp('P','Protection')}</div>
-  <div style="margin-top:12px"><button class="lp-btn" onclick="liveMixApply()">Apply</button> <span class="lm-s">Ratings, ranks, signals and score history follow the chosen mix.</span></div>`);
-}
-async function liveMixApply(){
-  const v=document.querySelector('input[name=lmx]:checked')?.value||'classic';
-  if(v==='custom'){const g=k=>Math.max(0,+document.getElementById('lmx-'+k).value||0)/100;const w={T:g('T'),C:g('C'),R:g('R'),K:g('K'),KX:g('KX'),P:g('P')};
-    const sum=Object.values(w).reduce((a,b)=>a+b,0);if(!sum){alert('Give at least one pillar a weight');return;}for(const k in w)w[k]/=sum;LIVE_MIXW=w;lsSet('tcr_mixw',JSON.stringify(w));}
-  if(v!=='classic'&&!LIVE_HIST_READY){await liveLoadHistory();}
-  LIVE_MIX=v;lsSet('tcr_mix',v);document.getElementById('live-modal')?.remove();LIVE_MIXM=null;
+async function liveVersionApply(){
+  const v=document.querySelector('input[name=lrv]:checked')?.value==='orig'?'orig':'sd';
+  document.getElementById('live-modal')?.remove();if(v===LIVE_RISKV)return;
+  LIVE_RISKV=v;lsSet('tcr_riskv',v);LIVE_DIRC.clear();LIVE_SIGST=null;liveVersionClass();
   if(cyRaw&&trRaw){await runModel(true);if(typeof applyFilters==='function')applyFilters();}
 }
-function liveMixBadge(){
-  const h=document.getElementById('hdr-meta');if(!h)return;h.querySelector('.live-mix')?.remove();
-  if(LIVE_MIX!=='classic'&&LIVE_ON)h.insertAdjacentHTML('beforeend',`<span class="hdr-n live-mix" title="Score mix: ${eh(LIVE_MIX==='custom'?'Custom':LIVE_MIXES[LIVE_MIX].label)}" style="background:rgba(230,150,40,.35)">Mix: ${LIVE_MIX==='custom'?'Custom':LIVE_MIX[0].toUpperCase()+LIVE_MIX.slice(1)}</span>`);
+function liveVersionClass(){document.documentElement.classList.toggle('lsd',liveSDRisk());}
+function liveVersionBadge(){
+  liveVersionClass();const h=document.getElementById('hdr-meta');if(!h)return;h.querySelector('.live-mix')?.remove();
+  if(!liveSDRisk())h.insertAdjacentHTML('beforeend','<span class="hdr-n live-mix" title="Score version: Classic (original) Risk = Sortino + captures" style="background:rgba(230,150,40,.35)">Classic (original)</span>');
+}
+function liveMonthVal(s,y,m){ // NAV at month-end, only if the fund published in that month
+  const d=LDAY(y,m+1,0),i=lidx(s,d);return i>=0&&s.days[i]>=LDAY(y,m,1)?s.vals[i]:NaN;}
+
+// ── Review layer: never changes the score ──
+// Direction = recent relative return (3M, 6M vs category) + change in upside capture vs the category
+// median (36M now minus 36M a year earlier), each a percentile within the category, averaged, re-ranked.
+const LIVE_MV=new Map();
+function liveMV(code){ // month-end NAVs by month index y*12+m
+  if(LIVE_MV.has(code))return LIVE_MV.get(code);const s=liveFund(code);let o=null;
+  if(s&&s.days.length){const a=ldate(s.days[0]),z=ldate(s.days[s.days.length-1]);o={first:a.y*12+a.m,v:[],s};
+    for(let k=o.first;k<=z.y*12+z.m;k++)o.v.push(liveMonthVal(s,Math.floor(k/12),k%12));}
+  LIVE_MV.set(code,o);return o;
+}
+const lmv=(o,k)=>o&&k>=o.first&&k-o.first<o.v.length?o.v[k-o.first]:NaN;
+const lmed=a=>{const b=a.filter(fin).sort((x,y)=>x-y),n=b.length;return n?(n%2?b[n>>1]:(b[n/2-1]+b[n/2])/2):NaN;};
+function lrp(a,hi=true){ // percentile rank within the array (average ties, 1/n … 1), NaN kept
+  const o=a.map(()=>NaN),x=a.map((v,i)=>[v,i]).filter(p=>fin(p[0])),n=x.length;if(!n)return o;
+  x.sort((p,q)=>hi?p[0]-q[0]:q[0]-p[0]);
+  for(let i=0;i<n;){let j=i;while(j+1<n&&x[j+1][0]===x[i][0])j++;const r=((i+j)/2+1)/n;for(let k=i;k<=j;k++)o[x[k][1]]=r;i=j+1;}
+  return o;
+}
+const liveBaseMonth=T=>{const t=ldate(T);return LDAY(t.y,t.m+1,0)<=T?t.y*12+t.m:t.y*12+t.m-1;}; // last month-end on/before T
+const LIVE_DIRC=new Map();
+function liveActiveByCat(){const o={};for(const r of allResults||[])if(r.kind==='active'&&LIVE_MAP&&LIVE_MAP.get(r.name))(o[r.cat]=o[r.cat]||[]).push(r.name);return o;}
+function liveDirAt(T){
+  const b=liveBaseMonth(T),key=b+'|'+(allResults||[]).length;if(LIVE_DIRC.has(key))return LIVE_DIRC.get(key);
+  const out={};
+  for(const ns of Object.values(liveActiveByCat())){
+    const F=ns.map(n=>({n,o:liveMV(LIVE_MAP.get(n))})).filter(f=>f.o&&fin(lmv(f.o,b)));if(F.length<2)continue;
+    const mon=F.map(f=>{const a=[];for(let j=0;j<48;j++){const x=lmv(f.o,b-j),y=lmv(f.o,b-j-1);a.push(fin(x)&&fin(y)&&y>0?x/y-1:NaN);}return a;});
+    const pm=[];for(let j=0;j<48;j++)pm.push(lmed(mon.map(a=>a[j])));
+    const ret=(f,l)=>{const x=lmv(f.o,b),y=lmv(f.o,b-l);return fin(x)&&fin(y)&&y>0?x/y-1:NaN;};
+    const capt=(a,j0)=>{let n=0,up=0,sf=0,sb=0;for(let j=j0;j<j0+36;j++){const x=a[j],y=pm[j];if(!fin(x)||!fin(y))continue;n++;if(y>0){up++;sf+=Math.log1p(x);sb+=Math.log1p(y);}}
+      if(n<33||up<3)return NaN;return(Math.exp(sf/up*12)-1)/(Math.exp(sb/up*12)-1);};
+    const sd=a=>{const x=a.slice(0,36).filter(fin);if(x.length<33)return NaN;const m=x.reduce((p,q)=>p+q,0)/x.length;return Math.sqrt(x.reduce((p,q)=>p+(q-m)**2,0)/(x.length-1)*12)*100;};
+    const r3=F.map(f=>ret(f,3)),r6=F.map(f=>ret(f,6)),uc=mon.map(a=>capt(a,0)),ucp=mon.map(a=>capt(a,12)),duc=uc.map((v,i)=>v-ucp[i]),s36=mon.map(sd);
+    const m3=lmed(r3),m6=lmed(r6),p3=lrp(r3),p6=lrp(r6),pd=lrp(duc);
+    const avg=F.map((_,i)=>{const v=[p3[i],p6[i],pd[i]].filter(fin);return v.length?v.reduce((p,q)=>p+q,0)/v.length:NaN;}),dir=lrp(avg),vp=lrp(s36,false),msd=lmed(s36);
+    F.forEach((f,i)=>{out[f.n]={dir:dir[i],rel3:fin(r3[i])?(r3[i]-m3)*100:NaN,rel6:fin(r6[i])?(r6[i]-m6)*100:NaN,uc:uc[i],duc:duc[i],sd:s36[i],sdMed:msd,volp:vp[i],noCap:!fin(duc[i])};});
+  }
+  LIVE_DIRC.set(key,out);return out;
+}
+const LIVE_LOWREL=/^Equity: Large Cap$|Balanced Advantage|BAF|Multi Asset|MAAF|Healthcare|Pharma/;
+const liveArrow=d=>!fin(d)?'':d>=2/3?'▲':d<1/3?'▼':'—';
+function liveReview(r,T){ // review facts for one fund at T
+  const X=liveDirAt(T)[r.name]||null,st=LIVE_SIGST&&LIVE_SIGST.sig===liveSHSig()?LIVE_SIGST.st:null;
+  const dirOn=!st||st.dir!=='Broken',slipOn=!st||st.slip!=='Broken';
+  const slip=slipOn&&X&&fin(r.pct)&&r.pct>=60&&fin(X.dir)&&X.dir<1/3;
+  const mgr=liveMgrChange(r.name),mgrNew=mgr&&!mgr.none&&lday(mgr.when)>=lback(T,{years:1})&&lday(mgr.when)<=T;
+  const h=liveTSHistory(r.name),rep=h.length?h[h.length-1].v:null,m=LIVE_MANDATE[r.homeCat||r.cat];let sebi=null;
+  if(rep&&m){const chk=Array.isArray(m[0])?m:[m];const bad=chk.filter(([i,min])=>fin(rep[i])&&rep[i]<min);sebi={ok:!bad.length,txt:bad.length?'below SEBI minimum: '+bad.map(([i,min])=>['','large','mid','small'][i]+' cap '+rep[i].toFixed(1)+'% (min '+min+'%)').join(', '):'within SEBI minimums',rep};}
+  return{X,dirOn,slipOn,st,slip,mgr,mgrNew,sebi,low:LIVE_LOWREL.test(r.cat||''),need:slip||mgrNew||(sebi&&!sebi.ok)};
+}
+
+// ── 📋 Signal check: is each signal still doing its job? (from the score history + NAV) ──
+// Evidence = the last 36 monthly start dates whose 12-month outcome is complete. Working: the 90% range
+// (12-month block bootstrap, all 27 combinations of 3 blocks) is above zero. Broken: the recent mean is ≤ 0
+// and the range's top is below the signal's own earlier record (needs ≥24 earlier points). Otherwise Weak.
+let LIVE_SIGST=(()=>{try{return JSON.parse(lsGet('tcr_sigst','null'))}catch(e){return null}})();
+const LIVE_SIGS=[
+  {k:'score',l:'Score → next-12M return',d:'Do higher-scored funds return more over the next 12 months than lower-scored funds in their category? (rank correlation)',u:'',on:'Informational: the score is shown either way.'},
+  {k:'dir',l:'Direction → next-12M return beyond the score',d:'Does Direction add return information that the score does not already have? (partial rank correlation)',u:'',on:'Direction ▲ ▼ and Slipping'},
+  {k:'slip',l:'Slipping → drop-outs',d:'Among top-40% funds, how much more often does a Slipping fund drop to the bottom 40% within 12 months? (percentage points)',u:' pts',m:100,on:'⚠ Slipping flag'},
+  {k:'vol',l:'Low volatility → smaller next-12M fall beyond the score',d:'Do lower-volatility funds have shallower worst falls over the next 12 months, beyond what the score already says? (partial rank correlation)',u:'',on:'Informational: Risk in the current version.'},
+];
+function liveCorr(x,y){const n=x.length;if(n<3)return NaN;const mx=x.reduce((a,b)=>a+b,0)/n,my=y.reduce((a,b)=>a+b,0)/n;let sxy=0,sxx=0,syy=0;for(let i=0;i<n;i++){sxy+=(x[i]-mx)*(y[i]-my);sxx+=(x[i]-mx)**2;syy+=(y[i]-my)**2;}return sxx>0&&syy>0?sxy/Math.sqrt(sxx*syy):NaN;}
+function liveResid(x,c){const n=x.length,mc=c.reduce((a,b)=>a+b,0)/n,mx=x.reduce((a,b)=>a+b,0)/n;let cv=0,vc=0;for(let i=0;i<n;i++){cv+=(c[i]-mc)*(x[i]-mx);vc+=(c[i]-mc)**2;}const b=vc>0?cv/vc:0;return x.map((v,i)=>v-mx-b*(c[i]-mc));}
+function liveNW(x,L){const n=x.length,m=x.reduce((a,b)=>a+b,0)/n,e=x.map(v=>v-m);let s=e.reduce((a,v)=>a+v*v,0)/n;
+  for(let l=1;l<=Math.min(L,n-1);l++){let g=0;for(let t=l;t<n;t++)g+=e[t]*e[t-l];s+=2*(1-l/(L+1))*g/n;}return{m,t:s>0?m/Math.sqrt(s/n):NaN};}
+function liveSigSeries(){
+  const D=LIVE_SH.dates,H=LIVE_SH.H,L=D[D.length-1],lastB=liveBaseMonth(L),cat={},act={};
+  for(const r of allResults)if(r.kind==='active'){cat[r.name]=r.cat;act[r.name]=1;}
+  const byMonth={};for(const d of D)if(d!==L&&LDAY(ldate(d).y,ldate(d).m+1,0)===d)byMonth[liveBaseMonth(d)]=d;
+  const S={score:[],dir:[],slip:[],vol:[]};
+  for(const d of D){
+    const b=liveBaseMonth(d);if(d===L||d<LDAY(2016,0,1)||b+12>lastB||byMonth[b]!==d)continue;
+    const snap=H[d],snap12=H[byMonth[b+12]],X=liveDirAt(d),end=LDAY(Math.floor((b+12)/12),(b+12)%12+1,0);
+    const g={};
+    for(const[n,v]of Object.entries(snap||{})){if(!act[n]||!fin(v[0]))continue;const o=liveMV(LIVE_MAP.get(n));if(!o)continue;
+      const a=lmv(o,b),z=lmv(o,b+12),i0=lidx(o.s,d);let dd=NaN;
+      if(i0>=0&&ldate(o.s.days[i0]).y*12+ldate(o.s.days[i0]).m===b){let pk=o.s.vals[i0];dd=0;for(let i=i0;i<o.s.days.length&&o.s.days[i]<=d+365;i++){pk=Math.max(pk,o.s.vals[i]);dd=Math.min(dd,o.s.vals[i]/pk-1);}}
+      (g[cat[n]]=g[cat[n]]||[]).push({n,s:v[0],s12:snap12&&snap12[n]&&fin(snap12[n][0])?snap12[n][0]:NaN,f:fin(a)&&fin(z)&&a>0?z/a-1:NaN,dd,x:X[n]||{}});}
+    const rows=[];
+    for(const G of Object.values(g)){
+      const cp=lrp(G.map(x=>x.s)),c12=lrp(G.map(x=>x.s12)),fp=lrp(G.map(x=>x.f)),ddp=lrp(G.map(x=>x.dd));
+      G.forEach((x,i)=>rows.push({cp:cp[i],c12:c12[i],fp:fp[i],ddp:ddp[i],dir:x.x.dir,vp:x.x.volp}));}
+    const pick=f=>rows.filter(f);
+    let q=pick(r=>fin(r.cp)&&fin(r.fp));if(q.length>=30)S.score.push([d,liveCorr(q.map(r=>r.cp),q.map(r=>r.fp))]);
+    q=pick(r=>fin(r.cp)&&fin(r.fp)&&fin(r.dir));if(q.length>=30)S.dir.push([d,liveCorr(liveResid(q.map(r=>r.dir),q.map(r=>r.cp)),q.map(r=>r.fp))]);
+    q=pick(r=>fin(r.cp)&&fin(r.ddp)&&fin(r.vp));if(q.length>=30)S.vol.push([d,liveCorr(liveResid(q.map(r=>r.vp),q.map(r=>r.cp)),q.map(r=>r.ddp))]);
+    const top=rows.filter(r=>r.cp>=.6&&fin(r.c12)),sl=top.filter(r=>fin(r.dir)&&r.dir<1/3),ot=top.filter(r=>!(fin(r.dir)&&r.dir<1/3));
+    if(sl.length>=3&&ot.length){const dr=a=>a.filter(r=>r.c12<.4).length/a.length;S.slip.push([d,dr(sl)-dr(ot)]);}
+  }
+  return S;
+}
+function liveClassify(ser){
+  const v=ser.filter(p=>fin(p[1]));if(v.length<36)return{state:'Not enough history',n:v.length};
+  const win=v.slice(-36).map(p=>p[1]),hist=v.slice(0,-36).map(p=>p[1]),nw=liveNW(win,12);
+  const bl=[0,12,24].map(i=>win.slice(i,i+12).reduce((a,b)=>a+b,0)/12),B=[];
+  for(const a of bl)for(const b of bl)for(const c of bl)B.push((a+b+c)/3);B.sort((a,b)=>a-b);
+  const q=p=>{const h=(B.length-1)*p,i=Math.floor(h);return B[i]+(B[Math.min(i+1,B.length-1)]-B[i])*(h-i);},lo=q(.05),hi=q(.95);
+  const lr=hist.length>=24?hist.reduce((a,b)=>a+b,0)/hist.length:NaN;
+  const state=lo>0?'Working':nw.m<=0&&fin(lr)&&hi<lr?'Broken':'Weak';
+  return{state,m:nw.m,t:nw.t,lo,hi,lr,from:v[v.length-36][0],to:v[v.length-1][0],nh:hist.length};
+}
+function liveSignalCheck(){
+  if(!LIVE_SH||LIVE_SH.sig!==liveSHSig())
+    return`<p class="lm-p">The Signal check needs the score history (TCR re-scored at past month-ends, saved in this browser).</p><button class="lp-btn" onclick="liveBuildScoreHistory().then(()=>liveModal('📋 Signal check',liveSignalCheck()))">Build score history</button>`;
+  const S=liveSigSeries(),R={};for(const g of LIVE_SIGS)R[g.k]=liveClassify(S[g.k]);
+  LIVE_SIGST={sig:liveSHSig(),st:Object.fromEntries(Object.entries(R).map(([k,v])=>[k,v.state]))};lsSet('tcr_sigst',JSON.stringify(LIVE_SIGST));
+  const mo=n=>{const t=ldate(n);return MON3[t.m].charAt(0)+MON3[t.m].slice(1).toLowerCase()+'-'+String(t.y).slice(2);};
+  const col={Working:'var(--green)',Weak:'var(--orange)',Broken:'var(--red)'};
+  const f=(v,g)=>fin(v)?((v>=0?'+':'')+(v*(g.m||1)).toFixed(g.m?1:3)+g.u):'—';
+  const eff=(g,x)=>x.state==='Broken'&&(g.k==='dir'||g.k==='slip')?'hidden in Review':x.state==='Weak'&&(g.k==='dir'||g.k==='slip')?'shown with a "weak lately" note':x.state==='Working'&&(g.k==='dir'||g.k==='slip')?'shown':'—';
+  const rows=LIVE_SIGS.map(g=>{const x=R[g.k];return`<tr><td style="white-space:normal;max-width:260px"><b>${g.l}</b><div class="lm-s">${g.d}</div></td>
+    <td><b style="color:${col[x.state]||'var(--muted)'}">${x.state}</b></td><td>${f(x.m,g)}</td><td>${fin(x.lo)?f(x.lo,g)+' … '+f(x.hi,g):'—'}</td><td>${f(x.lr,g)}</td><td>${fin(x.t)?x.t.toFixed(1):'—'}</td>
+    <td>${x.from?mo(x.from)+' → '+mo(x.to):(x.n||0)+' points'}</td><td style="white-space:normal;max-width:180px">${g.on}${eff(g,x)!=='—'?'<div class="lm-s">'+eff(g,x)+'</div>':''}</td></tr>`;}).join('');
+  return`<p class="lm-p">Each signal is re-tested on the funds' actual next 12 months, starting from every month-end in the score history. <b>Recent</b> = average over the last 36 start months whose 12 months have finished.
+  <b>Working</b> = the 90% range is above zero. <b>Broken</b> = recent average ≤ 0 and the whole range is below the signal's own earlier record (needs 24+ earlier points). Otherwise <b>Weak</b>.
+  Neighbouring start months share most of their 12-month outcome, so the range comes from three 12-month blocks, not 36 separate tests; the Newey–West t uses lag 12 for the same reason.</p>
+  <table class="lm-t"><tr><th>Signal</th><th>State</th><th>Recent</th><th>90% range</th><th>Earlier record</th><th>NW t</th><th>Start months</th><th>What it controls</th></tr>${rows}</table>
+  <p class="lm-p lm-s">Only funds alive today are in the data; past scores use today's categories and benchmarks. Figures change as each new month finishes.</p>
+  <h4>🧪 Does the score pick winners?</h4>${liveBacktest()}`;
 }
 
 let LIVE_RR_KEY=null;
@@ -756,7 +701,7 @@ runModel=async function(keepView){
   try{await _liveRunModel(keepView);}finally{CY_ASON=savedAsOn;SLOTS.mo=savedMo;TS_CAPTURE=savedCap[0];TS_CAPTURE_NK=savedCap[1];}
   if(LIVE_SILENT)return;
   LIVE_INTEL_C={};
-  try{liveMixBadge();}catch(e){}
+  try{liveVersionBadge();}catch(e){}
   try{
     const T=LIVE_T??(window.TCR_NAV?lday(window.TCR_NAV.latest_nav_date):0);
     const key=[LIVE_ON,T,LIVE_RR_LB,LIVE_HIST_READY,trRaw?trRaw.length:0].join('|');
@@ -785,62 +730,80 @@ function liveProtection(name){
   const I=liveIntelC(name);if(!I)return'';const out=[];
   if(I.pain&&I.bpain){const b=I.pain.pain<I.bpain.pain;out.push(`<b>Pain index ${I.pain.pain.toFixed(1)}%</b> (benchmark ${I.bpain.pain.toFixed(1)}%): over 3 years the fund sat on average ${I.pain.pain.toFixed(1)}% below its previous high: ${b?'a smoother ride than':'a rougher ride than'} its benchmark.`);}
   if(I.down)out.push(`Fell less than its benchmark in <b>${I.down.less} of ${I.down.down}</b> down months (last 3 years)${I.down.pos?`, and rose in ${I.down.pos} of them`:''}.`);
-  if(I.conc&&I.bconc){const f=I.conc.cagr-I.conc.exBest10,b=I.bconc.cagr-I.bconc.exBest10;if(f>b+3)out.push(`Relies on a few big days: its 10 best days are worth ${f.toFixed(1)} pts of 3-year CAGR, vs ${b.toFixed(1)} for the benchmark.`);}
   return out.length?`<div style="font-size:.68rem;color:var(--text2);margin-top:8px;line-height:1.55">${out.map(x=>'<div style="margin-bottom:3px">'+x+'</div>').join('')}</div>`:'';
 }
-function liveWatch(name){ // only when something happened
-  if(!LIVE_HIST_READY||!window.TCR_NAV)return'';const I=liveIntelC(name);if(!I)return'';const w=[];
-  if(I.mgr&&!I.mgr.none)w.push(`Fund manager changed (${I.mgr.when}): ${eh(I.mgr.from)} → ${eh(I.mgr.to)}. Past record may not carry over.`);
-  const st=I.style;if(st&&st.d1!=null&&st.d1>=30&&st.now.r2>=0.85&&st.y1&&st.y1.r2>=0.85)w.push(`Behaves differently than a year ago: effective large/mid/small mix ${st.y1.L}/${st.y1.M}/${st.y1.S} → ${st.now.L}/${st.now.M}/${st.now.S}.`);
-  const h=liveTSHistory(name),rep=h.length?h[h.length-1].v:null,m=LIVE_MANDATE[RES[name]?.homeCat];
-  if(rep&&m){const chk=Array.isArray(m[0])?m:[m];const bad=chk.filter(([i,min])=>fin(rep[i])&&rep[i]<min);if(bad.length)w.push('Below SEBI minimum: '+bad.map(([i,min])=>['','large','mid','small'][i]+' cap '+rep[i].toFixed(1)+'% (min '+min+'%)').join(', ')+'.');}
-  return w.length?`<div class="drw-sec" style="border-left:3px solid var(--orange);padding-left:10px"><div class="drw-sec-lbl" style="color:var(--orange)">⚠ Watch</div>${w.map(x=>`<div style="font-size:.7rem;margin-bottom:3px">${x}</div>`).join('')}</div>`:'';
+// ── drawer: 🔎 Review (never changes the score) ──
+function liveBelowHigh(code,T){const s=liveFund(code);if(!s)return NaN;const z=lidx(s,T),a=lidx(s,lback(T,{years:1}));if(z<0||a<0)return NaN;let pk=0;for(let i=a;i<=z;i++)pk=Math.max(pk,s.vals[i]);return(s.vals[z]/pk-1)*100;}
+function liveReviewSection(name){
+  if(!LIVE_HIST_READY||!window.TCR_NAV||!LIVE_ON)return'';const r=RES[name];if(!r||r.kind!=='active')return'';
+  const T=LIVE_T??lday(window.TCR_NAV.latest_nav_date),V=liveReview(r,T),X=V.X,out=[];
+  const pc=v=>fin(v)?(v>=0?'+':'')+v.toFixed(1)+'%':'—',st=V.st;
+  if(V.slip)out.push(`<div style="color:var(--orange);font-weight:700">⚠ Slipping: rated in the top 40% of its category, but its Direction is in the bottom third. Worth a look before adding money.${st&&st.slip==='Weak'?' <span style="font-weight:400;color:var(--muted)">(Signal check: weak lately)</span>':''}</div>`);
+  if(X&&V.dirOn&&fin(X.dir)){const a=liveArrow(X.dir),c=a==='▲'?'var(--green)':a==='▼'?'var(--red)':'var(--text2)';
+    out.push(`<div><b style="color:${c}">Direction ${a==='—'?'— middle third':a==='▲'?'▲ top third':'▼ bottom third'}</b> <span style="color:var(--muted)">(${Math.round(X.dir*100)}th percentile in category)</span>: last 3 months ${pc(X.rel3)} and 6 months ${pc(X.rel6)} vs category median${X.noCap?'; upside capture change needs 4 years of history':`; upside capture vs category ${fin(X.uc)?(X.uc*100).toFixed(0):'—'}, ${fin(X.duc)?(X.duc>=0?'up ':'down ')+Math.abs(X.duc*100).toFixed(0)+' pts on a year ago':'—'}`}.${st&&st.dir==='Weak'?' <span style="color:var(--muted)">Signal check: weak lately.</span>':''}</div>`);}
+  else if(X&&!V.dirOn)out.push('<div style="color:var(--muted)">Direction hidden: the Signal check marks it Broken right now.</div>');
+  if(V.mgr&&!V.mgr.none)out.push(`<div${V.mgrNew?' style="color:var(--orange)"':''}>👤 Fund manager changed ${V.mgr.when}: ${eh(V.mgr.from)} → ${eh(V.mgr.to)}.${V.mgrNew?' Past record may not carry over.':''}</div>`);
+  else if(V.mgr&&V.mgr.none)out.push(`<div style="color:var(--muted)">Fund manager: no change in ${V.mgr.months} monthly files.</div>`);
+  if(V.sebi)out.push(`<div style="color:${V.sebi.ok?'var(--muted)':'var(--red)'}">Reported portfolio (large/mid/small) ${[1,2,3].map(i=>fin(V.sebi.rep[i])?V.sebi.rep[i].toFixed(0):'—').join('/')}: ${V.sebi.txt}.</div>`);
+  // facts
+  const c=LIVE_MAP.get(name),s=c&&liveFund(c),f=[];
+  if(X&&fin(X.sd))f.push(`Volatility ${X.sd.toFixed(1)}% a year vs category median ${fin(X.sdMed)?X.sdMed.toFixed(1)+'%':'—'}`);
+  const bh=c?liveBelowHigh(c,T):NaN;if(fin(bh)){const peers=(liveActiveByCat()[r.cat]||[]).map(n=>liveBelowHigh(LIVE_MAP.get(n),T));f.push(`${bh.toFixed(1)}% from its 1-year high (category median ${fin(lmed(peers))?lmed(peers).toFixed(1)+'%':'—'})`);}
+  const cy=s?liveCycles(s,T):null,last=cy&&cy.cycles.length?cy.cycles[cy.cycles.length-1]:null;
+  if(last)f.push(`last fall of 10%+: ${last.fall.toFixed(1)}% from ${liveISO(last.peak)}, ${last.recovered?'recovered in '+Math.round(last.recovered-last.trough)+' days from the bottom':'not yet recovered'}`);
+  if(f.length)out.push(`<div style="color:var(--text2)">${f.join(' · ')}.</div>`);
+  if(V.low)out.push('<div style="color:var(--muted)">Low reliability here: in this category the score and Direction have had little link to later results.</div>');
+  if(!out.length)return'';
+  return`<div class="drw-sec"${V.need?' style="border-left:3px solid var(--orange);padding-left:10px"':''}><div class="drw-sec-lbl">🔎 Review <span style="font-weight:400;color:var(--muted)">(does not change the score · as of month-end ${liveISO((b=>LDAY(Math.floor(b/12),b%12+1,0))(liveBaseMonth(T)))})</span></div><div style="font-size:.7rem;line-height:1.6">${out.join('')}</div></div>`;
 }
 
-// ── 🧬 Behaviour tab: filter funds by behaviour within the categories selected on the left ──
-const LIVE_STYLES=[['Consistent compounder','good'],['Defensive','good'],['Recovery specialist','good'],['High beta','watch'],['Return concentrated','watch'],['Inconsistent','watch'],['Style drift','watch']];
-let LIVE_SF={};   // style → 1 must have, -1 must not have
-function liveStyleCycle(st){LIVE_SF[st]=LIVE_SF[st]===1?-1:LIVE_SF[st]===-1?0:1;if(!LIVE_SF[st])delete LIVE_SF[st];renderCurrentTab();}
-function liveRenderBehaviour(){
-  document.getElementById('tbl-title').textContent='Behaviour';
-  const rows=[];
-  for(const r of(typeof filtered!=='undefined'?filtered:allResults)){
-    const I=liveIntelC(r.name);if(!I)continue;const tags=liveTags(r.name,I),set=new Set(tags.map(t=>t[0]));
-    let ok=true;for(const[st,v]of Object.entries(LIVE_SF)){if(v===1&&!set.has(st))ok=false;if(v===-1&&set.has(st))ok=false;}
-    if(ok)rows.push({r,I,tags,set});
-  }
-  rows.sort((a,b)=>(b.r.composite||0)-(a.r.composite||0));
-  const chip=([st,kind])=>{const v=LIVE_SF[st]||0,bg=v===1?'var(--greenlt)':v===-1?'var(--redlt)':'var(--card2)',fg=v===1?'var(--green)':v===-1?'var(--red)':'var(--text2)';
-    return`<button onclick="liveStyleCycle('${st}')" title="Click: must have → must not have → any" style="margin:2px 4px 2px 0;padding:3px 10px;border-radius:12px;border:1px solid var(--border);background:${bg};color:${fg};font:600 .7rem var(--sans);cursor:pointer">${v===1?'✓ ':v===-1?'✕ ':''}${st}</button>`;};
-  const cols=LIVE_STYLES.map(s=>s[0]);
-  document.getElementById('tbl-head').innerHTML=`<tr><th colspan="${7+cols.length}" style="text-align:left;font-weight:400;white-space:normal;padding:8px 10px;background:var(--card)">
-    <div style="font-size:.7rem;color:var(--muted);margin-bottom:4px">Categories follow your selection on the left. Click a style to require it (✓), exclude it (✕) or ignore it. Hover a ✓ for the evidence.</div>
-    <span style="font-size:.68rem;color:var(--green);margin-right:6px">Strengths</span>${LIVE_STYLES.filter(s=>s[1]==='good').map(chip).join('')}
-    <span style="font-size:.68rem;color:var(--orange);margin:0 6px 0 10px">Watch</span>${LIVE_STYLES.filter(s=>s[1]==='watch').map(chip).join('')}</th></tr>
-    <tr><th>Fund</th><th>Category</th><th>Rating</th><th>Score</th>${cols.map(c=>`<th style="white-space:normal;max-width:90px">${c}</th>`).join('')}<th>1Y windows beating bench</th><th>Pain 3Y (bench)</th><th>Down months fell less</th></tr>`;
-  const RSC=typeof RS!=='undefined'?RS:{};
-  document.getElementById('tbl-body').innerHTML=rows.map(({r,I,tags,set})=>{
-    const rs=RSC[r.rating]||{};
+// ── 🔎 Review tab: funds in the categories selected on the left ──
+let LIVE_RVF=lsGet('tcr_rvf','all');
+function liveReviewFilter(v){LIVE_RVF=v;lsSet('tcr_rvf',v);renderCurrentTab();}
+function liveRenderReview(){
+  document.getElementById('tbl-title').textContent='Review';
+  const T=LIVE_T??lday(window.TCR_NAV.latest_nav_date),RSC=typeof RS!=='undefined'?RS:{};
+  const all=(typeof filtered!=='undefined'?filtered:allResults).filter(r=>r.kind==='active').map(r=>({r,V:liveReview(r,T)}));
+  const pass=({V})=>LIVE_RVF==='need'?V.need:LIVE_RVF==='up'?V.dirOn&&V.X&&V.X.dir>=2/3:LIVE_RVF==='down'?V.dirOn&&V.X&&V.X.dir<1/3:true;
+  const rows=all.filter(pass).sort((a,b)=>(b.V.need-a.V.need)||((b.r.composite||0)-(a.r.composite||0)));
+  const n=k=>all.filter(x=>k==='need'?x.V.need:k==='up'?x.V.dirOn&&x.V.X&&x.V.X.dir>=2/3:k==='down'?x.V.dirOn&&x.V.X&&x.V.X.dir<1/3:true).length;
+  const chip=(k,l)=>`<button onclick="liveReviewFilter('${k}')" style="margin:2px 4px 2px 0;padding:3px 10px;border-radius:12px;border:1px solid var(--border);background:${LIVE_RVF===k?'var(--bluelt)':'var(--card2)'};color:${LIVE_RVF===k?'var(--blue)':'var(--text2)'};font:600 .7rem var(--sans);cursor:pointer">${l} (${n(k)})</button>`;
+  const st=LIVE_SIGST&&LIVE_SIGST.sig===liveSHSig()?LIVE_SIGST.st:null;
+  const sigTxt=st?`Signal check: Direction <b>${st.dir}</b>, Slipping <b>${st.slip}</b>.`:'Signal check not run yet (Actions → 📋 Signal check).';
+  const pc=v=>fin(v)?(v>=0?'+':'')+v.toFixed(1):'—',cc=v=>fin(v)?(v>=0?'var(--green)':'var(--red)'):'inherit';
+  document.getElementById('tbl-head').innerHTML=`<tr><th colspan="10" style="text-align:left;font-weight:400;white-space:normal;padding:8px 10px;background:var(--card)">
+    <div style="font-size:.7rem;color:var(--muted);margin-bottom:4px">The review layer never changes the score. Categories follow your selection on the left. ${sigTxt}</div>
+    ${chip('all','All')}${chip('need','⚠ Needs review')}${chip('up','Direction ▲')}${chip('down','Direction ▼')}</th></tr>
+    <tr><th>Fund</th><th>Category</th><th>Rating</th><th>Score</th><th>Direction</th><th>3M vs cat.</th><th>6M vs cat.</th><th>Upside capture change</th><th>Flags</th><th>Volatility (cat. median)</th></tr>`;
+  document.getElementById('tbl-body').innerHTML=rows.map(({r,V})=>{
+    const X=V.X||{},rs=RSC[r.rating]||{},a=V.dirOn?liveArrow(X.dir):'',ac=a==='▲'?'var(--green)':a==='▼'?'var(--red)':'var(--text2)';
+    const flags=[V.slip?'<span style="color:var(--orange);font-weight:700" title="Top 40% of category, Direction in the bottom third">⚠ Slipping</span>':'',
+      V.mgrNew?`<span title="${eh(V.mgr.from)} → ${eh(V.mgr.to)}">👤 Manager ${V.mgr.when}</span>`:'',V.sebi&&!V.sebi.ok?`<span style="color:var(--red)" title="${eh(V.sebi.txt)}">SEBI min</span>`:'',
+      V.low?'<span style="color:var(--muted)" title="Score and Direction have had little link to later results in this category">low reliability</span>':''].filter(Boolean).join(' · ');
     return`<tr><td class="fund-cell" style="cursor:pointer" onclick="openDrawer(${JSON.stringify(r.name).replace(/"/g,'&quot;')})">${eh(sn?sn(r.name):r.name)}</td><td>${eh(r.catLbl||r.cat)}</td>
       <td><span class="rbadge" style="color:${rs.fg||'inherit'};background:${rs.bg||'transparent'}">${r.rating}</span></td><td>${fin(r.composite)?r.composite.toFixed(1):'—'}</td>
-      ${cols.map(c=>{const t=tags.find(x=>x[0]===c);return`<td style="text-align:center">${t?`<span title="${eh(t[1])}" style="cursor:help;color:${LIVE_STYLES.find(x=>x[0]===c)[1]==='good'?'var(--green)':'var(--orange)'};font-weight:700">✓</span>`:''}</td>`;}).join('')}
-      <td>${I.r1&&I.r1.beat!=null?I.r1.beat.toFixed(0)+'%':'—'}</td><td>${I.pain?I.pain.pain.toFixed(1)+'%':'—'}${I.bpain?` <span style="color:var(--muted)">(${I.bpain.pain.toFixed(1)})</span>`:''}</td><td>${I.down?I.down.less+'/'+I.down.down:'—'}</td></tr>`;
-  }).join('')||`<tr><td colspan="${7+cols.length}" style="padding:16px;color:var(--muted)">No funds match these styles in the selected categories.</td></tr>`;
-  document.getElementById('tbl-footer').innerHTML=`<div style="font-size:.67rem;color:var(--text2);line-height:1.6;width:100%">${rows.length} funds · daily NAVs to ${liveISO(LIVE_T??lday(window.TCR_NAV.latest_nav_date))}. <b>Consistent compounder</b>: positive in ≥85% of 1Y windows, beat the benchmark in ≥60%, shallower falls than the benchmark. <b>Defensive</b>: fell less than the benchmark in most down months. <b>Recovery specialist</b>: recovered its last big fall faster than the benchmark. <b>High beta</b>: upside capture ≥110 and downside ≥105. <b>Return concentrated</b>: relies on its best days more than the benchmark. <b>Inconsistent</b>: beat the benchmark in under 25% of 1Y windows. <b>Style drift</b>: effective size mix moved ≥30 pts in a year.</div>`;
+      <td style="color:${ac};font-weight:700">${a}${a&&fin(X.dir)?` <span style="font-weight:400;color:var(--muted)">${Math.round(X.dir*100)}</span>`:''}</td>
+      <td style="color:${cc(X.rel3)}">${pc(X.rel3)}</td><td style="color:${cc(X.rel6)}">${pc(X.rel6)}</td><td style="color:${cc(X.duc)}">${fin(X.duc)?pc(X.duc*100)+' pts':'—'}</td>
+      <td style="white-space:normal;max-width:240px">${flags}</td><td>${fin(X.sd)?X.sd.toFixed(1)+'%':'—'}${fin(X.sdMed)?` <span style="color:var(--muted)">(${X.sdMed.toFixed(1)})</span>`:''}</td></tr>`;
+  }).join('')||'<tr><td colspan="10" style="padding:16px;color:var(--muted)">No funds match in the selected categories.</td></tr>';
+  document.getElementById('tbl-footer').innerHTML=`<div style="font-size:.67rem;color:var(--text2);line-height:1.6;width:100%">${rows.length} funds · as of the month-end on or before ${liveISO(T)}.
+   <b>Direction</b>: 3-month and 6-month return vs the category median, plus the change in upside capture vs the category median (last 36 months vs the 36 months to a year earlier); each ranked within the category, averaged, re-ranked. ▲ top third, ▼ bottom third (funds under 4 years: returns only).
+   <b>⚠ Slipping</b>: rated in the top 40% of its category but Direction in the bottom third. <b>👤 Manager</b>: change in the last 12 months (Top Schemes files). <b>Low reliability</b>: Large Cap, Balanced Advantage, Multi Asset and Healthcare, where the backtest found little link between score/Direction and later results.</div>`;
 }
+
 const _liveRebuildTabs=rebuildTabs;
 rebuildTabs=function(){
   const was=currentTab;_liveRebuildTabs();
   if(!(LIVE_ON&&LIVE_HIST_READY&&window.TCR_NAV))return;
   const c=document.getElementById('vtab-list');if(!c)return;
-  if(was==='behaviour')currentTab='behaviour';
-  c.insertAdjacentHTML('beforeend',`<button class="vtab${currentTab==='behaviour'?' active':''}" data-tab="behaviour" onclick="switchTab('behaviour')">🧬 Behaviour</button>`);
-  if(currentTab==='behaviour')c.querySelectorAll('.vtab').forEach(t=>t.classList.toggle('active',t.dataset.tab==='behaviour'));
+  if(was==='review')currentTab='review';
+  c.insertAdjacentHTML('beforeend',`<button class="vtab${currentTab==='review'?' active':''}" data-tab="review" onclick="switchTab('review')">🔎 Review</button>`);
+  if(currentTab==='review')c.querySelectorAll('.vtab').forEach(t=>t.classList.toggle('active',t.dataset.tab==='review'));
 };
 const _liveRenderTab=renderCurrentTab;
 renderCurrentTab=function(){
-  if(currentTab!=='behaviour')return _liveRenderTab();
-  try{liveRenderBehaviour();}catch(e){console.warn('[live] behaviour',e);}
+  if(currentTab!=='review')return _liveRenderTab();
+  try{liveRenderReview();}catch(e){console.warn('[live] review',e);}
   const t=document.querySelector('.tbl-scroll table');if(t){t.classList.add('main-tbl');t.classList.remove('freeze-name-only','freeze-score');}
   try{fitFrozenCols();updateDock();}catch(e){}
 };
@@ -849,7 +812,7 @@ const _liveOpenDrawer=openDrawer;
 openDrawer=function(name){
   _liveOpenDrawer(name);
   try{
-    const body=document.getElementById('drw-body'),h1=liveWatch(name)+liveScoreSection(name),h2=liveDrawerSection(name);
+    const body=document.getElementById('drw-body'),h1=liveReviewSection(name)+liveScoreSection(name),h2=liveDrawerSection(name);
     const rr=[...body.querySelectorAll('.drw-sec')].find(el=>/rolling return/i.test(el.textContent||''));
     const rx=liveRollingExtra(name);if(rx){if(rr)rr.insertAdjacentHTML('beforeend',rx);else body.insertAdjacentHTML('beforeend','<div class="drw-sec"><div class="drw-sec-lbl">🔄 Rolling returns</div>'+rx+'</div>');}
     // score history right after TCR's pillar block; corrections at the end

@@ -11,6 +11,20 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 BEGIN, END = "// ═══ LIVE NAV ═", "// ═══ end LIVE ENGINE ═══"
 
+RISK_TEXT = [  # (text before, insert, text after); LSDX = "current score version is on"
+    ("{k:'risk',l:'Risk',bg:'#81473f',tip:", "LSDX?LIVE_RISK_TXT:", "USE_CAPTURE?"),
+    ("const capOn=", "!LSDX&&", "USE_CAPTURE&&rows.some("),
+    ("const scoreCols=", "LSDX?[{k:'d__sdPct',l:'Volatility Sc.',cls:'center',tip:'Std Dev percentile vs category peers (0–100, lower volatility = higher). This is the Risk score.'}]:", "capOn?["),
+    ("{k:'risk',l:'Score',bg:'#81473f',tip:", "LSDX?LIVE_RISK_TXT:", "capOn?"),
+    ("const scoreTds=", "LSDX?`<td class=\"center\">${scHtml(d['_sdPct'])}</td>`:", "capOn"),
+    ("const formula=", "LSDX?'Risk = volatility: Std Dev of the last 36 monthly returns, percentile vs category (lower = better). Sortino, Sharpe and captures are shown for reference only.':", "capOn?'Risk = Sortino"),
+    ("'STANDARD DEV':{l:'Std Dev',fmt:v=>v.toFixed(2),tip:", "LSDX?'Return volatility (annualised, last 36 monthly returns). Lower = more stable. Scored: its category percentile is the Risk score.':", "capOn?"),
+    ("'SORTINO RATIO':{l:'Sortino',fmt:v=>v.toFixed(2),tip:", "LSDX?'Downside-risk-adjusted return. Higher = better. Reference only in the current score version.':", "`Downside"),
+    ("XLSX.utils.aoa_to_sheet([['Fund','AMC','Category',", "LSDX?'Risk Score (volatility: Std Dev percentile)':", "USE_CAPTURE?'Risk Score (Sortino"),
+    ("if(USE_CAPTURE&&!CAPTURE_INFO.funds", "&&!LSDX", ")warn.push("),
+]
+
+
 
 def patch(html: str, user: str) -> str:
     js = (HERE / "live_nav.js").read_text(encoding="utf-8") + "\n" + (HERE / "live_engine.js").read_text(encoding="utf-8")
@@ -18,7 +32,7 @@ def patch(html: str, user: str) -> str:
 
     # 1. drop any earlier copy of the patch
     html = re.sub(re.escape(BEGIN) + r".*?" + re.escape(END) + r"\n?", "", html, flags=re.S)
-    html = re.sub(r'<button class="icon-btn" id="live-btn"[^>]*>.*?</button>\n?', "", html)
+    html = re.sub(r'<button class="icon-btn" id="live-btn"[^>]*>.*?</button>\n?[ \t]*', "", html)
     html = re.sub(r"<style id=\"live-css\">.*?</style>\n?", "", html, flags=re.S)
 
     # 2. code, right before runModel
@@ -50,17 +64,33 @@ def patch(html: str, user: str) -> str:
         assert html.count(old_e) == 1, "loadEmbedded hook not found"
         html = html.replace(old_e, new_e)
 
-    # 3d. Actions menu: password-protected score mix
+    # 3d. Actions menu: score version + signal check (older "score mix" item removed)
     edit_btn = '<button class="mi" role="menuitem" id="btn-edit-data"'
     assert html.count(edit_btn) == 1
-    html = re.sub(r'\n?<button class="mi" role="menuitem" id="btn-score-mix".*?</button>', "", html, flags=re.S)
+    html = re.sub(r'\n?[ \t]*<button class="mi" role="menuitem" id="btn-(score-mix|score-version|signal-check)".*?</button>', "", html, flags=re.S)
     i = html.index(edit_btn); j = html.index("</button>", i) + len("</button>")
-    html = html[:j] + '\n        <button class="mi" role="menuitem" id="btn-score-mix" onclick="hdrMenu();liveMixDialog()">⚖ Score mix<small>Change how pillars combine (password)</small></button>' + html[j:]
+    html = html[:j] + ('\n        <button class="mi" role="menuitem" id="btn-score-version" onclick="hdrMenu();liveVersionDialog()">⚖ Score version<small>Current (Risk = volatility) or Classic (original)</small></button>'
+                       '\n        <button class="mi" role="menuitem" id="btn-signal-check" onclick="hdrMenu();liveModal(\'📋 Signal check\',liveSignalCheck())">📋 Signal check<small>Are the score, Direction and Slipping still working?</small></button>') + html[j:]
+
+    # 3f. Risk text in TCR's own screens follows the score version (inserts are marked so a re-patch replaces them)
+    html = re.sub(r"/\*LSD\{\*/.*?/\*\}LSD\*/", "", html)
+    html = re.sub(r"<!--LSD\{-->.*?<!--\}LSD-->", "", html, flags=re.S)
+    X = "(typeof liveSDRisk==='function'&&liveSDRisk())"
+    for pre, ins, post in RISK_TEXT:
+        old = pre + post
+        assert html.count(old) == 1, "risk text anchor not found: " + pre[:50]
+        html = html.replace(old, pre + "/*LSD{*/" + ins.replace("LSDX", X) + "/*}LSD*/" + post)
+    p_old = '<p style="font-size:.67rem;color:var(--muted)">Scoring: Sortino ratio percentile'
+    assert html.count(p_old) == 1, "risk scoring paragraph not found"
+    html = html.replace(p_old, '<!--LSD{--><p class="live-risk-sd" style="font-size:.67rem;color:var(--muted)">Scoring (current version): '
+                        'Risk = volatility, the Std Dev of the last 36 monthly returns as a percentile within the category (lower volatility = higher score). '
+                        'Funds aged 1–3Y use the category median Std Dev (imputed) and are capped at a Risk score of 60. Funds under 1 year are excluded. '
+                        'The original rule below applies when Actions → Score version is set to Classic (original).</p><!--}LSD-->' + p_old)
 
     # 3c. methodology: live data, signals and diagnostics explained next to the scoring rules
     meth_anchor = '<table class="ltbl" style="margin-top:14px">'
     assert html.count(meth_anchor) == 1, "methodology anchor not found"
-    html = re.sub(r'<div id="live-method">.*?</div><!--/live-method-->\n?', "", html, flags=re.S)
+    html = re.sub(r'<div id="live-method"[^>]*>.*?</div><!--/live-method-->\n?', "", html, flags=re.S)
     html = html.replace(meth_anchor, (HERE / "methodology.html").read_text(encoding="utf-8") + "\n" + meth_anchor)
 
     # 4. header button + style
@@ -89,6 +119,7 @@ def patch(html: str, user: str) -> str:
            '#live-modal h4{margin:16px 0 6px;font-size:.9rem}#live-modal .lm-s{font-weight:400;color:var(--muted);font-size:.75rem}#live-modal .lm-p{color:var(--text2);line-height:1.45;margin:6px 0}'
            '#live-modal .lm-t{width:100%;border-collapse:collapse;font-size:.78rem}#live-modal .lm-t th{text-align:left;color:var(--muted);font-weight:600;border-bottom:1px solid var(--border);padding:5px 6px;position:sticky;top:0;background:var(--card)}'
            '#live-modal .lm-t td{border-bottom:1px solid var(--border);padding:5px 6px}#live-modal .lm-dim td{color:var(--muted)}#live-modal .lm-up{color:var(--green)}#live-modal .lm-dn{color:var(--red)}'
+           'html:not(.lsd) .live-risk-sd{display:none}html.lsd .live-risk-sd+p{display:none}'
            '#live-modal a{color:var(--blue);text-decoration:none}#live-modal .lp-btn{padding:5px 12px;border:1px solid var(--border);border-radius:5px;background:var(--card2);color:var(--text);cursor:pointer}</style>')
     html = html.replace("</head>", css + "\n</head>", 1)
     return html
